@@ -226,9 +226,26 @@ a weekly scheduled job opens a PR with newly discovered papers.
 
 ## 📊 Corpus Statistics
 
-**0 papers** across **0 categories**.  
-Sources: No source breakdown.  
+**16,657 papers** across **20 categories**.  
+Sources: **arXiv** 2,713 (16%) · **DOI** 13,229 (79%) · **Other** 715 (4%).  
 Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/ai-literacy-research).
+
+### Top categories
+
+| Category | Papers | Recent | |
+|----------|--------|--------|-|
+| ai-literacy-pedagogy | **2,049** | 0 | ████████████ |
+| ai-literacy-construct | **1,546** | 0 | █████████░░░ |
+| assessment | **1,186** | 0 | ██████░░░░░░ |
+| program-evaluation | **1,168** | 0 | ██████░░░░░░ |
+| learning-design | **1,139** | 0 | ██████░░░░░░ |
+| compliance | **1,001** | 0 | █████░░░░░░░ |
+| generative-ai-skills | **965** | 0 | █████░░░░░░░ |
+| workforce-upskilling | **784** | 0 | ████░░░░░░░░ |
+| org-implementation | **778** | 0 | ████░░░░░░░░ |
+| teacher-ai-literacy | **752** | 0 | ████░░░░░░░░ |
+| *other* | **5,289** | | |
+
 
 ### By year
 
@@ -239,6 +256,58 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/ai-lit
 | unknown | 4 | ░░░░░░░░░░░░ |
 
 
+### Momentum (hottest categories)
+
+| Category | Total | Rate | Recent | Score |
+|----------|-------|------|--------|-------|
+| Program Evaluation & Outcomes | 1,168 | 69.8/mo | 72% | 408 |
+| Assessment & Measurement | 1,186 | 68.5/mo | 69% | 281 |
+| Org Implementation & Change | 778 | 43.6/mo | 67% | 240 |
+| AI Literacy Constructs & Models | 1,546 | 83.2/mo | 65% | 236 |
+| Compliance & AI Act | 1,001 | 56.9/mo | 68% | 233 |
+
+
+### Trending keywords
+
+| Keyword | Papers | Burst |
+|---------|--------|-------|
+| continuum | 30 | 1.74 |
+| micro-learning | 3 | 1.74 |
+| agentic | 250 | 1.49 |
+| transfer | 299 | 1.47 |
+| measurement | 278 | 1.45 |
+| workshop | 237 | 1.41 |
+| avoidance | 32 | 1.41 |
+| readiness | 855 | 1.39 |
+
+
+### Top venues
+
+| Venue | Papers |
+|-------|--------|
+| Zenodo (CERN European Organization for Nuclear Research) | 936 |
+| SSRN Electronic Journal | 224 |
+| Frontiers in Education | 175 |
+| Advances in computational intelligence and robotics book series | 152 |
+| Education and Information Technologies | 148 |
+| Education Sciences | 132 |
+| Research Square | 113 |
+| arXiv | 110 |
+
+
+### Research gaps (thinnest cells)
+
+| Cell | Papers |
+|------|--------|
+| `assessment/experiment` | 1 |
+| `generative-ai-skills/survey` | 2 |
+| `org-implementation/survey` | 2 |
+| `workforce-upskilling/survey` | 2 |
+| `program-evaluation/experiment` | 2 |
+
+
+
+*Generated 2026-11 by `scripts/standard_stats.py`.*
 
 
 ## 📄 License

@@ -226,73 +226,73 @@ a weekly scheduled job opens a PR with newly discovered papers.
 
 ## 📊 Corpus Statistics
 
-**16,657 papers** across **20 categories**.  
-Sources: **arXiv** 2,713 (16%) · **DOI** 13,229 (79%) · **Other** 715 (4%).  
+**18,539 papers** across **20 categories**.  
+Sources: **arXiv** 2,719 (14%) · **DOI** 14,886 (80%) · **Other** 934 (5%).  
 Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/ai-literacy-research).
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| ai-literacy-pedagogy | **2,049** | 0 | ████████████ |
-| ai-literacy-construct | **1,546** | 0 | █████████░░░ |
-| assessment | **1,186** | 0 | ██████░░░░░░ |
-| program-evaluation | **1,168** | 0 | ██████░░░░░░ |
-| learning-design | **1,139** | 0 | ██████░░░░░░ |
-| compliance | **1,001** | 0 | █████░░░░░░░ |
-| generative-ai-skills | **965** | 0 | █████░░░░░░░ |
-| workforce-upskilling | **784** | 0 | ████░░░░░░░░ |
-| org-implementation | **778** | 0 | ████░░░░░░░░ |
-| teacher-ai-literacy | **752** | 0 | ████░░░░░░░░ |
-| *other* | **5,289** | | |
+| ai-literacy-pedagogy | **2,462** | 0 | ████████████ |
+| ai-literacy-construct | **1,899** | 0 | █████████░░░ |
+| program-evaluation | **1,361** | 0 | ██████░░░░░░ |
+| assessment | **1,302** | 0 | ██████░░░░░░ |
+| learning-design | **1,213** | 0 | █████░░░░░░░ |
+| compliance | **1,080** | 0 | █████░░░░░░░ |
+| generative-ai-skills | **1,032** | 0 | █████░░░░░░░ |
+| attitudes-trust | **936** | 0 | ████░░░░░░░░ |
+| workforce-upskilling | **837** | 0 | ████░░░░░░░░ |
+| org-implementation | **819** | 0 | ███░░░░░░░░░ |
+| *other* | **5,598** | | |
 
 
 ### By year
 
 | Year | Papers | |
 |------|--------|-|
-| 2025 | 4,979 | ██████░░░░░░ |
-| 2026 | 8,678 | ████████████ |
-| unknown | 4 | ░░░░░░░░░░░░ |
+| 2025 | 4,979 | █████░░░░░░░ |
+| 2026 | 10,559 | ████████████ |
+| unknown | 5 | ░░░░░░░░░░░░ |
 
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Program Evaluation & Outcomes | 1,168 | 69.8/mo | 72% | 408 |
-| Assessment & Measurement | 1,186 | 68.5/mo | 69% | 281 |
-| Org Implementation & Change | 778 | 43.6/mo | 67% | 240 |
-| AI Literacy Constructs & Models | 1,546 | 83.2/mo | 65% | 236 |
-| Compliance & AI Act | 1,001 | 56.9/mo | 68% | 233 |
+| Program Evaluation & Outcomes | 1,361 | 85.8/mo | 76% | 512 |
+| AI Literacy Constructs & Models | 1,899 | 112.6/mo | 71% | 338 |
+| Assessment & Measurement | 1,302 | 78.2/mo | 72% | 327 |
+| AI Literacy Pedagogy | 2,462 | 136.0/mo | 66% | 307 |
+| Compliance & AI Act | 1,080 | 63.5/mo | 71% | 266 |
 
 
 ### Trending keywords
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| continuum | 30 | 1.74 |
-| micro-learning | 3 | 1.74 |
-| agentic | 250 | 1.49 |
-| transfer | 299 | 1.47 |
-| measurement | 278 | 1.45 |
-| workshop | 237 | 1.41 |
-| avoidance | 32 | 1.41 |
-| readiness | 855 | 1.39 |
+| continuum | 41 | 1.62 |
+| micro-learning | 5 | 1.62 |
+| transfer | 388 | 1.42 |
+| measurement | 379 | 1.42 |
+| agentic | 287 | 1.42 |
+| avoidance | 41 | 1.38 |
+| workshop | 283 | 1.36 |
+| readiness | 1,062 | 1.35 |
 
 
 ### Top venues
 
 | Venue | Papers |
 |-------|--------|
-| Zenodo (CERN European Organization for Nuclear Research) | 936 |
+| Zenodo (CERN European Organization for Nuclear Research) | 1229 |
 | SSRN Electronic Journal | 224 |
-| Frontiers in Education | 175 |
-| Advances in computational intelligence and robotics book series | 152 |
+| Frontiers in Education | 198 |
+| Advances in computational intelligence and robotics book series | 172 |
 | Education and Information Technologies | 148 |
-| Education Sciences | 132 |
-| Research Square | 113 |
-| arXiv | 110 |
+| Education Sciences | 142 |
+| Research Square | 142 |
+| Frontiers in Psychology | 131 |
 
 
 ### Research gaps (thinnest cells)
@@ -300,10 +300,10 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/ai-lit
 | Cell | Papers |
 |------|--------|
 | `assessment/experiment` | 1 |
-| `generative-ai-skills/survey` | 2 |
-| `org-implementation/survey` | 2 |
-| `workforce-upskilling/survey` | 2 |
-| `program-evaluation/experiment` | 2 |
+| `org-implementation/experiment` | 1 |
+| `generative-ai-skills/experiment` | 1 |
+| `lifelong-learning/survey` | 1 |
+| `adoption-behavior/survey` | 1 |
 
 
 

@@ -1,240 +1,262 @@
 # Concept Map — Knowledge Graph of the Corpus
 
-**Generated:** 42 concepts, 387 relationships from 16657 papers. Edges = co-occurrence (shared papers).
+**Generated:** 42 concepts, 404 relationships from 18539 papers. Edges = co-occurrence (shared papers).
 
 ## Top concepts
 
 | Concept | Kind | Papers |
 |----------|------|--------|
-| framework | curated | 3125 |
-| Ai Literacy Pedagogy | taxonomy | 2049 |
-| Ai Literacy Construct | taxonomy | 1546 |
-| Assessment | taxonomy | 1186 |
-| Program Evaluation | taxonomy | 1168 |
-| Learning Design | taxonomy | 1139 |
-| Compliance | taxonomy | 1001 |
-| qualitative | curated | 991 |
-| Generative Ai Skills | taxonomy | 965 |
-| survey | curated | 872 |
-| Workforce Upskilling | taxonomy | 784 |
-| Org Implementation | taxonomy | 778 |
-| Teacher Ai Literacy | taxonomy | 752 |
-| Attitudes Trust | taxonomy | 735 |
-| Higher Education | taxonomy | 695 |
-| Adoption Behavior | taxonomy | 680 |
-| quantitative | curated | 661 |
+| framework | curated | 3823 |
+| Ai Literacy Pedagogy | taxonomy | 2462 |
+| Ai Literacy Construct | taxonomy | 1899 |
+| Program Evaluation | taxonomy | 1361 |
+| Assessment | taxonomy | 1302 |
+| qualitative | curated | 1249 |
+| Learning Design | taxonomy | 1213 |
+| survey | curated | 1143 |
+| Compliance | taxonomy | 1080 |
+| Generative Ai Skills | taxonomy | 1032 |
+| Attitudes Trust | taxonomy | 936 |
+| quantitative | curated | 880 |
+| Workforce Upskilling | taxonomy | 837 |
+| Org Implementation | taxonomy | 819 |
+| Teacher Ai Literacy | taxonomy | 792 |
+| Higher Education | taxonomy | 780 |
+| Adoption Behavior | taxonomy | 701 |
+| literature review | curated | 637 |
+| systematic review | curated | 637 |
 | Tooling | taxonomy | 579 |
-| Professional Education | taxonomy | 538 |
-| systematic review | curated | 489 |
-| literature review | curated | 479 |
-| Lifelong Learning | taxonomy | 453 |
-| Roi Measurement | taxonomy | 447 |
-| Sme Training | taxonomy | 436 |
-| case study | curated | 415 |
-| Critical Ai Literacy | taxonomy | 377 |
-| K12 Education | taxonomy | 349 |
-| dataset | curated | 341 |
-| benchmark | curated | 268 |
-| taxonomy | curated | 195 |
-| experiment | curated | 163 |
-| interview | curated | 97 |
-| mixed methods | curated | 68 |
-| reproducibility | curated | 47 |
-| peer review | curated | 44 |
-| triangulation | curated | 36 |
-| research gap | curated | 28 |
-| grounded theory | curated | 16 |
-| open access | curated | 15 |
-| Survey | taxonomy | 0 |
+| Professional Education | taxonomy | 570 |
+| Lifelong Learning | taxonomy | 482 |
+| case study | curated | 474 |
+| Sme Training | taxonomy | 456 |
+| Roi Measurement | taxonomy | 455 |
+| Critical Ai Literacy | taxonomy | 423 |
+| dataset | curated | 405 |
+| K12 Education | taxonomy | 360 |
+| benchmark | curated | 285 |
+| taxonomy | curated | 216 |
+| experiment | curated | 183 |
+| interview | curated | 130 |
+| mixed methods | curated | 92 |
+| peer review | curated | 58 |
+| reproducibility | curated | 56 |
+| triangulation | curated | 54 |
+| research gap | curated | 35 |
+| grounded theory | curated | 21 |
+| open access | curated | 17 |
+| meta analysis | curated | 1 |
 
 ## Relationships (top concepts → related concepts)
 
 ### framework
 
-- Ai Literacy Construct — 713 shared paper(s)
-- Ai Literacy Pedagogy — 375 shared paper(s)
-- qualitative — 284 shared paper(s)
-- Learning Design — 254 shared paper(s)
-- Compliance — 252 shared paper(s)
-- Assessment — 231 shared paper(s)
-- Generative Ai Skills — 218 shared paper(s)
-- quantitative — 197 shared paper(s)
+- Ai Literacy Construct — 970 shared paper(s)
+- Ai Literacy Pedagogy — 499 shared paper(s)
+- qualitative — 389 shared paper(s)
+- Learning Design — 284 shared paper(s)
+- Compliance — 284 shared paper(s)
+- survey — 270 shared paper(s)
+- quantitative — 262 shared paper(s)
+- Assessment — 258 shared paper(s)
 
 ### Ai Literacy Pedagogy
 
-- framework — 375 shared paper(s)
-- qualitative — 254 shared paper(s)
-- survey — 148 shared paper(s)
-- quantitative — 135 shared paper(s)
-- literature review — 125 shared paper(s)
-- systematic review — 97 shared paper(s)
-- case study — 74 shared paper(s)
-- experiment — 26 shared paper(s)
+- framework — 499 shared paper(s)
+- qualitative — 324 shared paper(s)
+- survey — 188 shared paper(s)
+- quantitative — 168 shared paper(s)
+- literature review — 156 shared paper(s)
+- systematic review — 156 shared paper(s)
+- case study — 90 shared paper(s)
+- dataset — 35 shared paper(s)
 
 ### Ai Literacy Construct
 
-- framework — 713 shared paper(s)
-- qualitative — 87 shared paper(s)
-- survey — 69 shared paper(s)
-- systematic review — 69 shared paper(s)
-- literature review — 56 shared paper(s)
-- quantitative — 44 shared paper(s)
-- case study — 30 shared paper(s)
-- taxonomy — 29 shared paper(s)
-
-### Assessment
-
-- framework — 231 shared paper(s)
-- survey — 97 shared paper(s)
-- quantitative — 86 shared paper(s)
-- qualitative — 76 shared paper(s)
-- systematic review — 49 shared paper(s)
-- literature review — 27 shared paper(s)
-- case study — 25 shared paper(s)
-- dataset — 25 shared paper(s)
+- framework — 970 shared paper(s)
+- qualitative — 124 shared paper(s)
+- literature review — 123 shared paper(s)
+- systematic review — 118 shared paper(s)
+- survey — 89 shared paper(s)
+- quantitative — 62 shared paper(s)
+- case study — 38 shared paper(s)
+- taxonomy — 32 shared paper(s)
 
 ### Program Evaluation
 
-- framework — 122 shared paper(s)
-- qualitative — 70 shared paper(s)
-- survey — 57 shared paper(s)
-- quantitative — 50 shared paper(s)
-- systematic review — 40 shared paper(s)
-- literature review — 27 shared paper(s)
-- case study — 26 shared paper(s)
-- dataset — 19 shared paper(s)
+- framework — 156 shared paper(s)
+- qualitative — 95 shared paper(s)
+- survey — 76 shared paper(s)
+- quantitative — 68 shared paper(s)
+- systematic review — 43 shared paper(s)
+- case study — 32 shared paper(s)
+- literature review — 30 shared paper(s)
+- dataset — 20 shared paper(s)
 
-### Learning Design
+### Assessment
 
-- framework — 254 shared paper(s)
-- qualitative — 109 shared paper(s)
-- quantitative — 72 shared paper(s)
-- survey — 69 shared paper(s)
-- case study — 49 shared paper(s)
-- systematic review — 31 shared paper(s)
-- literature review — 31 shared paper(s)
-- dataset — 25 shared paper(s)
-
-### Compliance
-
-- framework — 252 shared paper(s)
-- benchmark — 29 shared paper(s)
-- dataset — 25 shared paper(s)
-- survey — 25 shared paper(s)
-- qualitative — 23 shared paper(s)
-- taxonomy — 18 shared paper(s)
-- case study — 15 shared paper(s)
-- literature review — 15 shared paper(s)
+- framework — 258 shared paper(s)
+- survey — 123 shared paper(s)
+- quantitative — 96 shared paper(s)
+- qualitative — 87 shared paper(s)
+- systematic review — 56 shared paper(s)
+- literature review — 32 shared paper(s)
+- dataset — 31 shared paper(s)
+- case study — 27 shared paper(s)
 
 ### qualitative
 
+- framework — 389 shared paper(s)
+- quantitative — 345 shared paper(s)
+- Ai Literacy Pedagogy — 324 shared paper(s)
+- survey — 145 shared paper(s)
+- Ai Literacy Construct — 124 shared paper(s)
+- Learning Design — 120 shared paper(s)
+- case study — 116 shared paper(s)
+- Program Evaluation — 95 shared paper(s)
+
+### Learning Design
+
 - framework — 284 shared paper(s)
-- quantitative — 266 shared paper(s)
-- Ai Literacy Pedagogy — 254 shared paper(s)
-- Learning Design — 109 shared paper(s)
-- survey — 108 shared paper(s)
-- case study — 95 shared paper(s)
-- Ai Literacy Construct — 87 shared paper(s)
-- Assessment — 76 shared paper(s)
-
-### Generative Ai Skills
-
-- framework — 218 shared paper(s)
-- benchmark — 85 shared paper(s)
-- dataset — 57 shared paper(s)
-- qualitative — 47 shared paper(s)
-- taxonomy — 44 shared paper(s)
-- survey — 40 shared paper(s)
-- quantitative — 33 shared paper(s)
-- case study — 31 shared paper(s)
+- qualitative — 120 shared paper(s)
+- quantitative — 84 shared paper(s)
+- survey — 81 shared paper(s)
+- case study — 54 shared paper(s)
+- literature review — 36 shared paper(s)
+- systematic review — 35 shared paper(s)
+- dataset — 28 shared paper(s)
 
 ### survey
 
-- framework — 197 shared paper(s)
-- quantitative — 181 shared paper(s)
-- Ai Literacy Pedagogy — 148 shared paper(s)
-- qualitative — 108 shared paper(s)
-- Higher Education — 106 shared paper(s)
-- Assessment — 97 shared paper(s)
-- Ai Literacy Construct — 69 shared paper(s)
-- Learning Design — 69 shared paper(s)
+- framework — 270 shared paper(s)
+- quantitative — 270 shared paper(s)
+- Ai Literacy Pedagogy — 188 shared paper(s)
+- qualitative — 145 shared paper(s)
+- Higher Education — 136 shared paper(s)
+- Assessment — 123 shared paper(s)
+- Attitudes Trust — 115 shared paper(s)
+- Ai Literacy Construct — 89 shared paper(s)
 
-### Workforce Upskilling
+### Compliance
 
-- framework — 106 shared paper(s)
-- qualitative — 23 shared paper(s)
-- systematic review — 23 shared paper(s)
+- framework — 284 shared paper(s)
+- survey — 35 shared paper(s)
+- qualitative — 32 shared paper(s)
+- benchmark — 30 shared paper(s)
+- dataset — 26 shared paper(s)
 - literature review — 22 shared paper(s)
-- survey — 17 shared paper(s)
-- quantitative — 15 shared paper(s)
-- case study — 9 shared paper(s)
-- dataset — 5 shared paper(s)
+- quantitative — 20 shared paper(s)
+- taxonomy — 19 shared paper(s)
 
-### Org Implementation
+### Generative Ai Skills
 
-- framework — 127 shared paper(s)
-- qualitative — 41 shared paper(s)
-- survey — 41 shared paper(s)
-- literature review — 36 shared paper(s)
-- quantitative — 32 shared paper(s)
-- systematic review — 19 shared paper(s)
-- case study — 16 shared paper(s)
-- dataset — 9 shared paper(s)
-
-### Teacher Ai Literacy
-
-- framework — 93 shared paper(s)
-- qualitative — 64 shared paper(s)
-- survey — 44 shared paper(s)
-- quantitative — 28 shared paper(s)
-- literature review — 26 shared paper(s)
-- systematic review — 25 shared paper(s)
-- case study — 19 shared paper(s)
-- dataset — 12 shared paper(s)
+- framework — 246 shared paper(s)
+- benchmark — 86 shared paper(s)
+- dataset — 63 shared paper(s)
+- qualitative — 56 shared paper(s)
+- survey — 48 shared paper(s)
+- taxonomy — 47 shared paper(s)
+- quantitative — 45 shared paper(s)
+- case study — 35 shared paper(s)
 
 ### Attitudes Trust
 
-- framework — 84 shared paper(s)
-- survey — 49 shared paper(s)
-- qualitative — 37 shared paper(s)
-- experiment — 35 shared paper(s)
-- quantitative — 24 shared paper(s)
-- dataset — 17 shared paper(s)
-- benchmark — 16 shared paper(s)
-- case study — 9 shared paper(s)
-
-### Higher Education
-
-- survey — 106 shared paper(s)
-- framework — 95 shared paper(s)
-- quantitative — 74 shared paper(s)
-- qualitative — 65 shared paper(s)
-- case study — 24 shared paper(s)
+- framework — 151 shared paper(s)
+- survey — 115 shared paper(s)
+- quantitative — 79 shared paper(s)
+- qualitative — 64 shared paper(s)
+- experiment — 36 shared paper(s)
 - dataset — 21 shared paper(s)
-- literature review — 18 shared paper(s)
-- benchmark — 12 shared paper(s)
-
-### Adoption Behavior
-
-- framework — 84 shared paper(s)
-- dataset — 28 shared paper(s)
-- survey — 22 shared paper(s)
-- qualitative — 12 shared paper(s)
-- benchmark — 11 shared paper(s)
-- systematic review — 11 shared paper(s)
-- literature review — 10 shared paper(s)
-- experiment — 7 shared paper(s)
+- literature review — 19 shared paper(s)
+- benchmark — 18 shared paper(s)
 
 ### quantitative
 
-- qualitative — 266 shared paper(s)
-- framework — 197 shared paper(s)
-- survey — 181 shared paper(s)
-- Ai Literacy Pedagogy — 135 shared paper(s)
-- Assessment — 86 shared paper(s)
-- Higher Education — 74 shared paper(s)
-- Learning Design — 72 shared paper(s)
-- Program Evaluation — 50 shared paper(s)
+- qualitative — 345 shared paper(s)
+- survey — 270 shared paper(s)
+- framework — 262 shared paper(s)
+- Ai Literacy Pedagogy — 168 shared paper(s)
+- Higher Education — 100 shared paper(s)
+- Assessment — 96 shared paper(s)
+- Learning Design — 84 shared paper(s)
+- Attitudes Trust — 79 shared paper(s)
+
+### Workforce Upskilling
+
+- framework — 121 shared paper(s)
+- qualitative — 26 shared paper(s)
+- systematic review — 25 shared paper(s)
+- literature review — 24 shared paper(s)
+- survey — 23 shared paper(s)
+- quantitative — 20 shared paper(s)
+- case study — 10 shared paper(s)
+- taxonomy — 6 shared paper(s)
+
+### Org Implementation
+
+- framework — 143 shared paper(s)
+- qualitative — 48 shared paper(s)
+- survey — 45 shared paper(s)
+- literature review — 40 shared paper(s)
+- quantitative — 35 shared paper(s)
+- systematic review — 20 shared paper(s)
+- case study — 18 shared paper(s)
+- dataset — 10 shared paper(s)
+
+### Teacher Ai Literacy
+
+- framework — 101 shared paper(s)
+- qualitative — 77 shared paper(s)
+- survey — 48 shared paper(s)
+- quantitative — 33 shared paper(s)
+- literature review — 30 shared paper(s)
+- systematic review — 28 shared paper(s)
+- case study — 22 shared paper(s)
+- dataset — 13 shared paper(s)
+
+### Higher Education
+
+- survey — 136 shared paper(s)
+- framework — 108 shared paper(s)
+- quantitative — 100 shared paper(s)
+- qualitative — 74 shared paper(s)
+- case study — 27 shared paper(s)
+- dataset — 23 shared paper(s)
+- literature review — 23 shared paper(s)
+- systematic review — 16 shared paper(s)
+
+### Adoption Behavior
+
+- framework — 91 shared paper(s)
+- survey — 30 shared paper(s)
+- dataset — 29 shared paper(s)
+- quantitative — 14 shared paper(s)
+- qualitative — 13 shared paper(s)
+- benchmark — 12 shared paper(s)
+- literature review — 12 shared paper(s)
+- systematic review — 11 shared paper(s)
+
+### literature review
+
+- framework — 247 shared paper(s)
+- Ai Literacy Pedagogy — 156 shared paper(s)
+- Ai Literacy Construct — 123 shared paper(s)
+- systematic review — 99 shared paper(s)
+- qualitative — 83 shared paper(s)
+- Org Implementation — 40 shared paper(s)
+- Learning Design — 36 shared paper(s)
+- Assessment — 32 shared paper(s)
+
+### systematic review
+
+- framework — 168 shared paper(s)
+- Ai Literacy Pedagogy — 156 shared paper(s)
+- Ai Literacy Construct — 118 shared paper(s)
+- literature review — 99 shared paper(s)
+- qualitative — 56 shared paper(s)
+- Assessment — 56 shared paper(s)
+- Program Evaluation — 43 shared paper(s)
+- quantitative — 42 shared paper(s)
 
 ### Tooling
 
@@ -249,80 +271,58 @@
 
 ### Professional Education
 
-- framework — 89 shared paper(s)
-- qualitative — 23 shared paper(s)
-- survey — 22 shared paper(s)
-- quantitative — 15 shared paper(s)
+- framework — 102 shared paper(s)
+- survey — 31 shared paper(s)
+- qualitative — 24 shared paper(s)
+- dataset — 20 shared paper(s)
+- quantitative — 16 shared paper(s)
 - literature review — 12 shared paper(s)
+- systematic review — 12 shared paper(s)
 - case study — 12 shared paper(s)
-- systematic review — 11 shared paper(s)
-- interview — 11 shared paper(s)
-
-### systematic review
-
-- framework — 107 shared paper(s)
-- Ai Literacy Pedagogy — 97 shared paper(s)
-- literature review — 73 shared paper(s)
-- Ai Literacy Construct — 69 shared paper(s)
-- Assessment — 49 shared paper(s)
-- Program Evaluation — 40 shared paper(s)
-- qualitative — 36 shared paper(s)
-- Learning Design — 31 shared paper(s)
-
-### literature review
-
-- framework — 169 shared paper(s)
-- Ai Literacy Pedagogy — 125 shared paper(s)
-- systematic review — 73 shared paper(s)
-- Ai Literacy Construct — 56 shared paper(s)
-- qualitative — 52 shared paper(s)
-- Org Implementation — 36 shared paper(s)
-- Learning Design — 31 shared paper(s)
-- Assessment — 27 shared paper(s)
 
 ### Lifelong Learning
 
-- framework — 47 shared paper(s)
-- survey — 14 shared paper(s)
-- literature review — 12 shared paper(s)
-- qualitative — 10 shared paper(s)
-- case study — 8 shared paper(s)
-- systematic review — 8 shared paper(s)
-- taxonomy — 3 shared paper(s)
-- dataset — 3 shared paper(s)
-
-### Roi Measurement
-
-- framework — 40 shared paper(s)
-- dataset — 14 shared paper(s)
-- systematic review — 12 shared paper(s)
-- survey — 11 shared paper(s)
-- case study — 7 shared paper(s)
-- quantitative — 7 shared paper(s)
-- benchmark — 6 shared paper(s)
-- qualitative — 6 shared paper(s)
-
-### Sme Training
-
-- framework — 49 shared paper(s)
-- qualitative — 15 shared paper(s)
-- case study — 14 shared paper(s)
+- framework — 53 shared paper(s)
+- survey — 19 shared paper(s)
+- qualitative — 16 shared paper(s)
 - literature review — 13 shared paper(s)
-- survey — 12 shared paper(s)
 - systematic review — 9 shared paper(s)
-- quantitative — 7 shared paper(s)
-- interview — 4 shared paper(s)
+- case study — 8 shared paper(s)
+- dataset — 4 shared paper(s)
+- taxonomy — 3 shared paper(s)
 
 ### case study
 
-- framework — 112 shared paper(s)
-- qualitative — 95 shared paper(s)
-- Ai Literacy Pedagogy — 74 shared paper(s)
-- Learning Design — 49 shared paper(s)
-- Generative Ai Skills — 31 shared paper(s)
-- Ai Literacy Construct — 30 shared paper(s)
-- Program Evaluation — 26 shared paper(s)
-- Assessment — 25 shared paper(s)
+- framework — 126 shared paper(s)
+- qualitative — 116 shared paper(s)
+- Ai Literacy Pedagogy — 90 shared paper(s)
+- Learning Design — 54 shared paper(s)
+- Ai Literacy Construct — 38 shared paper(s)
+- Generative Ai Skills — 35 shared paper(s)
+- Program Evaluation — 32 shared paper(s)
+- survey — 28 shared paper(s)
+
+### Sme Training
+
+- framework — 55 shared paper(s)
+- qualitative — 19 shared paper(s)
+- literature review — 14 shared paper(s)
+- case study — 14 shared paper(s)
+- survey — 13 shared paper(s)
+- systematic review — 10 shared paper(s)
+- quantitative — 8 shared paper(s)
+- interview — 4 shared paper(s)
+
+### Roi Measurement
+
+- framework — 45 shared paper(s)
+- dataset — 15 shared paper(s)
+- survey — 12 shared paper(s)
+- systematic review — 12 shared paper(s)
+- quantitative — 8 shared paper(s)
+- case study — 7 shared paper(s)
+- benchmark — 6 shared paper(s)
+- qualitative — 6 shared paper(s)
 
 
 Generated by `tools/relate_concepts.py` — do not edit by hand.

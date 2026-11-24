@@ -1,21 +1,21 @@
 # Concept Graph Analysis
 
-**Generated:** 42 nodes, 387 edges, 1 components, 1 communities (modularity -661.753). Edges = co-occurrence.
+**Generated:** 42 nodes, 404 edges, 1 components, 1 communities (modularity -1002.711). Edges = co-occurrence.
 
 ## Top hubs (by PageRank)
 
-- **framework** — PR 0.1823, degree 38, df 3125
-- **qualitative** — PR 0.0791, degree 38, df 991
-- **survey** — PR 0.0604, degree 35, df 872
-- **quantitative** — PR 0.0585, degree 36, df 661
-- **Ai Literacy Pedagogy** — PR 0.0521, degree 18, df 2049
-- **Ai Literacy Construct** — PR 0.0453, degree 18, df 1546
-- **literature review** — PR 0.0365, degree 37, df 479
-- **systematic review** — PR 0.0339, degree 32, df 489
-- **case study** — PR 0.0317, degree 34, df 415
-- **Learning Design** — PR 0.0299, degree 18, df 1139
-- **dataset** — PR 0.0286, degree 32, df 341
-- **Assessment** — PR 0.0282, degree 17, df 1186
+- **framework** — PR 0.1798, degree 38, df 3823
+- **qualitative** — PR 0.0812, degree 38, df 1249
+- **survey** — PR 0.0641, degree 36, df 1143
+- **quantitative** — PR 0.0619, degree 37, df 880
+- **Ai Literacy Pedagogy** — PR 0.0541, degree 19, df 2462
+- **Ai Literacy Construct** — PR 0.0499, degree 19, df 1899
+- **literature review** — PR 0.0386, degree 37, df 637
+- **systematic review** — PR 0.0366, degree 35, df 637
+- **case study** — PR 0.0292, degree 34, df 474
+- **dataset** — PR 0.0277, degree 33, df 405
+- **Learning Design** — PR 0.0269, degree 18, df 1213
+- **Assessment** — PR 0.0261, degree 18, df 1302
 
 ## Bridge nodes (high betweenness — connect clusters)
 
@@ -23,25 +23,25 @@
 - qualitative
 - literature review
 - quantitative
-- survey
 - systematic review
-- case study
+- survey
 - dataset
+- case study
 - benchmark
 - taxonomy
 
 ## Bridge edges (high edge-betweenness)
 
-- framework ↔ grounded theory (weight 6, EB 7.2595)
-- qualitative ↔ grounded theory (weight 5, EB 7.2595)
-- framework ↔ open access (weight 4, EB 7.1286)
-- qualitative ↔ open access (weight 2, EB 7.1286)
-- literature review ↔ open access (weight 2, EB 6.8786)
-- quantitative ↔ grounded theory (weight 2, EB 6.6762)
-- systematic review ↔ open access (weight 2, EB 6.0)
-- framework ↔ K12 Education (weight 23, EB 5.9857)
-- qualitative ↔ K12 Education (weight 7, EB 5.9857)
-- framework ↔ research gap (weight 11, EB 5.8697)
+- framework ↔ open access (weight 6, EB 6.4623)
+- qualitative ↔ open access (weight 2, EB 6.4623)
+- literature review ↔ open access (weight 2, EB 6.2956)
+- systematic review ↔ open access (weight 3, EB 6.0278)
+- framework ↔ grounded theory (weight 9, EB 5.7283)
+- qualitative ↔ grounded theory (weight 9, EB 5.7283)
+- quantitative ↔ grounded theory (weight 2, EB 5.5616)
+- framework ↔ K12 Education (weight 25, EB 5.1548)
+- qualitative ↔ K12 Education (weight 8, EB 5.1548)
+- dataset ↔ grounded theory (weight 2, EB 5.1038)
 
 ## Communities (clusters of related concepts)
 

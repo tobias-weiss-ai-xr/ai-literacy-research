@@ -5,18 +5,18 @@
       "term": "framework",
       "kind": "curated",
       "seed": true,
-      "df": 3125,
+      "df": 3823,
       "match": {
         "type": "text",
         "forms": [
           "framework"
         ]
       },
-      "papers": 3125,
+      "papers": 3823,
       "top_cells": [
         "ai-literacy-construct/method",
-        "ai-literacy-pedagogy/method",
         "ai-literacy-construct/theory",
+        "ai-literacy-pedagogy/method",
         "ai-literacy-pedagogy/theory"
       ]
     },
@@ -24,7 +24,7 @@
       "term": "Ai Literacy Pedagogy",
       "kind": "taxonomy",
       "seed": true,
-      "df": 2049,
+      "df": 2462,
       "match": {
         "type": "field",
         "field": "category",
@@ -36,13 +36,13 @@
         "ai-literacy-pedagogy/application",
         "ai-literacy-pedagogy/systems"
       ],
-      "papers": 2049
+      "papers": 2462
     },
     {
       "term": "Ai Literacy Construct",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1546,
+      "df": 1899,
       "match": {
         "type": "field",
         "field": "category",
@@ -54,31 +54,13 @@
         "ai-literacy-construct/systems",
         "ai-literacy-construct/application"
       ],
-      "papers": 1546
-    },
-    {
-      "term": "Assessment",
-      "kind": "taxonomy",
-      "seed": true,
-      "df": 1186,
-      "match": {
-        "type": "field",
-        "field": "category",
-        "value": "assessment"
-      },
-      "top_cells": [
-        "assessment/method",
-        "assessment/theory",
-        "assessment/application",
-        "assessment/systems"
-      ],
-      "papers": 1186
+      "papers": 1899
     },
     {
       "term": "Program Evaluation",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1168,
+      "df": 1361,
       "match": {
         "type": "field",
         "field": "category",
@@ -90,13 +72,50 @@
         "program-evaluation/theory",
         "program-evaluation/systems"
       ],
-      "papers": 1168
+      "papers": 1361
+    },
+    {
+      "term": "Assessment",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 1302,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "assessment"
+      },
+      "top_cells": [
+        "assessment/method",
+        "assessment/theory",
+        "assessment/application",
+        "assessment/systems"
+      ],
+      "papers": 1302
+    },
+    {
+      "term": "qualitative",
+      "kind": "curated",
+      "seed": true,
+      "df": 1249,
+      "match": {
+        "type": "text",
+        "forms": [
+          "qualitative"
+        ]
+      },
+      "papers": 1249,
+      "top_cells": [
+        "ai-literacy-pedagogy/method",
+        "ai-literacy-pedagogy/theory",
+        "program-evaluation/method",
+        "learning-design/method"
+      ]
     },
     {
       "term": "Learning Design",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1139,
+      "df": 1213,
       "match": {
         "type": "field",
         "field": "category",
@@ -108,13 +127,32 @@
         "learning-design/application",
         "learning-design/systems"
       ],
-      "papers": 1139
+      "papers": 1213
+    },
+    {
+      "term": "survey",
+      "kind": "curated",
+      "seed": true,
+      "df": 1143,
+      "match": {
+        "type": "text",
+        "forms": [
+          "survey"
+        ]
+      },
+      "papers": 1143,
+      "top_cells": [
+        "ai-literacy-pedagogy/method",
+        "assessment/method",
+        "learning-design/method",
+        "ai-literacy-pedagogy/theory"
+      ]
     },
     {
       "term": "Compliance",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1001,
+      "df": 1080,
       "match": {
         "type": "field",
         "field": "category",
@@ -123,60 +161,59 @@
       "top_cells": [
         "compliance/application",
         "compliance/method",
-        "compliance/systems",
-        "compliance/theory"
+        "compliance/theory",
+        "compliance/systems"
       ],
-      "papers": 1001
-    },
-    {
-      "term": "qualitative",
-      "kind": "curated",
-      "seed": true,
-      "df": 991,
-      "match": {
-        "type": "text",
-        "forms": [
-          "qualitative"
-        ]
-      },
-      "papers": 991,
-      "top_cells": [
-        "ai-literacy-pedagogy/method",
-        "ai-literacy-pedagogy/theory",
-        "learning-design/method",
-        "program-evaluation/method"
-      ]
+      "papers": 1080
     },
     {
       "term": "Generative Ai Skills",
       "kind": "taxonomy",
       "seed": true,
-      "df": 965,
+      "df": 1032,
       "match": {
         "type": "field",
         "field": "category",
         "value": "generative-ai-skills"
       },
       "top_cells": [
-        "generative-ai-skills/systems",
         "generative-ai-skills/method",
+        "generative-ai-skills/systems",
         "generative-ai-skills/application",
         "generative-ai-skills/theory"
       ],
-      "papers": 965
+      "papers": 1032
     },
     {
-      "term": "survey",
+      "term": "Attitudes Trust",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 936,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "attitudes-trust"
+      },
+      "top_cells": [
+        "attitudes-trust/method",
+        "attitudes-trust/theory",
+        "attitudes-trust/systems",
+        "attitudes-trust/application"
+      ],
+      "papers": 936
+    },
+    {
+      "term": "quantitative",
       "kind": "curated",
       "seed": true,
-      "df": 872,
+      "df": 880,
       "match": {
         "type": "text",
         "forms": [
-          "survey"
+          "quantitative"
         ]
       },
-      "papers": 872,
+      "papers": 880,
       "top_cells": [
         "ai-literacy-pedagogy/method",
         "assessment/method",
@@ -188,7 +225,7 @@
       "term": "Workforce Upskilling",
       "kind": "taxonomy",
       "seed": true,
-      "df": 784,
+      "df": 837,
       "match": {
         "type": "field",
         "field": "category",
@@ -198,15 +235,15 @@
         "workforce-upskilling/method",
         "workforce-upskilling/application",
         "workforce-upskilling/systems",
-        "workforce-upskilling/review"
+        "workforce-upskilling/theory"
       ],
-      "papers": 784
+      "papers": 837
     },
     {
       "term": "Org Implementation",
       "kind": "taxonomy",
       "seed": true,
-      "df": 778,
+      "df": 819,
       "match": {
         "type": "field",
         "field": "category",
@@ -218,13 +255,13 @@
         "org-implementation/theory",
         "org-implementation/systems"
       ],
-      "papers": 778
+      "papers": 819
     },
     {
       "term": "Teacher Ai Literacy",
       "kind": "taxonomy",
       "seed": true,
-      "df": 752,
+      "df": 792,
       "match": {
         "type": "field",
         "field": "category",
@@ -236,31 +273,13 @@
         "teacher-ai-literacy/application",
         "teacher-ai-literacy/theory"
       ],
-      "papers": 752
-    },
-    {
-      "term": "Attitudes Trust",
-      "kind": "taxonomy",
-      "seed": true,
-      "df": 735,
-      "match": {
-        "type": "field",
-        "field": "category",
-        "value": "attitudes-trust"
-      },
-      "top_cells": [
-        "attitudes-trust/method",
-        "attitudes-trust/systems",
-        "attitudes-trust/application",
-        "attitudes-trust/mechanism"
-      ],
-      "papers": 735
+      "papers": 792
     },
     {
       "term": "Higher Education",
       "kind": "taxonomy",
       "seed": true,
-      "df": 695,
+      "df": 780,
       "match": {
         "type": "field",
         "field": "category",
@@ -272,43 +291,62 @@
         "higher-education/application",
         "higher-education/systems"
       ],
-      "papers": 695
+      "papers": 780
     },
     {
       "term": "Adoption Behavior",
       "kind": "taxonomy",
       "seed": true,
-      "df": 680,
+      "df": 701,
       "match": {
         "type": "field",
         "field": "category",
         "value": "adoption-behavior"
       },
       "top_cells": [
-        "adoption-behavior/application",
         "adoption-behavior/method",
+        "adoption-behavior/application",
         "adoption-behavior/systems",
         "adoption-behavior/theory"
       ],
-      "papers": 680
+      "papers": 701
     },
     {
-      "term": "quantitative",
+      "term": "literature review",
       "kind": "curated",
       "seed": true,
-      "df": 661,
+      "df": 637,
       "match": {
         "type": "text",
         "forms": [
-          "quantitative"
+          "literature review"
         ]
       },
-      "papers": 661,
+      "papers": 637,
       "top_cells": [
         "ai-literacy-pedagogy/method",
-        "assessment/method",
-        "learning-design/method",
+        "ai-literacy-construct/method",
+        "ai-literacy-construct/theory",
         "ai-literacy-pedagogy/theory"
+      ]
+    },
+    {
+      "term": "systematic review",
+      "kind": "curated",
+      "seed": true,
+      "df": 637,
+      "match": {
+        "type": "text",
+        "forms": [
+          "systematic review"
+        ]
+      },
+      "papers": 637,
+      "top_cells": [
+        "ai-literacy-pedagogy/method",
+        "ai-literacy-construct/method",
+        "ai-literacy-construct/review",
+        "program-evaluation/review"
       ]
     },
     {
@@ -333,7 +371,7 @@
       "term": "Professional Education",
       "kind": "taxonomy",
       "seed": true,
-      "df": 538,
+      "df": 570,
       "match": {
         "type": "field",
         "field": "category",
@@ -345,51 +383,13 @@
         "professional-education/theory",
         "professional-education/systems"
       ],
-      "papers": 538
-    },
-    {
-      "term": "systematic review",
-      "kind": "curated",
-      "seed": true,
-      "df": 489,
-      "match": {
-        "type": "text",
-        "forms": [
-          "systematic review"
-        ]
-      },
-      "papers": 489,
-      "top_cells": [
-        "ai-literacy-construct/review",
-        "ai-literacy-pedagogy/method",
-        "program-evaluation/review",
-        "ai-literacy-pedagogy/review"
-      ]
-    },
-    {
-      "term": "literature review",
-      "kind": "curated",
-      "seed": true,
-      "df": 479,
-      "match": {
-        "type": "text",
-        "forms": [
-          "literature review"
-        ]
-      },
-      "papers": 479,
-      "top_cells": [
-        "ai-literacy-pedagogy/method",
-        "ai-literacy-pedagogy/theory",
-        "ai-literacy-construct/method",
-        "learning-design/method"
-      ]
+      "papers": 570
     },
     {
       "term": "Lifelong Learning",
       "kind": "taxonomy",
       "seed": true,
-      "df": 453,
+      "df": 482,
       "match": {
         "type": "field",
         "field": "category",
@@ -401,13 +401,50 @@
         "lifelong-learning/systems",
         "lifelong-learning/theory"
       ],
-      "papers": 453
+      "papers": 482
+    },
+    {
+      "term": "case study",
+      "kind": "curated",
+      "seed": true,
+      "df": 474,
+      "match": {
+        "type": "text",
+        "forms": [
+          "case study"
+        ]
+      },
+      "papers": 474,
+      "top_cells": [
+        "ai-literacy-pedagogy/method",
+        "ai-literacy-pedagogy/application",
+        "higher-education/application",
+        "generative-ai-skills/application"
+      ]
+    },
+    {
+      "term": "Sme Training",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 456,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "sme-training"
+      },
+      "top_cells": [
+        "sme-training/method",
+        "sme-training/application",
+        "sme-training/systems",
+        "sme-training/theory"
+      ],
+      "papers": 456
     },
     {
       "term": "Roi Measurement",
       "kind": "taxonomy",
       "seed": true,
-      "df": 447,
+      "df": 455,
       "match": {
         "type": "field",
         "field": "category",
@@ -419,50 +456,13 @@
         "roi-measurement/systems",
         "roi-measurement/theory"
       ],
-      "papers": 447
-    },
-    {
-      "term": "Sme Training",
-      "kind": "taxonomy",
-      "seed": true,
-      "df": 436,
-      "match": {
-        "type": "field",
-        "field": "category",
-        "value": "sme-training"
-      },
-      "top_cells": [
-        "sme-training/application",
-        "sme-training/method",
-        "sme-training/systems",
-        "sme-training/theory"
-      ],
-      "papers": 436
-    },
-    {
-      "term": "case study",
-      "kind": "curated",
-      "seed": true,
-      "df": 415,
-      "match": {
-        "type": "text",
-        "forms": [
-          "case study"
-        ]
-      },
-      "papers": 415,
-      "top_cells": [
-        "ai-literacy-pedagogy/method",
-        "generative-ai-skills/application",
-        "ai-literacy-pedagogy/application",
-        "higher-education/application"
-      ]
+      "papers": 455
     },
     {
       "term": "Critical Ai Literacy",
       "kind": "taxonomy",
       "seed": true,
-      "df": 377,
+      "df": 423,
       "match": {
         "type": "field",
         "field": "category",
@@ -474,13 +474,32 @@
         "critical-ai-literacy/systems",
         "critical-ai-literacy/theory"
       ],
-      "papers": 377
+      "papers": 423
+    },
+    {
+      "term": "dataset",
+      "kind": "curated",
+      "seed": true,
+      "df": 405,
+      "match": {
+        "type": "text",
+        "forms": [
+          "dataset"
+        ]
+      },
+      "papers": 405,
+      "top_cells": [
+        "generative-ai-skills/systems",
+        "ai-literacy-pedagogy/method",
+        "compliance/application",
+        "generative-ai-skills/application"
+      ]
     },
     {
       "term": "K12 Education",
       "kind": "taxonomy",
       "seed": true,
-      "df": 349,
+      "df": 360,
       "match": {
         "type": "field",
         "field": "category",
@@ -492,39 +511,20 @@
         "k12-education/application",
         "k12-education/theory"
       ],
-      "papers": 349
-    },
-    {
-      "term": "dataset",
-      "kind": "curated",
-      "seed": true,
-      "df": 341,
-      "match": {
-        "type": "text",
-        "forms": [
-          "dataset"
-        ]
-      },
-      "papers": 341,
-      "top_cells": [
-        "generative-ai-skills/systems",
-        "compliance/application",
-        "generative-ai-skills/application",
-        "assessment/method"
-      ]
+      "papers": 360
     },
     {
       "term": "benchmark",
       "kind": "curated",
       "seed": true,
-      "df": 268,
+      "df": 285,
       "match": {
         "type": "text",
         "forms": [
           "benchmark"
         ]
       },
-      "papers": 268,
+      "papers": 285,
       "top_cells": [
         "generative-ai-skills/application",
         "generative-ai-skills/systems",
@@ -536,90 +536,109 @@
       "term": "taxonomy",
       "kind": "curated",
       "seed": true,
-      "df": 195,
+      "df": 216,
       "match": {
         "type": "text",
         "forms": [
           "taxonomy"
         ]
       },
-      "papers": 195,
+      "papers": 216,
       "top_cells": [
-        "generative-ai-skills/systems",
         "ai-literacy-construct/method",
+        "generative-ai-skills/systems",
         "ai-literacy-pedagogy/method",
-        "generative-ai-skills/application"
+        "learning-design/method"
       ]
     },
     {
       "term": "experiment",
       "kind": "curated",
       "seed": true,
-      "df": 163,
+      "df": 183,
       "match": {
         "type": "text",
         "forms": [
           "experiment"
         ]
       },
-      "papers": 163,
+      "papers": 183,
       "top_cells": [
         "ai-literacy-pedagogy/method",
         "attitudes-trust/systems",
         "generative-ai-skills/systems",
-        "attitudes-trust/method"
+        "generative-ai-skills/method"
       ]
     },
     {
       "term": "interview",
       "kind": "curated",
       "seed": true,
-      "df": 97,
+      "df": 130,
       "match": {
         "type": "text",
         "forms": [
           "interview"
         ]
       },
-      "papers": 97,
+      "papers": 130,
       "top_cells": [
         "ai-literacy-pedagogy/theory",
-        "higher-education/theory",
-        "professional-education/theory",
-        "learning-design/method"
+        "assessment/method",
+        "ai-literacy-pedagogy/method",
+        "program-evaluation/method"
       ]
     },
     {
       "term": "mixed methods",
       "kind": "curated",
       "seed": true,
-      "df": 68,
+      "df": 92,
       "match": {
         "type": "text",
         "forms": [
           "mixed methods"
         ]
       },
-      "papers": 68,
+      "papers": 92,
       "top_cells": [
         "ai-literacy-pedagogy/method",
+        "ai-literacy-construct/method",
         "learning-design/method",
-        "program-evaluation/method",
-        "assessment/theory"
+        "program-evaluation/method"
+      ]
+    },
+    {
+      "term": "peer review",
+      "kind": "curated",
+      "seed": true,
+      "df": 58,
+      "match": {
+        "type": "text",
+        "forms": [
+          "peer review"
+        ]
+      },
+      "papers": 58,
+      "top_cells": [
+        "ai-literacy-pedagogy/method",
+        "ai-literacy-pedagogy/survey",
+        "ai-literacy-construct/method",
+        "learning-design/theory"
       ]
     },
     {
       "term": "reproducibility",
       "kind": "curated",
       "seed": true,
-      "df": 47,
+      "df": 56,
       "match": {
         "type": "text",
         "forms": [
           "reproducibility"
         ]
       },
-      "papers": 47,
+      "papers": 56,
       "top_cells": [
         "ai-literacy-pedagogy/method",
         "ai-literacy-construct/method",
@@ -628,36 +647,17 @@
       ]
     },
     {
-      "term": "peer review",
-      "kind": "curated",
-      "seed": true,
-      "df": 44,
-      "match": {
-        "type": "text",
-        "forms": [
-          "peer review"
-        ]
-      },
-      "papers": 44,
-      "top_cells": [
-        "ai-literacy-pedagogy/method",
-        "higher-education/development",
-        "higher-education/systems",
-        "professional-education/systems"
-      ]
-    },
-    {
       "term": "triangulation",
       "kind": "curated",
       "seed": true,
-      "df": 36,
+      "df": 54,
       "match": {
         "type": "text",
         "forms": [
           "triangulation"
         ]
       },
-      "papers": 36,
+      "papers": 54,
       "top_cells": [
         "learning-design/method",
         "program-evaluation/method",
@@ -669,18 +669,18 @@
       "term": "research gap",
       "kind": "curated",
       "seed": true,
-      "df": 28,
+      "df": 35,
       "match": {
         "type": "text",
         "forms": [
           "research gap"
         ]
       },
-      "papers": 28,
+      "papers": 35,
       "top_cells": [
         "ai-literacy-construct/method",
-        "ai-literacy-pedagogy/theory",
         "ai-literacy-pedagogy/method",
+        "ai-literacy-pedagogy/theory",
         "professional-education/theory"
       ]
     },
@@ -688,14 +688,14 @@
       "term": "grounded theory",
       "kind": "curated",
       "seed": true,
-      "df": 16,
+      "df": 21,
       "match": {
         "type": "text",
         "forms": [
           "grounded theory"
         ]
       },
-      "papers": 16,
+      "papers": 21,
       "top_cells": [
         "learning-design/theory",
         "assessment/theory",
@@ -707,19 +707,35 @@
       "term": "open access",
       "kind": "curated",
       "seed": true,
-      "df": 15,
+      "df": 17,
       "match": {
         "type": "text",
         "forms": [
           "open access"
         ]
       },
-      "papers": 15,
+      "papers": 17,
       "top_cells": [
         "ai-literacy-pedagogy/method",
         "ai-literacy-pedagogy/theory",
-        "ai-literacy-pedagogy/mechanism",
-        "learning-design/mechanism"
+        "ai-literacy-construct/method",
+        "ai-literacy-pedagogy/mechanism"
+      ]
+    },
+    {
+      "term": "meta analysis",
+      "kind": "curated",
+      "seed": true,
+      "df": 1,
+      "match": {
+        "type": "text",
+        "forms": [
+          "meta analysis"
+        ]
+      },
+      "papers": 1,
+      "top_cells": [
+        "ai-literacy-pedagogy/method"
       ]
     },
     {
@@ -747,20 +763,6 @@
       },
       "top_cells": [],
       "papers": 0
-    },
-    {
-      "term": "meta analysis",
-      "kind": "curated",
-      "seed": true,
-      "df": 0,
-      "match": {
-        "type": "text",
-        "forms": [
-          "meta analysis"
-        ]
-      },
-      "papers": 0,
-      "top_cells": []
     }
   ]
 }

@@ -454889,3 +454889,980 @@ papers:
     self-efficacy in AI-assisted language education and inform the design and delivery
     of targeted AI literacy training for teacher education programs.
   venue: International Journal of TESOL & Education
+- title: 'Correction: On sentiment recognition mechanism in Black Myth: Wukong player
+    communication on Youtube'
+  date: 2025-11
+  url: https://doi.org/10.3389/fpsyg.2025.1729713
+  category: ai-literacy-construct
+  subcategory: theory
+  authors:
+  - QinLi Tang
+  - XueJiao Bai
+  - Feng Gan
+  abstract: 'This study investigates the emotional communication mechanisms and community
+    interaction patterns found in audience comments on the globally popular game Black
+    Myth: Wukong. It addresses two core questions: (1) How can we quantitatively analyze
+    emotional expression and social interaction within player comments? (2) How can
+    we build a multidimensional framework to detect bot-like behaviors accurately?
+    The overarching goal is to establish theoretical links between game review data,
+    emotional mechanisms, and community behavior dynamics. In the context of the global
+    digital gaming boom, Black Myth: Wukong, a domestically developed Chinese game,
+    has seen phenomenal commercial success-over 20.5 million units sold on Steam and
+    multiple awards at The Game Awards. However, the mechanisms behind its cultural
+    impact and market performance remain underexplored. Prior studies present several
+    disciplinary limitations: communication studies focus primarily on symbolic decoding
+    (Hengbo, 2024), industrial economics on sales metrics, and social computing on
+    user representation models (Nurrosyidah and Wang, 2025). This study adopts an
+    interdisciplinary 2 Literature review: the relationship between games and media,
+    and comment interaction patterns With the continuous development of digital media,
+    video games have evolved from traditional entertainment forms into a highly interactive
+    medium and now constitute a central component of contemporary digital culture.
+    Unlike traditional media such as film and television, which operate through one-way
+    information transmission, video games offer immersion and interactivity, affording
+    users a deeper sense of participation and communal experience. Yılmaz et al. (2022)
+    argue that these media attributes position games not merely as entertainment but
+    also as pivotal platforms for cross-cultural communication and social bonding.
+    Cerezo-Pizarro et al. (2023) further note that games, through their integration
+    of diverse media forms, interactivity, replayability, and embedded narratives,
+    offer unparalleled capacities for cultural expression and real-world engagement.
+    Within this media ecology, user comments have emerged as a key conduit linking
+    players to game communities. Far beyond expressions of individual opinion, these
+    comments now operate as affective nodes that bind digital communities. Naab (2022)
+    shows that the emotional tone of comments significantly shapes other users'' experiences
+    and decisions, while Chandrasekaran et al. (2025) demonstrate that social actions
+    like likes and replies promote emotional resonance and help stabilize virtual
+    community structures. Building on this foundation, this study adopts the Appraisal
+    Theory of Emotion (Hu et al., 2023) as its core framework for analyzing emotional
+    expression. This theory asserts that emotional responses stem not from stimuli
+    per se but from individuals'' subjective evaluations of meaning. In the gaming
+    context, players'' emotional reactions to narrative, mechanics, or community discourse
+    are shaped by rapid cognitive judgments-e.g., whether the experience aligns with
+    expectations or generates personal resonance. This cognitiveemotional loop underlies
+    sentiment formation and contributes to the social energy sustaining digital community
+    participation. To investigate how these emotional responses evolve into structural
+    community patterns, this study also introduces Social Network Theory (Song et
+    al., 2023) as the basis for modeling interaction. According to this framework,
+    users form dynamic relational networks through actions like likes, replies, and
+    mentions, where certain high-centrality users (e.g., KOLs or "social avatars")
+    exhibit stronger influence in shaping emotional climates and group behavior. By
+    integrating sentiment intensity with network metrics, the study identifies not
+    only opinion leaders but also abnormal diffusion nodes. While prior literature
+    provides valuable groundwork, it often stops at summarizing emotional dynamics
+    or mapping visible influence, without addressing how emotional flows evolve across
+    time and structure-especially in the presence of manipulation. For example, Ping
+    et al. (2023) note that KOLs guide community discourse through emotional engagement,
+    while Lankes and Stöckl (2023) warn that AI-generated comments blur the boundaries
+    between authentic and inauthentic actors. However, empirical analysis of how these
+    mechanisms operate in situ-particularly under platform algorithmic influence-remains
+    limited. This study responds to those gaps by proposing a tripartite analytical
+    framework-emotional appraisal, social diffusion, and group clustering-operationalized
+    via sentiment analysis, LDA topic modeling, and social network analysis. In contrast
+    to research that primarily classifies emotions or tracks influencers, we explore
+    how fragmented emotional responses converge into collective identity within a
+    dynamic and sometimes manipulated environment. In doing so, we address key limitations
+    in existing methodologies. Common sentiment lexicons often fail to capture sarcasm,
+    irony, or culturally embedded meaning in comments. Similarly, centrality indicators
+    alone cannot detect covert, low-visibility behaviors like organized astroturfing.
+    To overcome this, we introduce multidimensional indicators, including like-reply
+    trajectories, posting frequency patterns, and network flow metrics, to trace how
+    emotional expressions are amplified, modulated, and consolidated into communal
+    attitudes. This approach allows us to model the "dynamic evolution" of emotion
+    within digital networks, acknowledging both platform-level algorithmic shaping
+    and user-level agency. Given the shortcomings of static community detection models
+    in representing fluid group behaviors, we adopt a comparative methodological lens
+    to evaluate clustering logics under real-world constraints. Ultimately, this study
+    reframes the concept of "audience" into that of a networked digital community,
+    emphasizing how platforms like YouTube serve as emotionally charged spaces of
+    cultural production. As Antonio et al. (2024) suggests, understanding digital
+    feedback mechanisms requires not only decoding what is said but also mapping how
+    it circulates, where it flows, and the meaning it accumulates along the way. By
+    investigating emotional generation and social structuring in tandem, we aim to
+    clarify the boundaries between authentic communities and coordinated manipulative
+    behaviors-offering both theoretical advancement and practical implications for
+    digital game design and global cultural discourse.3 Constructing the analysis
+    framework for Black Myth: Wukong user feedbackThis study uses a combination of
+    sentiment quantification and clustering analysis to systematically analyze user
+    feedback on Black Myth: Wukong from both qualitative and quantitative dimensions.
+    The clustering analysis uses the unsupervised learning K-means algorithm to identify
+    potential audience groups and their emotional structures behind game reviews,
+    which is particularly suitable for research subjects whose target user characteristics
+    are not welldefined. To extract potential themes in review texts, this study uses
+    Latent Dirichlet Allocation (LDA) modeling, borrowing from Lee et al. ''s (2021)
+    application of LDA in social media and sustainability studies to identify emotional
+    differences and interaction trends among topics. To ensure the accuracy and stability
+    of the analysis results, the study collects 7,604 reviews(data collection date:
+    July 2025), which meets the sample size requirements set by Blei et al. (2003)
+    for topic models, i.e., the greater the number of topics, the larger the sample
+    size required. For sentiment analysis, referring to Lau et al. ''s (2024) approach
+    in media literacy emotional profiling studies, this paper uses a fivedimensional
+    scale for sentiment evaluation: 1 for extreme dissatisfaction, 5 for very satisfied,
+    and 3 for neutral,to strengthen the approach''s ability to capture emotional extremes.
+    At the same time, to more accurately reflect audience behavior intensity, this
+    study introduces likes and replies as weighted indicators for filtering threshold.
+    Based on previous research that identified interaction behavior differences (Lau
+    et al., 2024), replies are assigned higher weights as they represent deeper user
+    expression and opinion interaction, whereas likes are seen as shallow emotional
+    recognition. Therefore, comments are analyzed by combining the number of replies
+    and likes, resulting in Table 1. By examining the descriptive statistics of reply
+    count and thumbs up count in the data, it was found that the 99th percentile of
+    reply count is 10, and the 99th percentile of thumbs up count is approximately
+    510. To ensure that the selected comments belong to the top subset with the highest
+    heat and to facilitate practical operations, the filtering threshold is set as
+    follows: reply count ≥ 10 and thumbs up count ≥ 500. This threshold is close to
+    or slightly below the 99th percentile, representing the comments with the highest
+    heat and influence in the data. Based on this criterion, users with higher reply
+    counts and thumbs up are selected as Key Opinion Leaders (KOLs). These KOLs''
+    comments not only receive high recognition (high thumbs up) but also demonstrate
+    strong influence and in reply The topic clustering are in Table To systematically
+    address the research the study the two is a between the emotional of comments
+    and the interaction heat they receive of likes and and emotional exhibit differences
+    in topic clustering This whether emotional expression user interaction behaviors
+    and explore how emotional characteristics in Game comments characteristics of
+    emotion and behavior in community with of extreme emotions and high interaction
+    heat abnormal behavior patterns as This study YouTube comments as the for analyzing
+    audience feedback on Black Myth: Wukong, primarily to interaction and As the YouTube
+    provides a of data, often by emotional and diverse cultural Unlike platforms such
+    as where limitations YouTube allows users to more on their the global user that
+    feedback and it an platform for emotional and patterns in a the of YouTube introduces
+    certain behavior significantly across To ensure and analytical this study to YouTube
+    comment to Black Myth: Wukong. Given that comments in a in and other was selected
+    as the for analysis. Key as reply like and sentiment for The to analytical of
+    and and and to to into These for the clustering and sentiment modeling Based on
+    the data, the study to sentiment analysis, comment a sentiment on a 1 2 slightly
+    3 slightly 5 To explore user clustering and interaction patterns, K-means clustering
+    was The number of was by combining the identifies the in and the and modeling
+    was also to identify structures across comment To the of the study both within
+    and and and higher as indicators of For analysis, the study introduces several
+    behavior is by a combination of high sentiment and or comment structures. Key
+    opinion leaders are identified on network centrality (e.g., number of replies,
+    likes, and in the social To the accuracy of (e.g., clustering or a was subset
+    of comments was and by two was strong and the these sentiment and social network
+    an framework that the study to emotional interaction and abnormal patterns such
+    as or manipulation. 1 the Based on this the research a the sentiment analysis
+    and are This not only provides a understanding of the emotional but also as an
+    for heat analysis, interaction analysis, and clustering analysis. It further explore
+    the relationship between sentiment and interaction. The of sentiment in this study
+    is as analysis of the was the in Table and as below in the are to with it can
+    seen on the sentiment and the on the a of for the highest This that users have
+    a recognition but without strong emotional The highest is 5 which for a of the
+    comments or that the topic or is highly for with 3 at 2 at and 1 at only comments
+    up a very and comments are also that feedback is very with users primarily on
+    In the opinion is highly and the community is by further combining interaction
+    data, such as replies and likes, we can deeper into which emotionally comments
+    are more to and This in understanding user interaction patterns and analyzing
+    for analysis of sentiment and interaction on 3 that comments the high reply and
+    high thumbs up primarily have sentiment a or extreme comments up a very of in
+    emotionally or comments are more to user and This also in communication or comments
+    with emotional expression and a tone are more of KOLs Opinion and have a stronger
+    on clustering analysis, KOLs the filtering from Table 1 These into topics. Based
+    on the number of and for comments with topic Table Table the comments into topics,
+    of is to the the of social network the formation and of these reflect the social
+    interaction patterns among The in and 1 that these central in larger more interaction
+    and information In as 3 and in where the are more but with participation. in social
+    networks have an in the formation of these topics, with central often more through
+    and interaction, while through within To further 10 comments that the filtering
+    threshold from Table 1 are selected as are a of comments that the but to only
+    10 are selected for In the comments that the the relationship between these comments
+    and KOLs Opinion can analyzed from multiple of the comments have a or sentiment
+    the high and that players have for Black Myth: Wukong. For example, comment was
+    like an which shows high expectations and for the game, with a sentiment of a
+    strong emotional mentions, is with which not only a understanding of the but also
+    the through comments have and other players the with the characteristics of behavior.
+    comments and emotional and for the game The users their emotions and with other
+    For example, comment not have or cannot the game are a sense of community and
+    with players'' comments to higher interaction and which help the These comments
+    have high potential they not only reflect individual emotions but also resonance
+    and among other under the influence of emotional and interactive more comment
+    an understanding of the deeper social and in to the the on the cultural behind
+    the This of comment provides cultural and the of KOLs in the such the user not
+    only high for the game but also other players to the deeper of the game, their
+    with a analysis of the and a understanding and high of of the analysis not only
+    provides valuable feedback but also other players to focus on these within the
+    the of the comments is often and emotionally For example, comment mentions, was
+    it and this emotional expression the comment highly comments capture the and emotional
+    a for KOLs in influence on the In these comments not only reflect the and players
+    have for Black Myth: Wukong but also demonstrate a high of with behavior. these
+    KOLs help the community and by analysis, and interactive which the influence and
+    the emotional of the game topic and the of the is to investigate whether a community
+    within the game To so, analysis is on the game audience data. In this the K-means
+    is for where the number of To the of both the and are The the of the of within
+    the the where the of significantly and The the and of the the that the By combining
+    these two the clustering is The with the Based on the analysis in the as the of
+    but the of between of and that a has between and To further the the was to evaluate
+    the clustering for By the and of the the number of was The higher the of the the
+    the clustering these results, the for 5 is the slightly higher that for while
+    the for is Therefore, 5 is the suitable number of as it has the highest the clustering
+    is the and analysis for Based on and are and in understanding to evaluate and
+    the ability to In clustering the relationship between is by the of within the
+    between the comment and the topic as an of the between the in the is set as a
+    to further the and of the et al., Based on the of and Table and with sentiment
+    theory and social network the exhibit emotional and social interaction and personal
+    and 3 and themes such as and the of high and that the is and with strong emotional
+    and with the These can strong emotional resonance in social networks, with users
+    these a social of emotional In 1 and 2 more on and have and which further with
+    the and fluid of and These groups in social networks, particularly through that
+    promote information and interaction. and virtual and including like the number
+    of comments is the high and that the is and the clustering is This topic can virtual
+    cultural and the of emotional social interaction through emotional while emotional
+    group communication through high and help the and social the more and the flow
+    of information and interaction in social According to Table 2 and 1 have the KOLs
+    that the with greater emotional which that on these are more or In the emotions
+    in 3 are very and the number of KOLs the is which that the comments on this topic
+    are more with in the has a higher but with greater emotional which reflect the
+    extreme emotions players have game more emotional behavior and detection analysis
+    on sentiment and social network on the analysis of Table and the can the of sentiment
+    analysis, shows a emotional with a of and a of that the emotional within this
+    group are and the emotional is highly emotional 1 greater emotional with a of
+    and a of that the emotional responses of this group have high multiple forms of
+    emotional individual differences in emotional 2 shows greater emotional with a
+    of and a of that this emotional reactions more with emotional In 3 shows highly
+    emotional with a of and a of only that emotional within this group are and emotional
+    responses to a strong collective emotional resonance. its is which is to other
+    has a significantly higher of that this group has larger emotional and more emotional
+    feedback In the analysis of the number of 1 and 2 have the of with and This to
+    their more and higher of to more diverse and emotional 3 has the only and its
+    emotional feedback is more that this are and its are in opinion and have with
+    and and their emotional responses are more or they that these groups exhibit emotional
+    further with the analysis, shows greater emotional and this in the is close to
+    the that its emotional responses are more and the emotional reactions are across
+    multiple topics. This aligns with the of where emotional feedback is across to
+    influence shows emotional and with it that this are and emotional responses are
+    the of behavior. 1 and 2 exhibit greater emotional differences and higher that
+    these emotional feedback is diverse and in topics, which is not of behavior but
+    social interaction. emotional responses are with a and with it that this emotional
+    feedback is and its behavior aligns with social behavior. In is to exhibit as
+    it shows highly emotional emotional and a higher of of which are characteristics
+    of behavior that opinion through emotional the other 1 and to their emotional
+    and the higher number of more and emotional which not with the characteristics
+    of behavior. and with more emotional feedback and more with emotional it to exhibit
+    It is to note that the comments and emotional expressions in the study cannot
+    to In analysis, we found that a number of behaviors stem from players have a strong
+    with the game and cultural and their These are not but and comments of emotional
+    with the narrative, cultural and the development of games, structural characteristics
+    to those of such as high high interaction and rapid This is where the study to
+    introduce the concept of to from opinion manipulation. This of collective within
+    the framework of sentiment can seen as an resonance in which multiple with the
+    same cultural or emotional through cognitive the of social network such emotional
+    expressions are not but the of representing a opinion generation This study a
+    analysis of audience comments on Black Myth: Wukong, the research from audience
+    analysis to community sentiment analysis, interaction and clustering It the emotional
+    responses and interaction patterns of audience combining Appraisal Theory of Emotion
+    and Social Network Theory to the of cultural community Key Opinion Leaders and
+    potential behaviors in shaping user emotional expression and interaction user
+    evaluations of the game a with to emotional feedback cultural The analysis further
+    the cultural structures and social network dynamics behind the comments. from
+    cultural not only differences in comment but also reflect the of emotional and
+    cultural understanding in their interaction These cultural interaction differences
+    are particularly in the of Black Myth: Wukong. The study found that the game,
+    by integrating cultural and global user engagement. In players a strong in Chinese
+    traditional and while Chinese users found cultural identity and emotional resonance
+    through the This cross-cultural (2022) on communication as a this has into the
+    with its theoretical and practical its is by structures. Therefore, with highly
+    culturally embedded media like game not only focus on the of cultural but also
+    the discourse mechanisms and cultural structures behind As cross-cultural communication
+    research through the limitations of traditional and greater on the interactive
+    and from a This theoretical is in the audience comment analysis of this For example,
+    by the highest heat comments on Chinese and we differences in how the same cultural
+    their emotional and interaction behaviors, a decoding in the global This that
+    in the digital media games not only serve as cultural but also as of interaction,
+    and shaping forms of global cultural this decoding is not only in differences
+    in emotional expression and interaction patterns but also how platform and community
+    user a of and platforms filtering mechanisms for comment interaction and For YouTube
+    to comments with high of likes, emotional while stronger collective emotional
+    resonance through and user-level a cultural In this platform certain emotional
+    and emotional within the These differences in can the of opinion expression and
+    how the sentiment of a user key opinion leaders or comment through as likes or
+    authentic user feedback and emotional This study a analysis of Black Myth: Wukong
+    audience integrating sentiment filtering threshold and analysis It systematically
+    emotional interaction and the influence mechanisms within virtual game communities.
+    The on sentiment the influence of comments filtering likes and and K-means clustering
+    to identify topic opinion and potential bot-like behavior. the research investigates
+    cultural differences in game within a cross-cultural communication context, emotional
+    expression and identity differences between and Chinese users in their comments.
+    The with several in existing For example, Social Network concept of opinion central
+    in information diffusion and Appraisal of emotional user comments significantly
+    audience interaction a structural of opinion formation on the This study several
+    For the time, the study sentiment filtering and clustering into a This model provides
+    an empirical analysis of the behind user emotional expression and interaction
+    addressing gaps in previous research on the behavior in game communities. By the
+    concept of player as a analytical this study through the traditional of It that
+    emotional resonance and structural expression in digital spaces can stem from
+    cultural or a sense of community from commercial manipulation. such collective
+    emotional behaviors with bot-like the of their cross-cultural communication Building
+    on existing this study introduces a cultural feedback users'' in cultural was
+    found to as emotional and interactive while Chinese users the game as an emotional
+    for cultural This interaction forms an feedback that beyond the communication
+    While the study the to ensure user and it also the with and the of users'' As
+    user comments are without research for and users'' The study also the of in bot-like
+    The of for user comments as particularly in of collective emotional that bot-like
+    In it to detection to the potential for in not in this study is the sentiment
+    analysis that can comments or of the user comments by or which to in emotional
+    to differences in cultural context or To address this, the study models to and
+    the accuracy of sentiment analysis. However, further research more or sentiment
+    models to the of multiple a more of the users'' emotional the impact of algorithm
+    on comment and emotional was not in this algorithm which comments are emotional
+    expressions and the sentiment within the user The study the of algorithmic filtering
+    and how it the emotional dynamics on the research the relationship between algorithmic
+    and the of user comments to how platform influence opinion and emotional expression
+    within digital communities. The of this study offer valuable for game community
+    and opinion leaders and emotional nodes can help community build more stronger
+    user participation. the between provides a for and opinion to a and authentic
+    discourse environment. For global understanding the emotional and differences
+    among users from cultural is for communication that are more the model developed
+    in this study can platform algorithm more information and the influence of manipulated
+    research explore multiple to the of this time modeling and dynamic sentiment analysis
+    can the emotional within the community and key research of comment and interaction
+    from platforms a understanding of emotional and user behavior across By combining
+    and behavior studies detection to explore the commercial or behind bot-like behavior.
+    further research analyze the mechanisms of cross-cultural examining how cultural
+    influence emotional expression patterns and shaping the opinion formation and
+    diffusion integrating with social network analysis to in detection of manipulative
+    opinion networks, and authentic user to the and development of digital communities.'
+  venue: Frontiers in Psychology
+- title: 'Beyond AI Detection: Designing AI-Ready Engineering Courses for Learning
+    and AI Literacy'
+  date: 2026-11
+  url: https://doi.org/10.5281/zenodo.24674094
+  category: learning-design
+  subcategory: method
+  authors:
+  - Swapneel Thite
+  - Giordana Orsini Florez
+  abstract: 'Generative AI is already part of students'' learning practices, whether
+    we intend it or not, but how often is it meaningfully designed into our courses?
+    This interactive workshop addresses a pressing challenge in engineering education:
+    moving beyond detecting AI misuse towards meaningful integration of AI in learning,
+    teaching, and assessment. Building on insights from the Nexus White Hat AI Hacking:
+    AI for Learning, Integrity, and Literacy project, a University of New South Wales
+    Faculty of Engineering initiative responding to the rapid shift driven by generative
+    AI, the workshop engages participants in a structured co-design process. Through
+    two guided design sprints, participants analyse their own courses, identify opportunities
+    for AI integration in learning activities and assessment, and develop a practical,
+    high-level plan aligned with learning outcomes. The workshop is grounded in principles
+    of constructive alignment and assessment for learning, supporting educators to
+    ensure that AI use enhances, rather than undermines, student learning. Participants
+    work with curated examples and engage in collaborative reflection and peer exchange,
+    enabling them to explore how AI can support feedback, engagement, and deeper learning.
+    In addition to developing an actionable course-level plan, participants will gain
+    a transferable, step-by-step design sprint approach that can be applied independently
+    or with colleagues to support ongoing course redesign and curriculum innovation.
+    By the end of the workshop, participants will leave with practical strategies,
+    an actionable plan, and a repeatable approach to embedding AI in ways that strengthen
+    student learning and support responsible AI use.'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'Teaching the Teachers: A Faculty-Wide Community of Practice and Learning
+    for Generative AI Integration in Engineering Education'
+  date: 2026-11
+  url: https://doi.org/10.5281/zenodo.24589405
+  category: ai-literacy-pedagogy
+  subcategory: application
+  authors:
+  - Abboy Verkuilen
+  abstract: Generative artificial intelligence (GenAI) is rapidly reshaping engineering
+    education, particularly by challenging the validity of traditional assessment
+    formats. While much research focuses on student use of AI, far less attention
+    has been given to how educators can systematically adapt their teaching practices.
+    This practice paper addresses that gap by presenting the design and early insights
+    of a faculty-wide Community of Practice and Learning (CoP/CoL) aimed at supporting
+    lecturers in integrating GenAI into their courses. The initiative is grounded
+    in two conceptual contributions. First, we introduce the synchronous alignment
+    shift of constructive alignment, which conceptualises how assessment, teaching
+    and learning activities (TLAs), and intended learning outcomes (ILOs) are no longer
+    sequentially designed but continuously co-evolve under the influence of AI. Second,
+    we propose the Expert in the Loop as a pedagogical vision, positioning students
+    as responsible professionals who critically evaluate and direct AI outputs. The
+    CoP/CoL consists of eight scaffolded sessions combining hands-on experimentation,
+    peer learning, and direct application to participants' own courses. Early observations
+    indicate that starting from assessment provides urgency and engagement, while
+    cross-programme collaboration and iterative redesign foster coherent alignment
+    across courses. We argue that sustainable AI integration requires system-wide
+    adaptation rather than isolated interventions, and that faculty learning communities
+    provide a viable mechanism for achieving AI-ready engineering education.
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: Creative-Oriented Teaching and Learning Strategies for Generative AI-Based
+    Convergence Arts Education from a Connectivism Perspective
+  date: 2026-10
+  url: https://doi.org/10.24826/kscs.15.10.33
+  category: ai-literacy-pedagogy
+  subcategory: theory
+  authors:
+  - Mi-Soo Kim
+  abstract: Purpose The purpose of this study is to develop and implement a generative
+    AI-based liberal arts convergence arts course from a Connectivism perspective,
+    to analyze changes in learners' creativity and their educational needs, and subsequently
+    to derive creative-oriented teaching and learning strategies. Methods Educational
+    priorities were derived using a Borich needs assessment, alongside a paired t-test
+    to analyze shifts in pre- and post-course creativity among 105 college students
+    enrolled in the class. Results The results showed improvements in overall creativity,
+    fluency, sensitivity in thinking, imagination, and originality, with relatively
+    large changes observed in originality and imagination. The Borich needs assessment
+    identified "critical evaluation and reconstruction of AI-generated outputs" as
+    the highest-priority educational need. Creative prompt design and iterative refinement,
+    human-AI co-creation, and the original transformation and integration of AI-generated
+    outputs were also identified as key educational needs. Conclusion Based on these
+    findings, this study proposes the exploration of multiple knowledge nodes, remote
+    concept association, critical meaning-making of AI-generated outputs, iterative
+    generation and elaboration, and human-centered co-creation as core teaching and
+    learning strategies for generative AI-based convergence arts education from a
+    connectivist perspective. The findings suggest that generative AI should be used
+    not as an agent of creativity but as an external knowledge node and a cognitive
+    and expressive scaffold that enables learners to connect diverse forms of knowledge
+    and media and critically reconstruct their creative outputs.
+  venue: Korean Journal of Security Convergence Management
+- title: 'Dataset for: AI-Supported Development of Language Assessment Literacy in
+    EFL Teacher Education'
+  date: 2026-11
+  url: https://doi.org/10.5281/zenodo.24670454
+  category: assessment
+  subcategory: evaluation
+  authors:
+  - fang li
+  abstract: 'This dataset accompanies the manuscript "AI-Supported Development of
+    Language Assessment Literacy in EFL Teacher Education" (Li Fang, SAGE Open, under
+    review). It provides the response-level data underlying all quantitative results
+    reported in that article. Participants were 141 pre-service EFL teachers enrolled
+    in five intact classes (n = 59 in the experimental group, n = 82 in the control
+    group) in an EFL teacher education programme at a university in China. The 16-week
+    course included a 14-week instructional intervention; the experimental group worked
+    with generative AI tools in assessment-related activities, while the control group
+    received conventional instruction. All participants completed performance-based
+    pre- and post-tests measuring three dimensions of language assessment literacy:
+    test design competence, test analysis competence, and data interpretation competence.
+    Each performance task was scored independently by two raters against analytic
+    rubrics. Test design competence was rated on four criteria (listening, speaking,
+    reading and writing test design; 1-5 per criterion) and converted to a 0-20 scale.
+    Test analysis competence and data interpretation competence were each rated on
+    three criteria (1-5 per criterion) and converted to 0-15 scales. Contents (nine
+    worksheets): 1. Participant characteristics: class, group, AI tool used, gender,
+    age, years of English learning, self-reported English level, major and year, consent
+    status. 2. Test design rubric detail: item-level rater scores, rater means, agreed
+    mean and converted score (0-20) for each participant at pre- and post-test. 3.
+    Test analysis rubric detail: as above, converted score (0-15). 4. Data interpretation
+    rubric: as above, converted score (0-15). 5. Inter-rater reliability: ICC and
+    agreement statistics by dimension and time point. 6. Baseline characteristics:
+    group comparison at pre-test. 7. Descriptive and group statistics: means, standard
+    deviations, gains and between-group comparisons by dimension and group. 8. ANCOVA
+    and mixed models: results of the primary analyses reported in the article. 9.
+    Class-level gains: mean gains by class. Analyses reported in the article use the
+    converted score columns (the final numeric column of worksheets 2-4). A Student
+    ID (S001-S141) links records across worksheets. Participation was voluntary and
+    anonymous. All identifying information, including names and student numbers, has
+    been removed and replaced with participant codes; no data that could identify
+    an individual are included.'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'The AI literacy continuum: a developmental framework across generative,
+    agentic, and prospective post-agentic contexts'
+  date: 2026-11
+  url: https://doi.org/10.3389/feduc.2026.1984024
+  category: assessment
+  subcategory: theory
+  authors:
+  - Min Zhang
+  - Poonsri Vate-U-Lan
+  - Kanyarat Sriwisathiyakun
+  abstract: 'As artificial intelligence (AI) shifts from user-directed content generation
+    toward more autonomous and institutionally embedded forms, the literacy demands
+    associated with its use may also change. This Hypothesis and Theory article proposes
+    the AI Literacy Continuum, a developmental framework of changing literacy demands
+    across generative, agentic, and prospective post-agentic contexts. The framework
+    was developed through an abductive conceptual synthesis that iteratively related
+    a technology-role trajectory—AI as tool, agent, and sociotechnical system—to patterns
+    identified across AI literacy frameworks, empirical studies, and policy documents.
+    Two analytically distinct but potentially associated dimensions organise the model:
+    Cognitive Depth, ranging from conceptual understanding to systems-level reasoning,
+    and Socio-ethical Scope, ranging from individual responsibility to institutional
+    and civic governance. Comparative mapping suggests that influential frameworks
+    strongly address generative AI literacy and contain selected elements relevant
+    to agentic or governance-oriented literacy, but do not yet organise these demands
+    around changes in AI autonomy and institutional embeddedness. Zone 3 is presented
+    as a prospective horizon construct rather than a description of an already stabilised
+    technological era. The article advances testable propositions concerning whether
+    increasing AI autonomy and governance scale are associated with greater oversight,
+    systems reasoning, and collective accountability demands. The continuum is offered
+    as a provisional navigational heuristic and research agenda for assessment, curriculum
+    design, and institutional governance, subject to empirical and cross-cultural
+    evaluation.'
+  venue: Frontiers in Education
+- title: 'Program Evaluation Models in Technical and Vocational Education and Training:
+    A Systematic Literature Review of Scopus-Indexed Studies (2019–2026)'
+  date: 2026-09
+  url: https://doi.org/10.56806/jh.v7i3.456
+  category: program-evaluation
+  subcategory: method
+  authors:
+  - Muhammad ‘Ariqsyah
+  - Ambiyar Ambiyar
+  - Fahmi Rizal
+  abstract: Program evaluation is a strategic instrument for quality assurance, accountability,
+    and continuous improvement in Technical and Vocational Education and Training
+    (TVET). Yet TVET evaluation practices remain fragmented across paradigms, models,
+    indicators, and stakeholder configurations. This systematic literature review
+    synthesizes Scopus-indexed empirical and conceptual studies published from 2019
+    to 2026 on TVET program evaluation. Following PRISMA 2020, 400 Scopus records
+    retrieved through Publish or Perish were screened; 46 relevant records were identified
+    and 33 core TVET studies were retained for thematic synthesis. Keyword co-occurrence
+    mapping was conducted in VOSviewer at two occurrence thresholds. The findings
+    show that high-visibility TVET literature is dominated by vocational education,
+    systematic reviews, technology-enhanced learning, and employability, while standard
+    program-evaluation models such as CIPP, Kirkpatrick, Stake, and Proves remain
+    under-represented. Most studies emphasize reaction and learning outcomes, whereas
+    behavior-level impact, results-level impact, context evaluation, and utilization
+    of findings remain limited. The review recommends context-sensitive, mixed-method,
+    longitudinal, and stakeholder-inclusive evaluation designs integrated with accreditation
+    and SDG indicators.
+  venue: JURNAL HURRIAH Jurnal Evaluasi Pendidikan dan Penelitian
+- title: Training as a technology for correcting emotional and cognitive impairments
+    of HIV-infected patients. Evaluation of effectiveness
+  date: 2025-01
+  url: https://doi.org/10.7256/2454-0722.2025.1.72734
+  category: program-evaluation
+  subcategory: method
+  authors:
+  - Galina Nikolaevna Vasileva
+  abstract: The subject of the study is the emotional sphere and cognitive functions
+    (memory, attention, thinking) of patients with HIV infection. The object of the
+    study is the patients themselves. The author provides a detailed analysis of the
+    cognitive impairments in this group of patients, which significantly affect treatment
+    adherence, emotional stability, and overall quality of life. The focus is on the
+    experience of conducting group training, the effectiveness of which is demonstrated
+    by improvements of participants' emotional state and cognitive functions. The
+    study emphasizes the importance of a personalized approach to assessing and correcting
+    cognitive functions and emotional disorders, considering factors such as disease
+    stage, comorbidities, psychoemotional state, and individual patient characteristics.
+    Based on these findings, the author developed a training program tailored to meet
+    the needs of this group. In the work we used an information questionnaire, Schulte
+    tables, “10 words memorization test”, “Munsterberg test”, methods “Essential attributes”,
+    “Exclusion of superfluous” (non-verbal version), method “Complex analogies”, “Psychopathological
+    symptomatology severity questionnaire”, method of diagnostics of irrational attitudes
+    A. Ellis and method “Life satisfaction index”. Psychodiagnostic examination was
+    conducted before the training and after every eight sessions. The main conclusions
+    of the study are the proven effectiveness of the training in improving memory
+    (of 39% of participants), attention (of 83%), logical thinking (of 36%) and emotional
+    state, including a significant reduction in somatization, obsessive-compulsive
+    manifestations, depression and anxiety (of 47-63%). Questionnaire survey of participants
+    showed high satisfaction with the training and improvement of cognitive functions
+    and emotional state, which confirms the relevance of the approach. Correlation
+    analysis showed a significant relationship between emotional tension and irrational
+    attitudes, which is important to consider in rehabilitation programs. The training
+    program was adapted to the peculiarities of the participants, which allowed to
+    achieve improvements in cognitive and emotional spheres.
+  venue: Психология и Психотехника
+- title: Research on Evaluating the Quality of Automotive Technology Teaching, Training
+    and Learning Materials Content in FDRE Technical and Vocational Training Institute
+  date: 2025-01
+  url: https://doi.org/10.4236/oalib.1113524
+  category: program-evaluation
+  subcategory: method
+  authors:
+  - Gebremedhin Girmay Aregawi
+  - Wenping Zhao
+  - Zhongmin Wang
+  abstract: The purpose of the study is to evaluate the quality of the teaching, training
+    and learning materials content which is currently in use in Ethiopian federal
+    technical and vocational training institute in order to give suggestion/recommendation
+    on its weak and strong side.A mixed method, both a questionnaire and an observation
+    were two of the data gathering methods employed in the study. Questions such as
+    organization and clarity, use of visual representations, update and relevance
+    of contents, active learning and engagement, alignment with the objectives, supervision
+    and evaluation were distributed and fourteen qualified respondents participated.
+    After that, SPSS Software was used to analyze the data gathered from the questionnaire
+    and gathered information was input into the Excel program. Following that, the
+    data was imported into SPSS Software, which was used to calculate and analyze
+    the frequencies, means, mode and standard deviations of each individual item in
+    order to determine the trainers' expectations and actual needs. The analysis shows
+    several weaknesses in their structure, engagement, relevance, and evaluation process.A
+    significant portion of respondents remained neutral regarding the clarity and
+    organization of the content, indicating uncertainty about its effectiveness. Overall,
+    the findings suggest that while the training materials have a foundation, they
+    require significant improvements to become more structured, engaging, and upto-date.
+  venue: OALib
+- title: An Explainable End-to-End AI Framework for Marketing Automation and Lead
+    Generation in Small and Medium Enterprises
+  date: 2026-06
+  url: https://doi.org/10.70917/ijcisim-2026-2529
+  category: roi-measurement
+  subcategory: theory
+  authors:
+  - Abdullah Arif Durib
+  - Aytaç Gökmen
+  abstract: 'Small and medium enterprises (SMEs) still face weak lead-generation outcomes,
+    with only about 20–30% of generated leads eventually becoming customers. Because
+    of limited resources and technical capacity, many SMEs cannot use the same AI
+    solutions adopted by larger firms. This paper presents and evaluates an integrated
+    nine-phase AI-driven marketing automation framework designed to support lead scoring,
+    qualification and business decision-making in SME settings. The framework includes
+    data ingestion and exploratory analysis, preprocessing of imbalanced data using
+    the Synthetic Minority Over-sampling Technique (SMOTE), a unified preprocessing
+    workflow for six classifiers: Logistic Regression, Random Forest, XGBoost, LightGBM,
+    Support Vector Machine and Multi-Layer Perceptron, SHAP-based explainability,
+    NLP-based sentiment and intent extraction, a real-time conversational lead qualifier,
+    and a Return on Investment (ROI) dashboard. The framework was tested on Kaggle''s
+    Leads (EdTech) dataset and the UCI Bank Marketing dataset to evaluate its performance
+    across inbound digital marketing and outbound telemarketing contexts. On the EdTech
+    Leads dataset, XGBoost achieved an Accuracy of 92.9% and a ROC-AUC of 97.2%. On
+    the imbalanced Bank Marketing dataset, LightGBM achieved an Accuracy of 90.5%
+    and a ROC-AUC of 92.7%, while also training faster than the competing models.
+    SHAP analysis indicated that Tags, Lead Profile, Engagement_Score and Avg_Dur_Contact
+    were among the most influential predictors. Overall, the results suggest that
+    combining predictive modelling, explainability and conversational qualification
+    can improve lead prioritization for SMEs and provide managers with clearer evidence
+    for allocating marketing effort, estimating expected returns and reducing dependence
+    on manual screening in resource-constrained sales and marketing environments with
+    greater consistency.'
+  venue: International Journal of Computer Information Systems and Industrial Management
+    Applications
+- title: ECONOMIC IMPACTS OF AI AND DIGITALIZATION ON NIGERIA'S WORKFORCE AND SOCIETY
+  date: 2025-11
+  url: https://doi.org/10.5281/zenodo.17512128
+  category: workforce-upskilling
+  subcategory: method
+  authors:
+  - Ugwu, Mary Chizoba
+  - Ibrahim, Sani Abdullahi
+  abstract: 'The economic life of the average Nigerian is increasingly challenged
+    by persistent hardship. This study examines the widely held concerns that the
+    Digital Economy fosters “internet fraudsters” and that Artificial Intelligence
+    (AI) will displace human labor, thereby worsening Nigeria’s economic difficulties.
+    Four critical issues underpin the research: the skills and technological gap within
+    Nigeria’s Digital Economy, AI-driven job displacement, digital fraud, and biases
+    inherent in AI algorithms and data. Employing a qualitative research approach,
+    the study relies on secondary data analyzed hermeneutically to interpret these
+    concerns. Findings indicate that, contrary to popular assumptions, AI and the
+    Digital Economy need not exacerbate economic challenges. Instead, improved access
+    to high-speed internet, upskilled technological literacy, a vibrant start-up ecosystem,
+    and broader investment and partnership opportunities have the potential to significantly
+    enhance Nigerians’ standard of living. The study concludes that, when strategically
+    and creatively leveraged, AI and the Digital Economy can provide substantial economic
+    benefits. It recommends comprehensive digital education and literacy initiatives
+    for all Nigerians, with a focus on Artificial Intelligence and Digital Economy
+    competencies'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'Building Adaptive Human Resources: The Role of Reskilling in Accelerating
+    Careers in the Digital Era'
+  date: 2026-11
+  url: https://doi.org/10.55927/fjhs5d93
+  category: workforce-upskilling
+  subcategory: theory
+  authors:
+  - Maisaroh
+  - Isnayni Khamidah
+  - By Sulfa Nadiya
+  abstract: 'The acceleration of digital transformation and the adoption of Artificial
+    Intelligence (AI) have fundamentally changed the structure of workforce requirements,
+    triggering skill mismatch issues across various industrial sectors. This study
+    aims to analyze the urgency of reskilling in developing adaptive Human Resources
+    (HR) and to evaluate its impact on employee career acceleration in the digital
+    era. This study adopts a Systematic Literature Review (SLR) approach by aggregating
+    and critically analyzing secondary data from 15 indexed journal articles and reputable
+    industry reports published between 2018 and 2023. The results indicate that reskilling
+    contributes significantly to career acceleration through three main pathways:
+    enhancing employability, providing opportunities for career pivots, and increasing
+    the likelihood of promotion to digital leadership positions. However, the effectiveness
+    of reskilling does not operate independently; rather, it strongly depends on the
+    integration of an organizational learning culture and individual digital literacy.
+    This study provides a theoretical contribution through the development of an integrative
+    conceptual framework of Reskilling-Based Adaptive Human Resources. It also offers
+    practical implications for human resource management in designing sustainable
+    talent development programs in Indonesia'
+  venue: International Journal of Contemporary Sciences
+- title: 'Ai-Supported Distance Education: Promoting Lifelong Learning'
+  date: 2024-05
+  url: https://avesis.ankara.edu.tr/publication/details/c5419d34-abda-4bd3-822f-6f24f196d2fd/oai
+  category: workforce-upskilling
+  subcategory: theory
+  authors:
+  - Erinç Karataş
+  abstract: 'In today''s business world, lifelong learning is increasingly critical.
+    Employersmust continually update and enhance their employees'' skills to maintain
+    acompetitive edge and prepare for the future. AI-supported distance educationinstitutions
+    provide essential tools for reskilling, upskilling, and workforcedevelopment.
+    Role of AI-Supported Distance Education Institutions: Theseinstitutions bring
+    AI-driven solutions where employers seek innovativemethods to improve employee
+    skills. Such technologies not only personalizelearning but also ensure it is effective
+    and relevant to current industrydemands. Importance of AI-Supported Educational
+    Technologies: Through AItechnologies, employers can personalize the educational
+    experiences,effectively improving employee skills for various roles. This integration
+    isessential for comprehensive workforce development. Strategic Approachesfor the
+    Future: This analysis examines how employers can merge AI-drivenstrategies with
+    distance education to future-proof their workforce. Employers must adopt and integrate
+    these strategies to meet the evolvingdemands of the business world, ensuring they
+    retain a competitive advantage. Ultimately, by leveraging AI in education, employers
+    can foster anenvironment of continuous learning and improvement, maximizing employeepotential
+    and ensuring long-term success.'
+  venue: Ankara University - AVESIS
+- title: AI Literacy and Job Security Concerns on Employees' Willingness to Adopt
+    AI in Bank Operations
+  date: 2026-11
+  url: https://doi.org/10.5281/zenodo.24677566
+  category: org-implementation
+  subcategory: method
+  authors:
+  - Rachella Capinpin
+  - Rubilyn Calderon
+  - Anna Cristina Enguerra
+  abstract: This study aims to determine AI Literacy, Job Security Concerns, and Willingness
+    to Adopt AI in a banking industry. It seeks to understand how Artificial Intelligence
+    can contribute to improving the efficiency of the bank operations and enhancing
+    their customer service. The study quantitative descriptive-correlational-comparative
+    research design involves a total respondent of 50 bank employees from different
+    banking institutions in Metro Manila. This approach includes a survey questionnaire
+    where we gather data about their knowledge, perceptions, readiness and willingness
+    to learn AI for their workplace. It also aims to identify the challenges and experiences
+    that the employees encounter while using these tools. Which we provide recommendations
+    to help them adjust to the new systems. Based on these findings, the study recommends
+    strengthening AI training, improving communication about AI implementation, and
+    providing organizational support to help employees adjust to technological changes.
+    An AI Adoption Readiness Program is proposed to enhance employees’ AI competencies,
+    address employment-related concerns, and encourage the responsible integration
+    of AI into banking operations.
+  venue: Aloysian Interdisciplinary Journal of Social Sciences, Education, and Allied
+    Fields
+- title: enerative AI in Language Teaching for Digital Transformation and Organizational
+    Management in Philological Education for Marine Biodiversity Conservation
+  date: 2026-09
+  url: https://doi.org/10.28978/nesciences.263107
+  category: org-implementation
+  subcategory: theory
+  authors:
+  - Manzura Gapporovna Shamsitdinova
+  abstract: The fast-paced development of generative artificial intelligence (GenAI)
+    technologies transforms language teaching; however, the application of GenAI to
+    philological education - an academic discipline devoted to languages, textualities,
+    and their interpretation – appears to be detached from any organizational and
+    societal issues addressed by such education. In this study, we build an integrative
+    theoretical framework which connects GenAI-based language teaching, digital transformation,
+    organizational management, and marine biodiversity conservation. Conducting an
+    integrative literature review based on the papers on educational technology, language
+    pedagogy, organizational management, and ocean sustainability, we propose four
+    interacting layers (philological content layer, GenAI instruction layer, organizational
+    management layer, and conservation outcomes layer) which are built on top of the
+    underlying layers of data infrastructure, AI literacy, ethics, and sustainability.
+    Five propositions and the set of indicators are proposed for further implementation
+    and evaluation. We argue that philological departments may work as multilingual
+    knowledge infrastructures for sustainable oceans if GenAI technologies are introduced
+    into the educational process via organized transformation of organizations rather
+    than individual experiments in classrooms. Potential risks of introducing GenAI
+    (hallucinations, biases, overreliance, data governance, large model's energy footprint)
+    and the corresponding mitigation strategies are analyzed.
+  venue: Natural and Engineering Sciences
+- title: Empowering Developing Countries towards SDGs using Artificial Intelligence
+    in Finance
+  date: 2025-12
+  url: https://doi.org/10.4324/9781003538141-5
+  category: org-implementation
+  subcategory: theory
+  authors:
+  - AM Priyangani Adikari
+  abstract: This chapter explores the potential of AI in driving financial inclusion,
+    fostering economic growth, and promoting sustainability in developing countries.
+    It explains the opportunities AI offers in enhancing access to financial services,
+    optimizing resource allocation, and mitigating risks. Additionally, it delves
+    into the challenges associated with AI adoption in developing country contexts,
+    such as infrastructure limitations, data privacy concerns, and regulatory gaps.
+    Building AI expertise among financial professionals in developing countries is
+    challenging due to a skilled workforce shortage. Training programs and collaborations
+    with international organizations can address this gap. Limited access to reliable
+    internet connectivity and technological infrastructure in remote areas can hinder
+    the adoption of AI-driven financial services, affecting financial inclusion efforts.
+    Collaboration among governments, financial institutions, technology firms, and
+    international organizations is essential to harness the full potential of AI while
+    mitigating risks and ensuring equitable access to its benefits. By navigating
+    these challenges effectively, developing countries can pave the way for a more
+    inclusive, resilient, and sustainable digital economy.
+  venue: Routledge eBooks
+- title: 'Generative artificial intelligence in endoscopy: distinguishing opportunity
+    from risk'
+  date: 2026-06
+  url: https://doi.org/10.1055/a-2884-1855
+  category: org-implementation
+  subcategory: theory
+  authors:
+  - Martijn R. Jong
+  abstract: '10.1055/a-2873-4466 Endoscopic detection and characterization of early
+    gastric neoplasia remains challenging, as lesions are often subtle and most endoscopists
+    encounter them rarely in routine practice [ 1 ]. Image-enhanced endoscopy, including
+    dye-based techniques such as indigo carmine chromoendoscopy and digital techniques
+    such as narrow-band imaging, has therefore been a longstanding focus of efforts
+    to improve lesion visibility. In this issue of Endoscopy , Suzuki et al. report
+    the first prospective in-human evaluation of a generative artificial intelligence
+    (AI) system that synthesizes virtual indigo carmine chromoendoscopy imagery from
+    white-light endoscopy input in real time. Using a CycleGAN-based model trained
+    on white-light and chromoendoscopy imagery, the authors compared subjective visibility
+    scores for confirmed gastric neoplasms across white-light imaging, generative
+    virtual chromoendoscopy, and real chromoendoscopy in 60 patients scheduled for
+    endoscopic submucosal dissection. Visibility was higher for the generative system
+    than for white-light imaging, and comparable to that of real indigo carmine. From
+    a technical standpoint, running generative image synthesis with acceptable latency
+    during live procedures is a meaningful engineering accomplishment, and the prospective
+    design is a clear step beyond earlier retrospective studies. Several methodological
+    aspects warrant caution when interpreting the reported performance. All patients
+    had preidentified lesions scheduled for resection, limiting applicability to screening
+    or surveillance settings where detection is the primary challenge. Comparisons
+    with real chromoendoscopy were not fully blinded, introducing potential expectation
+    bias. Finally, the primary end point (subjective visibility) does not reflect
+    diagnostic accuracy or lesion margin fidelity. More fundamentally, however, the
+    study illustrates that generative AI has now entered prospective clinical evaluation
+    in endoscopy. This warrants reflection on what role generative models could play
+    in endoscopic practice, and where caution is most needed. A generative model can
+    no more reconstruct dye chromoendoscopy from a white-light image than it can generate
+    a clean-view image from a stool-obscured one: in both cases, the information simply
+    is not there. Until recently, virtually all clinical AI in endoscopy has been
+    built on “discriminative” models. These models may predict a label, visualize
+    a bounding box, or provide a probability score from an input image. This includes
+    computer-aided detection (CADe; e.g. recognition of Barrett''s neoplasia), computer-aided
+    diagnosis (CADx; e.g. polyp histology characterization), and computer-aided quality
+    systems (CAQ; e.g. identifying blind spots during gastroscopy) [ 2 ] [ 3 ] [ 4
+    ]. “Generative” models operate differently. Rather than producing a label, they
+    synthesize output, such as text, audio, or imagery, often conditioned on some
+    input. Such models have rapidly become omnipresent through publicly available
+    large language models (e.g. ChatGPT, OpenAI; Claude, Anthropic). Within healthcare,
+    the closest mainstream application is probably ambient clinical documentation
+    (e.g. DAX Copilot, Microsoft), although these tools are generally framed as administrative
+    rather than diagnostic and have so far avoided medical-device classification in
+    most jurisdictions. Generative AI applications in endoscopy are heterogeneous
+    in intent and risk, and worth distinguishing. Some are largely uncontroversial:
+    generation of synthetic data for training discriminative AI models [ 5 ], domain
+    adaptation methods for improved generalization across endoscopy systems [ 6 ],
+    and generation of rare-lesion examples for trainee education. In these uses the
+    generative output is consumed by a downstream discriminative AI model or by trainees
+    in a controlled context, and does not influence clinical decision-making. A second
+    group operate after the endoscopic procedure: automated structured reporting or
+    plain-language patient summaries. Hallucinated findings in generated text are
+    a recognized risk, but the endoscopist remains in the loop and errors are typically
+    catchable on review. A third group provide real-time decision support in the form
+    of text or recommendations. For example, a generative AI assistant could suggest
+    a resection strategy based on observed polyp characteristics during a colonoscopy.
+    Risks scale with the degree of integration into clinical workflow, but the output
+    remains separate from, and interpretable alongside, the live image. The system
+    presented by Suzuki et al. belongs to a fourth and qualitatively different group:
+    real-time generative modification of the endoscopic image itself. Here, what the
+    endoscopist evaluates is no longer the unmodified endoscopic image, but a synthetic
+    image produced by the model, either instead of the white-light image or on an
+    adjacent monitor. The endoscopistʼs perception of the mucosa is thereby mediated
+    by a model that could silently omit, distort, or fabricate diagnostically relevant
+    features: a known risk of deep learning-based image reconstruction [ 7 ]. Consider
+    the case in which the white-light input image contains a subtle neoplastic lesion,
+    perhaps at the edge of the field of view or only partially in focus. The generative
+    model may fail to detect the lesionʼs features and consequently produce a synthetic
+    chromoendoscopy view in which the lesion is absent. The endoscopist, relying on
+    the synthetic view and seeing nothing of concern, may not inspect further, thereby
+    missing the lesion. A separate but fundamental issue is that generative AI cannot
+    substitute for image enhancement methods whose output is rooted in physics. Real
+    indigo carmine provides a physical readout of three-dimensional surface topography
+    by pooling in mucosal depressions. A generative model can no more reconstruct
+    dye chromoendoscopy from a white-light image than it can generate a clean-view
+    image from a stool-obscured one: in both cases, the information simply is not
+    there. Finally, generative AI has regulatory implications. There is no established
+    regulatory pathway for generative AI in medical devices [ 8 ]. The challenges
+    are particularly acute for systems that modify clinical imagery in real time.
+    The relevant failure modes (e.g. hallucinated, distorted, or omitted mucosal features)
+    cannot be detected by the sensitivity–specificity metrics used for discriminative
+    AI, and accepted alternatives, such as standards for image-to-image consistency
+    or hallucination rates, do not yet exist. Relevant safety questions can therefore
+    not be answered. Devices of this kind will likely be classified as high risk under
+    both European Union Medical Device Regulation (EU MDR) and US Food and Drug Administration
+    (FDA) provisions. Suzuki et al. have demonstrated the technical feasibility of
+    real-time generative image synthesis during live endoscopy and deserve credit
+    for advancing the technology into prospective clinical evaluation. The clinical
+    proposition is, however, less clear. Real indigo carmine is inexpensive, well
+    understood, and already available; narrow-band imaging additionally provides a
+    dye-free alternative on most modern endoscopy platforms, without the risks inherent
+    to generative methods. Generative AI has clear potential in endoscopy, but its
+    applications are heterogeneous, and those that directly interfere with the endoscopist''s
+    view of the mucosa sit firmly at the high risk end of that spectrum. The path
+    from feasibility to clinical adoption for systems in this category will require
+    different study designs and a regulatory evaluation framework that does not yet
+    exist.'
+  venue: Endoscopy
+- title: 'Testing the Critic, Not the Chatbot: A Staged Assessment for AI Literacy
+    in Public Finance'
+  date: 2026-11
+  url: https://doi.org/10.53593/n4555a
+  category: assessment
+  subcategory: theory
+  authors:
+  - Hiren Nisar
+  - Ben Rimmer
+  abstract: ''
+  venue: ''
+- title: 'MANEJO COMPORTAMENTAL EM ODONTOPEDIATRIA: ESTRATÉGIAS PARA REDUZIR O MEDO
+    E A ANSIEDADE DURANTE O ATENDIMENTO ODONTOLÓGICO'
+  date: 2026-11
+  url: https://doi.org/10.51891/rease.v12i11.31592
+  category: generative-ai-skills
+  subcategory: development
+  authors:
+  - Pedro Vitor Chastalo Santos
+  - Thiago França Naves
+  abstract: 'A engenharia de software incorporou, entre 2024 e 2026, assistentes de
+    inteligência artificial capazes de construir aplicações inteiras de forma autônoma,
+    transição que afeta a prática profissional e o ensino de computação e ainda carece
+    de avaliação controlada. Este estudo de caso exploratório compara quatro paradigmas
+    de geração de código por IA, dispostos como uma escada de orquestração: prompt
+    único (P0), harness agêntico (P1), sistema multiagente (P2) e sistema multiagente
+    com um agente dedicado de segurança (P3). Fixando modelo, amostragem e limites
+    de parada, e variando apenas o paradigma, os quatro braços recebem a mesma especificação
+    congelada e reconstroem, do zero, uma plataforma web full-stack de gestão de laboratório.
+    A avaliação cobre fidelidade estrutural de esquema e de contrato, correção funcional
+    por testes de aceitação de ponta a ponta, qualidade, segurança mapeada a categorias
+    CWE e OWASP, e custo. Em dezesseis execuções iniciadas, quatro por paradigma,
+    não foi detectada diferença de correção entre os três braços agênticos, com medianas
+    de 34,5 a 35 critérios de aceitação aprovados sobre 48 (Kruskal-Wallis entre P1,
+    P2 e P3 com valor-p de 0,73), ao passo que o prompt único foi frágil: de quatro
+    execuções, uma gerou aplicação executável, duas geraram artefatos não executáveis
+    e uma não produziu artefato avaliável. A correção não escalou com o esforço de
+    geração e, dado o pequeno número de réplicas, toda a leitura é descritiva. A confiabilidade,
+    e não a correção, distingue os paradigmas. Em dólares faturados, o harness de
+    sessão única (P1) é o mais caro, por reprocessar grande volume de contexto cacheado.
+    A segurança de aplicação é nula em todos os braços, sendo o único achado de alta
+    severidade recorrente a execução do contêiner como root. Discute-se que pedir
+    “código seguro” no enunciado não reduz por si só a vulnerabilidade, o que reposiciona
+    o papel da verificação no ensino de engenharia de software.'
+  venue: Revista Ibero-Americana de Humanidades, Ciências e Educação
+- title: 'Integrating AI in Teacher Training: Preparing Future Educators for Technology-Enhanced
+    Classrooms'
+  date: 2026-01
+  url: https://doi.org/10.4018/979-8-3373-3000-6.ch017
+  category: teacher-ai-literacy
+  subcategory: method
+  authors:
+  - Andi Asrifan
+  - Rismawati Rismawati
+  - Andi Nur Maharani Islami
+  abstract: The incorporation of Artificial Intelligence (AI) in education necessitates
+    a fundamental reevaluation of teacher competencies, training methodologies, and
+    educational equality. This study examines the necessity for the evolution of teacher
+    education to equip educators for AI-enhanced learning settings via curriculum
+    redesign, pedagogical innovation, ethical contemplation, and systemic support.
+    It underscores the significance of AI literacy, digital fluency, equal access,
+    and adaptive assessment methodologies. The report promotes inclusive and sustainable
+    AI training ecosystems based on foresight and human-centered principles by examining
+    worldwide policy trends and best practices. The examination of mentorship, educator
+    views, and institutional preparedness provides a comprehensive framework. Empowering
+    educators to take charge in AI-enhanced classrooms is crucial for fostering equitable
+    and ethical digital futures in education.
+  venue: Advances in computational intelligence and robotics book series
+- title: 'AI-Driven Teacher Development: Digital-Age Mentorship and Professional Training
+    Models'
+  date: 2025-10
+  url: https://doi.org/10.53469/jerp.2025.07(10).06
+  category: teacher-ai-literacy
+  subcategory: method
+  authors:
+  - Radhika V. Kulkarni
+  - Tejas Raut
+  - Vinayak Kolhe
+  abstract: Artificial Intelligence (AI) is increasingly influencing teacher training
+    by enabling dynamic mentorship and ongoing professional development. This study
+    explored how trainee and in-service teachers in Jamaica use AI tools to enhance
+    pedagogical and technological skills, while promoting continuous learning. Through
+    a mixed-methods approach involving 40 participants, comprising teacher-educators,
+    cooperating teachers, and trainee and in-service teachers. The study examined
+    perceptions of AI-driven mentorship, skill-building, and access to professional
+    learning. The data was collected using interviews, questionnaires, and focus group
+    discussions. Results suggest positive responses among trainee teachers, with tools
+    like ChatGPT and Grammarly being widely adopted. However, challenges remain around
+    ethical concerns, digital literacy, and equitable access. The findings highlight
+    the potential of AI to support teacher training while emphasizing the need for
+    inclusive training programs.
+  venue: Journal of Educational Research and Policies

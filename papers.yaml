@@ -455866,3 +455866,769 @@ papers:
     the potential of AI to support teacher training while emphasizing the need for
     inclusive training programs.
   venue: Journal of Educational Research and Policies
+- title: 'AI Literacy Frameworks for Library Professionals: A Comparative Analysis
+    and Proposed Five-Component Model'
+  date: 2026-12
+  url: https://doi.org/10.1007/978-981-92-8487-0_41
+  category: ai-literacy-construct
+  subcategory: method
+  authors:
+  - Dilafruz Rasuleva
+  - Barno Ganieva
+  abstract: ''
+  venue: Lecture notes in computer science
+- title: 'I minori nella società digitale tra verifica dell’età, deepfake e disinformazione:
+    alcune considerazioni informatico-giuridiche'
+  date: 2025-11
+  url: https://doi.org/10.54103/1972-5760/30050
+  category: ai-literacy-construct
+  subcategory: theory
+  authors:
+  - Giovanni Ziccardi
+  abstract: 'This article addresses the protection of minors in the digital society,
+    focusing on age verification systems, deepfakes, exposure to disinformation, chatbots,
+    and AI tools. The aim is to identify legal, technological, and social challenges,
+    proposing an integrated response that safeguards minors’ rights without undermining
+    thoseof other users. The analysis adopts a multidisciplinary legal and informatics
+    approach, examining European and Italian legal sources (including GDPR, Digital
+    Services Act, AGCOM regulations), EDPB documents, and case studies (TikTok, Replika,
+    Europol’s Operation Cumberland). The article combines theoretical reflections
+    with practical examples, drawing from educational, psychological, and technological
+    domains, using both descriptive and normative arguments. This contribution advocates
+    for a systemic approach to online minor protection, structured around three dimensions:
+    regulatory, technological, and educational. on the regulatory level, the article
+    recommends strengthening age verification requirements, updating legal definitions
+    of prohibited contents, and ensuring consistent enforcement. Technologically,
+    it calls for the implementation of “privacy by design” solutions and algorithmic
+    transparency. Finally, critical digital and media literacy education must be promoted
+    in schools and families. The involvement of all stakeholders – public authorities,
+    tech companies, educators, and families – is key to foster a fair and safe digital
+    environment for younger generations.'
+  venue: SOCIOLOGIA DEL DIRITTO
+- title: 'Preventing a Pedagogical Tragedy: Shakespearean Metaphors for Democratic
+    and Criticial AI Literacy in Teacher Training'
+  date: 2026-12
+  url: https://doi.org/10.4018/979-8-2600-2208-5.ch006
+  category: ai-literacy-pedagogy
+  subcategory: theory
+  authors:
+  - Gerson Rafael Nascimento
+  - Alexandre Le Voci Sayad
+  abstract: This chapter challenges the framing of Artificial Intelligence in Education
+    (AIED) as a predominantly technical issue and proposes a critical-pedagogical
+    analysis of its integration into initial teacher education. Through a hermeneutic
+    theoretical-conceptual essay, this chapter articulates the definition of the professional
+    problem, the ethics of AI in education, and a metaphorical interpretation of Shakespeare's
+    *Othello, the Moor of Venice*. Characters such as Iago, Othello, Desdemona, and
+    Emilia allow for an analysis of the algorithmic framework, miscalibrated trust,
+    decontextualized evidence, and professional complacency. The chapter distinguishes
+    between opacity, bias, and hallucination, avoiding the attribution of human intent
+    to AI systems, and introduces the concept of “Emilia's Consciousness” as a critical,
+    ethical, and institutionally grounded disposition aimed at preserving professional
+    judgment and teaching agency. Finally, a curricular framework is proposed to develop
+    critical AI literacy, enhanced pedagogical agency, systems auditing, and democratic
+    governance of AIED.
+  venue: IGI Global eBooks
+- title: 'In-House Training for Elementary School Teachers: Exploring Innovative Pedagogy,
+    Digital Literacy, and Responsible AI Integration'
+  date: 2026-10
+  url: https://doi.org/10.70375/jeecoms.v2i2.265
+  category: ai-literacy-pedagogy
+  subcategory: method
+  authors:
+  - Mohamad Sodikin
+  abstract: Teacher professional development is increasingly important in responding
+    to changes in educational practices, digital transformation, and the growing integration
+    of artificial intelligence (AI). However, teachers require practical support to
+    translate student-centered pedagogies and emerging technologies into meaningful
+    classroom practices. This community service program aimed to strengthen teachers'
+    understanding of student-centered learning, innovative instructional models, and
+    the responsible use of digital technology and AI. The program was conducted through
+    an in-house training involving nine teachers at Islamic elementary school Diponegoro
+    Semarang, Indonesia, on July 11, 2026. A participatory approach was implemented
+    through interactive presentations, peer discussions, technology and AI demonstrations,
+    exploration of instructional models, and individual reflection. Data were collected
+    through activity observations and participants' closing reflections and analyzed
+    descriptively and qualitatively. The findings revealed three main outcomes. First,
+    participants demonstrated greater awareness of the importance of shifting from
+    teacher-centered instruction toward more active and student-centered learning.
+    Second, they broadened their understanding of innovative instructional approaches,
+    including Problem-Based Learning, Project-Based Learning, Inquiry Learning, Discovery
+    Learning, Flipped Classroom, and Gamification, as alternatives to address diverse
+    learning needs. Third, participants developed greater awareness of practical AI
+    applications for lesson planning, instructional media development, and assessment,
+    alongside the importance of critically evaluating AI-generated outputs and ensuring
+    ethical and responsible use. These findings represent immediate qualitative indications
+    of learning, awareness, and expressed readiness rather than quantitatively measured
+    improvements in teaching competence or student achievement, as no pre-test, post-test,
+    or classroom follow-up assessment was conducted. The program highlights the importance
+    of practice-oriented professional development supported by sustained mentoring
+    and school-based collaborative learning to facilitate the application of training
+    outcomes in classroom practices.
+  venue: Journal of Economic Empowerment and Community Service
+- title: 'AI Literacy as a Graduate Attribute: Embedding Ethical AI into Higher Education'
+  date: 2026-11
+  url: https://doi.org/10.4018/979-8-2600-1870-5.ch003
+  category: learning-design
+  subcategory: method
+  authors:
+  - Tendai Charles
+  abstract: Generative AI is increasingly embedded in academic, professional and civic
+    knowledge practices, requiring higher education to rethink graduate preparedness.
+    This chapter positions AI literacy as an explicit graduate attribute rather than
+    an optional digital skill, academic-integrity response or fragmented workshop
+    activity. Drawing on scholarship in AI literacy, graduate attributes, assessment,
+    integrity and responsible AI, it develops a RAPID-informed curriculum model for
+    ethical generative AI competence. The model translates Responsibility, Authenticity,
+    Provenance, Integrity and Design into programme-level learning outcomes, staged
+    progression, assessment evidence, staff development, student support and quality
+    assurance. It proposes a four-stage pathway—Introduce, Develop, Demonstrate and
+    Transfer—for embedding ethical, critical, transparent and responsible AI use across
+    programmes. The chapter advances a curriculum-wide, human-centred approach to
+    ethical agency in AI-mediated knowledge societies.
+  venue: Advances in computational intelligence and robotics book series
+- title: 'Rethinking higher education: teaching, learning and assessment in the age
+    of generative AI'
+  date: 2026-01
+  url: https://hdl.handle.net/21.15107/rcub_ipir_1333
+  category: ai-literacy-pedagogy
+  subcategory: method
+  authors:
+  - Andreja Klančar
+  abstract: Generative artificial intelligence is creating new possibilities for teaching,
+    learning, and assessment in higher education, while also raising questions about
+    student learning, academic integrity, authorship, and the role of teachers. The
+    educational value of technology depends not only on access and functionality,
+    but also on pedagogical design, interaction, learner engagement, and alignment
+    with intended learning outcomes. The rapid integration of generative AI therefore
+    requires a reconsideration of how learning activities are designed, how student
+    work is supported, and how evidence of learning is assessed. This plenary presentation
+    examines how higher education institutions and teachers can approach the use of
+    generative AI in a systematic, pedagogically grounded, and responsible way. Particular
+    attention is given to the alignment of learning outcomes, learning activities,
+    assessment, and permitted forms of AI support, as well as to transparency regarding
+    AI use and the distinction between uses that support learning and those that may
+    substitute for the cognitive work students are expected to undertake. Responsible
+    and ethical use of generative AI in higher education requires pedagogically justified
+    decisions about where and how AI is used, transparent expectations for its use,
+    assessment practices that provide valid evidence of student learning, and explicit
+    consideration of the potential risks associated with its use.
+  venue: IPIR – Repository of the Institute for Educational Research (Institute for
+    Educational Research, Belgrade, Serbia)
+- title: 'Generative Ai In Teaching And Learning History: Experiences And Perspectives
+    Of Higher Education Instructors'
+  date: 2026-11
+  url: https://doi.org/10.65521/jmb.v4i1s.95
+  category: ai-literacy-pedagogy
+  subcategory: method
+  authors:
+  - John Romel C. Cruz
+  - Yolanda C. Alejandre
+  - Liza H. Celis
+  abstract: Generative artificial intelligence (AI) has become increasingly present
+    in higher education and is influencing how information is accessed, organized,
+    presented, and used in teaching and learning. In History education, its use is
+    particularly significant because historical learning requires not only access
+    to information but also the examination of sources, evaluation of evidence, consideration
+    of multiple perspectives, and development of informed interpretations. This qualitative
+    descriptive study explored the experiences and perspectives of higher education
+    instructors regarding generative AI in teaching and learning History. Nine higher
+    education social science instructors who commonly teach Readings in Philippine
+    History and The Life and Works of Rizal, one of whom had not used AI specifically
+    in History, responded to five open-ended written questions concerning factors
+    influencing AI use, experiences in using it, perceived advantages, encountered
+    challenges, and approaches to responsible use. Responses were examined through
+    repeated reading, descriptive coding, comparison, and grouping of recurring ideas.
+    Findings showed that instructors were influenced by convenience, time efficiency,
+    curiosity, technological relevance, instructional preparation, and perceived pedagogical
+    usefulness. Their experiences were generally positive, particularly in developing
+    materials, activities, assessments, examples, and engaging presentations. Advantages
+    included efficiency, organization, diversification of instructional materials,
+    simplification of difficult concepts, engagement, and support for critical thinking.
+    At the same time, participants raised concerns about historical inaccuracies,
+    hallucinations, incorrect citations, prompting difficulties, student dependence,
+    academic dishonesty, and possible weakening of deeper analysis. Responsible use
+    was consistently associated with fact-checking, credible and original sources,
+    appropriate limits on AI use, and preservation of critical thinking and historical
+    inquiry. Because the sample was small and no background information on the participants
+    was collected, the findings are exploratory and cannot be generalized. The study
+    concludes that generative AI may serve as a useful supplementary resource in History
+    education when its use is guided by verification, disciplinary judgment, academic
+    integrity, and informed human responsibility.
+  venue: ''
+- title: 'Generative AI and Higher Education: Transforming Teaching, Learning, Assessment,
+    and Research, Implications, Issues, and Prospects'
+  date: 2026-12
+  url: https://doi.org/10.51584/ijrias.2026.11110114
+  category: ai-literacy-pedagogy
+  subcategory: method
+  authors:
+  - Kailash Kumar Pareek
+  abstract: 'Generative Artificial Intelligence (GenAI) is considered one of the modern
+    revolutions for technology in higher education. The emergence of powerful AI products
+    like ChatGPT, Gemini, Microsoft Copilot and other AI education products is revolutionising
+    the traditional practices of teaching, learning, assessment, scholarship and administration
+    in higher education. These technologies offer the potential for personalised education,
+    adaptive tutoring, automated feedback, content generation, academic writing support
+    and data-informed decision-making. At the same time, their growing use raises
+    important issues about academic integrity, misinformation, algorithmic bias, data
+    privacy, intellectual property, digital divide and students'' dependence on automation.
+    The paper discusses the transformative potential of generative artificial intelligence
+    in higher education and focuses on its pedagogical applications, opportunities,
+    challenges, and future directions. The paper is descriptive and analytical, based
+    on secondary academic literature, policy papers and current research. It concerns
+    AI adoption in learner focus, assessment, research and training and instructional
+    design. The paper also emphasises the importance of oversight by humans, AI literacy,
+    responsible use of technology and institutional AI policies. The educational value
+    of generative AI is not just in technology but in its proper pedagogical use,
+    the readiness of institutions, and ethical stewardship. AI is viewed as an intelligent
+    adviser to teachers and students rather than a replacement for them, thereby preserving
+    human creativity, critical thinking and academic responsibility. A responsible
+    framework for AI integration in higher education institutions: The Indian context.'
+  venue: International Journal of Research and Innovation in Applied Science
+- title: 'Generative AI Literacy and Medical AI Readiness Among Nursing Students:
+    A Cross-Sectional Study Using the GLAT and MAIRS-MS'
+  date: 2026-10
+  url: https://doi.org/10.1109/samyrad69721.2026.11802041
+  category: assessment
+  subcategory: theory
+  authors:
+  - Mate Damić
+  - Tomislav Baković
+  - Ines Dužević
+  abstract: Generative artificial intelligence (GenAI) is entering healthcare education
+    and practice faster than curricula can adapt, yet little is known about how nursing
+    students' actual GenAI knowledge relates to how ready they feel to use AI in clinical
+    care. This study administered the Generative AI Literacy Assessment Test (GLAT)
+    and the Medical Artificial Intelligence Readiness Scale for Medical Students (MAIRS-MS)
+    to 115 Croatian nursing students. Objective GenAI literacy was modest$(5 3. 4
+    \%, \text{S D}=1 1. 1)$and did not differ by year of study. Perceived readiness
+    was moderate$(\mathrm{M}=3. 0 3 / 5)$with a high level of reliability$(\alpha=.
+    9 6)$. Critically, GLAT scores were not significantly associated with MAIRS-MS
+    readiness at the total-score level$(\mathrm{r}=-.01, \mathrm{p}=.88)$or for any
+    dimension pairing, consistent with a knowledge-confidence gap we previously observed
+    using a general academic-confidence outcome. In a regression controlling for year
+    of study, clinical tenure, self-rated proficiency, and formal AI education, only
+    usage frequency was significantly associated with readiness$(\beta=. 2 0, \mathrm{p}=.
+    0 0 1)$while objective knowledge did not. Self-rated proficiency also failed to
+    track objective performance$(\rho=. 1 2, \quad \mathrm{p}=. 2 1)$. Ethics-related
+    knowledge was the weakest GLAT dimension (44.8% correct), and AI use for direct
+    clinical tasks such as care planning (5.2%) lagged far behind academic uses such
+    as writing (53.9%). Given the low reliability of the translated GLAT$(\text{K
+    R}- 20=. 1 8)$, these null associations should be interpreted cautiously; nonetheless,
+    the results suggest that perceived AI readiness in nursing is more closely associated
+    with experiential exposure than with declarative knowledge or self-assessment,
+    with direct implications for curriculum design and training needs assessment.
+  venue: ''
+- title: 'Customer Acceptance of AI-Enabled Digital Banking Services: A PLS-SEM Model
+    of Explainability, Fairness, Trust, and AI Literacy with Mediation and Moderation'
+  date: 2026-12
+  url: https://doi.org/10.47738/jads.v7i4.1601
+  category: assessment
+  subcategory: method
+  authors:
+  - Nga Quynh Thi Pham
+  abstract: This study examines the factors associated with customer acceptance of
+    artificial intelligence-enabled digital banking services in Vietnam, focusing
+    on artificial intelligence explainability, perceived fairness, trust in artificial
+    intelligence, and artificial intelligence literacy. The study contributes to digital
+    banking research by integrating transparency, fairness, trust, and customer capability
+    within a unified framework that distinguishes direct, mediating, and moderating
+    relationships. A sequential mixed-method design was employed. The study first
+    conducted structured discussions with fifteen experienced digital banking managers
+    to refine the conceptual model and measurement instrument. Subsequently, we distributed
+    900 online questionnaires to banking customers across seven major Vietnamese cities,
+    yielding 798 valid responses for partial least squares structural equation modeling.
+    The results show that artificial intelligence literacy has the strongest direct
+    association with customer acceptance, with a standardized coefficient of 0.462,
+    followed by trust in artificial intelligence (0.245) and artificial intelligence
+    explainability (0.207). Perceived fairness has a smaller but significant direct
+    association with acceptance (0.079). Artificial intelligence explainability is
+    the strongest antecedent of trust (0.525), whereas perceived fairness is associated
+    with trust (0.086). Trust partially mediates the relationship between explainability
+    and acceptance (indirect effect = 0.128) and between fairness and acceptance (indirect
+    effect = 0.021). Artificial intelligence literacy also positively moderates the
+    trust–acceptance relationship, although the interaction effect is small at 0.047.
+    The model explains 49.2% of the variance in customer acceptance and 28.6% of the
+    variance in trust, while the predictive relevance value for acceptance is 0.443.
+    These findings suggest that banks should prioritize artificial intelligence literacy,
+    understandable explanations, trustworthy service design, and fair digital processes
+    to support responsible customer adoption.
+  venue: Journal of Applied Data Sciences
+- title: The Mediating Roles of AI Self-Efficacy and AI Anxiety in the Relationship
+    Between AI Use and Korean Language Learning Motivation Among Vietnamese University
+    Students
+  date: 2026-12
+  url: https://doi.org/10.18209/iakle.2026.37.4.167
+  category: assessment
+  subcategory: systems
+  authors:
+  - NGUYEN HOANG KIM NGAN NGUYEN HOANG KIM NGAN
+  abstract: This study examined how perceived ease of use (PEOU), perceived usefulness
+    (PU), and AI use level (AIU) were associated with AI-assisted motivation to learn
+    Korean (AIM), with particular attention to the parallel indirect pathways through
+    AI self-efficacy (AISE) and AI anxiety (AIA) among Vietnamese university students.
+    A cross-sectional online survey was administered to students who had used AI to
+    support Korean learning during the preceding one to three months. After screening
+    355 responses, 301 valid cases collected between May 28 and June 22, 2026 were
+    analyzed. The instrument comprised 32 items rated on a seven-point Likert scale,
+    and the measurement and structural models were tested using PLS-SEM in SmartPLS
+    4 with 5,000 bootstrap resamples. PEOU, PU, and AIU were all positively associated
+    with AISE, with PU showing the largest path coefficient (β = .437). Only AIU was
+    positively associated with AIA (β = .456); the paths from PEOU and PU to AIA were
+    not significant. AISE (β = .240, f² = .037) and AIA (β = .205, f² = .087) were
+    both positively associated with AIM, although their unique effect sizes were small.
+    Significant indirect associations through AISE were found for PEOU, PU, and AIU,
+    whereas the indirect association through AIA was significant only for AIU and
+    was positive rather than negative. The findings suggest that AI self-efficacy
+    may be one psychological pathway linking favorable AI-use conditions to Korean-learning
+    motivation, while AI anxiety and motivation may coexist rather than operate as
+    simple opposites in this sample. Because the data were cross-sectional, self-reported,
+    and convenience-sampled, the results do not establish causal mediation; the unexpected
+    positive AIA-AIM path should also be treated as provisional in light of collinearity
+    in the AIM equation and the female-dominant sample. Pedagogically, the results
+    support task-specific prompt training, structured verification of AI-generated
+    output, and the integration of AI literacy with Korean pragmatic competence.
+  venue: ''
+- title: Teacher Readiness to Integrate Artificial Intelligence into Classroom Instruction
+    in Bangladesh
+  date: 2026-12
+  url: https://doi.org/10.54536/ajds.v4i2.9025
+  category: assessment
+  subcategory: theory
+  authors:
+  - Atikun Nahar
+  abstract: While there are potential uses for AI to aid in instructional planning,
+    learning activities and assessment, AI’s role in education relies on teachers
+    who are ready to use informed professional judgement. This research focuses on
+    the relationship between perceived AI literacy, perceived usefulness, perceived
+    institutional support, and AI self-efficacy in relation to teachers’ preparedness
+    to teach AI in the classroom in the context of Bangladesh. Twenty indicators covering
+    five reflective constructs were included in a cross-sectional survey instrument.
+    The analytical sample included 310 teachers from various educational level, institutional
+    setting and all the eight administrative divisions. Conventional partial least
+    squares structural equation modelling with Mode A measurement and 5,000 bootstrap
+    resamples was used to assess direct and indirect relationships. The measurement
+    model showed good indicator reliability, internal consistency, convergent validity
+    and discriminant validity. The most direct relationship with readiness was with
+    AI self-efficacy, followed by perceived usefulness and perceived AI literacy.
+    There was also a positive direct relationship with perceived institutional support.
+    There was a significant positive relationship of perceived literacy and institutional
+    support to self-efficacy, and these relationships were statistically mediated
+    by self-efficacy. The model accounted for 36.12% of the variance in readiness,
+    and 20.03% of the variance in self-efficacy. All endogenous indicators showed
+    positive predictive relevance in repeated cross validation and RMSEP were smaller
+    than the linear benchmark for 7/8 indicators. The findings advocate for an integrated
+    way of developing teachers, encompassing both practical knowledge of AI and its
+    relevance to teaching, supportive institutional structures and opportunities to
+    practice and gain confidence in teaching with AI. It is recommended that guided
+    practice, critical evaluation of the content produced, curriculum-based activity
+    and institutional support of responsible classroom integration be emphasised.
+  venue: American Journal of Development Studies
+- title: 'PREPARING FOR THE AI-DRIVEN WORKPLACE: THE RELATIONSHIP BETWEEN PERCEIVED
+    AI ADOPTION, CAREER GROWTH ORIENTATION AND EMPLOYEE RESKILLING INTENTION'
+  date: 2026-01
+  url: https://doi.org/10.65219/sjcm.20260204007
+  category: workforce-upskilling
+  subcategory: theory
+  authors:
+  - J. Sindhuja
+  - J. Arul Suresh
+  abstract: The increasing integration of artificial intelligence (AI) into organisational
+    processes is reshaping job responsibilities and creating a growing need for continuous
+    learning and workforce adaptation. In this context, employee reskilling has become
+    an important human resource management priority for building future-ready and
+    sustainable organisations. This study examines the relationship between perceived
+    AI adoption, career growth orientation and employee reskilling intention, while
+    also exploring job insecurity and job shifting intention. The study adopts a quantitative
+    research design using questionnaire-based data collected from 59 respondents with
+    varying levels of AI exposure. The collected responses were analysed using descriptive
+    statistics, internal consistency assessment and Pearson correlation analysis.
+    The findings indicate a positive association between perceived AI adoption and
+    reskilling intention (r = .684, p < .001). Perceived AI adoption was also positively
+    associated with career growth orientation (r = .575, p < .001). Furthermore, career
+    growth orientation demonstrated a strong positive association with reskilling
+    intention (r = .821, p < .001). In contrast, perceived AI adoption was not significantly
+    associated with job insecurity or job shifting intention in this sample. The findings
+    highlight the importance of fostering career development, continuous learning
+    and accessible reskilling opportunities in AI-enabled workplaces. Human resource
+    professionals can support workforce adaptability through targeted training programmes,
+    skills development pathways and transparent communication about technological
+    change. However, the results should be interpreted in light of the modest sample
+    size and the study's correlational design.
+  venue: Scholar Journal of Commerce and Management
+- title: Employee Interests, Corporate Purpose and Directors’ Best Interests Duty
+    in the Era of Artificial Intelligence
+  date: 2026-11
+  url: https://doi.org/10.36532/abl.2026.38.149
+  category: workforce-upskilling
+  subcategory: method
+  authors:
+  - Farqaleet Khokhar
+  abstract: The fast-track revolution in commercial business driven by Artificial
+    Intelligence (AI) is now a reality. AI is not only transforming corporate decision-making
+    but also reshaping work management and procedures, thereby creating new legal
+    and fiduciary challenges for directors where shareholders’ interests intersect
+    with stakeholders’ interests, including employees, through AI deployment, retraining,
+    reskilling, layoffs, and redundancy. This article develops a two-dimensional comparative
+    framework to distinguish the orientation of directors' duties from the institutional
+    position of employee voice, including board representation, disclosure obligations,
+    consultation rights, and reputational pressures. The first axis addresses the
+    substantive orientation of directors' duties by distinguishing models of corporate
+    purpose, namely, shareholders' primacy, enlightened shareholder value, stakeholder
+    inclusive, and stakeholder value, related to directors’ duties doctrinally to
+    highlight how each model deals with employees' interests and the extent to which
+    directors may or must consider employees’ interests when AI reorganizes the workforce.
+    The second axis emphasizes the institutional position of employee voice. Based
+    on textual analysis, the comparative study shows that textual backing of corporate
+    purposes provisions is not a perfect indicator of how prospective employees will
+    experience them in practice. Accordingly, the article advances a socio-legal approach,
+    arguing that directors should exercise their duty of best interests regarding
+    AI deployment within a broader architecture of corporate governance, enforcement,
+    employee consultation, market pressures, social and public expectations and opinions,
+    corporate reputation, and labour regulations. The article also contends that meaningful
+    governance of AI-driven workplace transformation requires directors to think beyond
+    a narrow compliance-based perspective on their duties and to engage meaningfully
+    with employees through consultation, retraining, reskilling, and dignified workforce
+    management, rather than judging directors’ best interests duty's position on the
+    shareholder-stakeholders spectrum, the legal, institutional, and social context
+    in which the duty operates can be the threshold for the effectiveness of duty
+    in considering employees’ interests.
+  venue: The Asian Business Lawyer
+- title: 'AI Governance and Ethical Literacy in Higher Education: Building AI-Ready
+    Universities'
+  date: 2026-11
+  url: https://doi.org/10.4018/979-8-2600-1870-5.ch006
+  category: org-implementation
+  subcategory: method
+  authors:
+  - Fahad A. Salendab
+  abstract: The rapid integration of artificial intelligence into higher education
+    has created unprecedented opportunities for educational innovation while intensifying
+    challenges related to ethics, accountability, transparency, and institutional
+    responsibility. This chapter examines how AI governance and ethical literacy function
+    as complementary institutional capabilities for developing AI-ready universities
+    through a qualitative conceptual synthesis of recent literature and case-based
+    evidence. The analysis demonstrates that responsible AI implementation depends
+    on aligning ethical, legal, technical, and organizational governance with institutional
+    capacity, stakeholder collaboration, and pedagogical practice. Cross-case evidence
+    further shows that sustainable AI adoption is achieved when governance policies,
+    organizational structures, and teaching practices operate as an integrated ecosystem.
+    The proposed framework offers strategic guidance for strengthening responsible
+    innovation, organizational resilience, academic integrity, and long-term digital
+    transformation in higher education.
+  venue: Advances in computational intelligence and robotics book series
+- title: 'Ethical AI, Algorithmic, and Postdigital Literacy in IB Classrooms: A Framework
+    for Guiding Critical, Interdisciplinary, and Student-Driven Learning'
+  date: 2026-11
+  url: https://doi.org/10.18357/otessaj.2024.4.2.138
+  category: org-implementation
+  subcategory: method
+  authors:
+  - Sean Miller
+  abstract: 'Artificial intelligence (AI) is rapidly transforming education, creating
+    an urgent need for approaches that help students critically understand and responsibly
+    engage with AI-enabled technologies. While existing guidance often emphasizes
+    technical skills, ethical principles, or responsible use in isolation, educators
+    frequently lack practical frameworks that integrate these perspectives into everyday
+    teaching and learning. This graduate project addresses that gap through the development
+    of a research-informed framework that brings together ethical AI, algorithmic,
+    and postdigital literacy within an interdisciplinary, inquiry-based approach to
+    K–12 education. Developed within the context of the International Baccalaureate
+    (IB) Middle Years Programme, the project synthesizes contemporary scholarship
+    and guidance from leading educational organizations into an adaptable framework
+    designed for teachers, curriculum leaders, and school administrators. The project
+    consists of two complementary resources: a conceptual framework organized around
+    four interconnected competency domains and a companion guide that translates these
+    ideas into classroom-ready learning experiences, discussion prompts, assessment
+    strategies, and implementation tools. Together, these resources support educators
+    in moving beyond AI as simply a technological tool toward fostering students''
+    critical thinking, ethical reasoning, and reflective decision-making. By making
+    both resources openly available through the University of British Columbia''s
+    institutional repository, the project encourages adaptation, collaboration, and
+    continued development across educational contexts. Although developed for the
+    IB Middle Years Programme, the framework is intended to be flexible and transferable,
+    providing a practical foundation for integrating AI literacy into diverse K–12
+    curricula while supporting educators in preparing students for thoughtful participation
+    in an increasingly AI-mediated world.'
+  venue: The Open/Technology in Education Society and Scholarship Association Journal
+- title: Guidelines for the Integration of Artificial Intelligence in Portuguese Legal
+    Sector
+  date: 2026-10
+  url: https://hdl.handle.net/10362/207342
+  category: org-implementation
+  subcategory: method
+  authors:
+  - Pedro Afonso Fontes Abalada de Matos
+  abstract: 'The adoption of technologies based on Artificial Intelligence (AI) has
+    been transforming various sectors of activity, including the legal sector, which
+    has, in turn, always been characterised by conservative practices and a marked
+    aversion to change. However, its adoption within the Portuguese legal context
+    remains limited, with a persisting absence of practical guidelines, structured
+    and adapted to national legal, institutional and ethical specificities. Through
+    this dissertation, an attempt is made to bridge this gap, answering the research
+    question: what are the key guidelines for integrating AI into the Portuguese legal
+    sector? In this way, the Design Science Research (DSR) methodology was adopted,
+    structured around the Relevance, Rigour and Design Cycles, enabling the proposed
+    artefact to be developed, demonstrated and critically evaluated. Based on an in-depth
+    literature review and the identification of the needs of the Portuguese legal
+    sector, a set of guidelines was proposed, organised into five sequential steps:
+    Assessment and Institutional Readiness; Selection of Appropriate Technologies;
+    Ensuring Ethics, Transparency, and Human Oversight; Training and Digital Literacy;
+    and Monitoring and Continuous Improvement. The applicability of the proposal was
+    demonstrated through a fictional use case applied to a Portuguese law firm. The
+    critical evaluation of the artefact, grounded in the literature analysed, thus
+    confirms its coherence with the identified problem and with the reality of the
+    National legal sector, while simultaneously revealing limitations related to the
+    absence of direct empirical validation. The results obtained contribute to bridging
+    a relevant practical and scientific gap, providing Portuguese legal institutions
+    with a coherent tool to support the responsible, ethical and sustainable adoption
+    of AI.'
+  venue: Portuguese National Funding Agency for Science, Research and Technology (RCAAP
+    Project by FCT)
+- title: 'Beyond Automation: A Causal Framework for Determining When Artificial Intelligence
+    Produces Sustainable Organizational Productivity'
+  date: 2026-11
+  url: https://doi.org/10.5281/zenodo.24715425
+  category: org-implementation
+  subcategory: method
+  authors:
+  - Godwin Gaduga
+  abstract: Organizations are adopting artificial intelligence (AI) much faster than
+    they are converting it into measurable economic value, and the research literature
+    has yet to give decision-makers a disciplined way to distinguish the two. Field
+    experiments report sizeable gains in output and quality on specific tasks, yet
+    administrative data link adoption to almost no change in earnings or hours. One
+    randomized trial found that experienced developers worked more slowly with AI,
+    and firm-level growth studies remain subject to selection. This article argues
+    that these results estimate different causal quantities and that AI should be
+    modeled as a heterogeneous treatment whose effect depends on how it is deployed.
+    Drawing on the economics of general-purpose technologies, task-based models of
+    automation, the productivity J-curve, and research on reliance on algorithms,
+    it develops the AI Value Realization Framework. The framework distinguishes five
+    deployment modes (technology acquisition, task automation, workflow redesign,
+    augmentation of human judgment, and organization-wide transformation) and specifies
+    the mediating mechanisms and moderating conditions that govern each link in the
+    chain from acquisition to net benefit. The article defines productivity, quality,
+    error reduction, decision latency, implementation cost, workforce displacement,
+    and net economic benefit in measurable terms, states eleven falsifiable hypotheses,
+    and sets out a research design based on staggered rollouts, heterogeneity-robust
+    difference-in-differences estimators, matched and synthetic comparisons, and instrumental
+    variables. It closes with an AI Investment Evaluation Model that prices training,
+    oversight, reliability, security, organizational redesign, and maintenance against
+    causally identified benefits, and with implications for executive decision-making,
+    workforce policy, and responsible adoption.
+  venue: International Journal of innovative inventions in Social Science and Humanities
+- title: 'Artificial intelligence, green intellectual capital and reputation outcomes:
+    integrating SEM and ANN for manufacturing SME insights'
+  date: 2026-12
+  url: https://doi.org/10.1108/jmtm-07-2025-0693
+  category: org-implementation
+  subcategory: method
+  authors:
+  - Cao Yang
+  - Yuyiqi Shen
+  - Dandan Li
+  abstract: Purpose Driven by the dual-carbon strategy and Industry 4.0, manufacturing
+    small- and medium-sized enterprises (SMEs) in China face challenges in green transformation
+    and financing. This study investigates whether artificial intelligence (AI) adoption
+    stimulates green intellectual capital, manufacturing firm performance, and financing
+    reputation in National Equities Exchange and Quotations (NEEQ)-listed SMEs, addressing
+    conflicting evidence on AI–green intellectual capital (GIC) synergies. Design/methodology/approach
+    Using a positivist philosophy and longitudinal design, data were collected from
+    350 NEEQ-listed manufacturing SMEs at three time points (response rate 67.2%).
+    The hybrid Structural Equation Modelling–Artificial Neural Network (SEM-ANN) technique
+    was employed to test linear and nonlinear effects. Findings AI significantly enhances
+    green human and structural capital, improving performance. Green relational capital
+    shows no direct impact. Performance fully mediates the AI-reputation relationship,
+    while direct AI effects are negative due to technological legality risks. Practical
+    implications Managers should integrate AI with employee training and blockchain-based
+    carbon tracking to convert technology into verifiable gains. Regulators should
+    link subsidies to data-driven evidence. Social implications Credible emission
+    reductions could narrow the green financing trust gap, supporting inclusive progress
+    toward carbon neutrality. Originality/value This study validates the chained AI
+    → GIC → manufacturing firm performance (MFP) → financing reputation mechanism
+    in manufacturing SMEs using SEM-ANN, highlighting the context-dependent value
+    of green intellectual capital and the role of MFP as a critical mechanism linking
+    green resources to financing reputation
+  venue: Journal of Manufacturing Technology Management
+- title: 'From Expert Systems to Generative Models: How Artificial Intelligence is
+    Reshaping Legal Workflows, Ethics, and the Profession'
+  date: 2026-01
+  url: https://doi.org/10.2139/ssrn.7738458
+  category: org-implementation
+  subcategory: systems
+  authors:
+  - Inaaya Fahad
+  abstract: ''
+  venue: SSRN Electronic Journal
+- title: AI Adoption, Skills, and Digital Infrastructure
+  date: 2026-12
+  url: https://doi.org/10.1201/9781003796831-13
+  category: sme-training
+  subcategory: development
+  authors:
+  - Bisong Anthony Ekpang
+  - Abdulkareem Alhassan
+  - Chukwuka Onyekwena
+  abstract: 'Artificial Intelligence (AI) is reshaping firm productivity and competitiveness
+    worldwide, yet its diffusion across developing economies remains deeply uneven.
+    This study analyses the patterns and determinants of AI adoption among Nigerian
+    firms, drawing on primary survey data from 552 enterprises across Lagos, Abuja,
+    and Port Harcourt. The analysis focuses on the roles that workforce skills and
+    digital infrastructure play in enabling or constraining adoption, and on how these
+    two dimensions interact to produce firm-level outcomes. The survey reveals an
+    overall AI adoption rate of 73%, a figure that, while apparently high, masks substantial
+    heterogeneity across firm sizes, sectors, and locations. Adoption gains are real
+    but unequally distributed: they are heavily conditioned by complementary assets,
+    with firms possessing stronger skills bases and more mature digital infrastructure
+    realising disproportionately larger returns. Conversely, high implementation costs,
+    skills deficits, infrastructure unreliability, and integration challenges constrain
+    adoption and effective utilisation, especially for small and medium-sized enterprises.
+    The findings call for a coordinated, multi-pillar policy response. Expanding the
+    benefits of AI diffusion in Nigeria requires simultaneous investments in digital
+    infrastructure, targeted workforce development, and firm-level financial support
+    rather than isolated technology-focused interventions. Without such coordination,
+    the risk is a two-tier AI economy, in which productivity gains accrue almost exclusively
+    to large, well-connected, high-skill firms, deepening existing inequalities across
+    firm sizes and regions.'
+  venue: CRC Press eBooks
+- title: AI-Ready or AI-Wary? A Needs Assessment of Artificial Intelligence Literacy
+    Among Faculty and Fellows in an Academic Infectious Disease Program
+  date: 2026-12
+  url: https://doi.org/10.1093/ofid/ofag633.1427
+  category: assessment
+  subcategory: method
+  authors:
+  - Lei Alena Dagat
+  - Samuel Moreno Wynter
+  - Kanachai Boonpiraks
+  abstract: 'Background Artificial intelligence (AI) is rapidly reshaping clinical
+    medicine, yet formal AI training remains largely absent from infectious disease
+    (ID) fellowship curricula. This requires understanding of the current landscape
+    of AI use, attitudes, and knowledge gaps. We performed a structured needs assessment
+    at an academic ID program to characterize AI readiness and identify educational
+    priorities. Methods We conducted a prospective cross-sectional needs assessment
+    using two independently designed surveys administered to ID faculty (n=19) and
+    fellows (n=6). Domains assessed included AI use patterns, clinical applications,
+    attitudes toward integration, self-perceived competency, knowledge gaps, and preferred
+    learning formats (table 1). Experienced AI use was operationally defined as regular
+    or occasional use among faculty and weekly or monthly use among fellows. Data
+    were analyzed using descriptive statistics. Results Among faculty, 73.7% were
+    experienced AI users (table 2a). Faculty self-rated preparedness to use AI responsibly
+    was moderate (mean 3.2/5). All faculty agreed or strongly agreed that AI poses
+    risks if used without oversight. A majority endorsed AI literacy as essential
+    for future ID physicians. However, self-identified knowledge gaps included understanding
+    limitations of AI use and evaluating bias and accuracy (table 2b). Among fellows,
+    a majority (83%) reported low exposure in clinical practice. The most common barriers
+    were limited technology access and concerns about accuracy (table 3). Fellows
+    expressed interest in learning about AI-driven diagnostic tools, antimicrobial
+    stewardship applications, and ethical considerations. Preferred educational formats
+    were case-based and hands-on learning. Conclusion There is a clear readiness gap
+    at multiple levels: faculty use AI clinically but lack confidence in responsible
+    implementation; fellows have minimal structured exposure despite high interest
+    in learning. Universal faculty concern about unsupervised AI use, paired with
+    fellows’ preference for case-based formats, provides a clear mandate for competency-oriented
+    AI education in ID fellowship training. These findings will directly inform the
+    development of a structured, practical AI curriculum tailored to the ID learning
+    environment. Disclosures All Authors: No reported disclosures'
+  venue: Open Forum Infectious Diseases
+- title: 'Learning with large language models: beyond prompt engineering'
+  date: 2026-02
+  url: https://doi.org/10.1007/s10639-026-13924-2
+  category: generative-ai-skills
+  subcategory: method
+  authors:
+  - Lu Ding
+  - Robert O’Berry
+  - Hunter Tallent
+  abstract: With the advancement and increased accessibility of artificial intelligence,
+    particularly large language models (LLMs), LLMs have garnered attention in education
+    and are postulated to hold great promise in supporting learning. Nevertheless,
+    these promises come with many challenges. The foremost challenge is the lack of
+    awareness of LLMs’ potential and the misuse of these tools. Researchers and educators
+    have proposed frameworks and conducted studies to address these challenges, such
+    as teaching prompt engineering (PE) to students to enhance their interactions
+    with LLMs. However, we take a step further and propose the HIIC model (H uman
+    to I nitiate, I nteract, and C ritique), arguing that learning with LLMs requires
+    not only PE techniques but also the ability to ask additional questions and make
+    warranted judgments about LLM-generated responses. In this study, students enrolled
+    in a physics class were instructed to converse with ChatGPT (an LLM) about their
+    incorrect answers on an exam. We utilized the ICAP framework (Interactive, Constructive,
+    Active, and Passive) to analyze the additional questions students asked ChatGPT
+    and examined the strategies they used to evaluate ChatGPT’s responses. The results
+    showed that students had limited engagement with ChatGPT, meaning they either
+    did not ask any additional questions or asked only surface-level ones, such as
+    fact-checking. Moreover, students relied heavily on anecdotal experiences or provided
+    no reference when evaluating ChatGPT’s responses. However, students who were more
+    cognitively engaged with prompting showed higher learning gains than those who
+    only superficially engaged in prompting questions. These findings highlight the
+    need for student training that goes beyond teaching PE to focus on interactive
+    engagement with LLMs, rather than using LLMs merely to complete tasks (which may
+    contribute to plagiarism concerns). The implications and limitations of the study
+    are also discussed at the end.
+  venue: Education and Information Technologies
+- title: 'Students’ Ai Literacy In Higher Education: Awareness, Use, And Ethical Understanding'
+  date: 2026-11
+  url: https://sihojurnal.com/index.php/jogedup/article/view/2109
+  category: higher-education
+  subcategory: method
+  authors:
+  - Kartini
+  - Nur Indah Sakilah
+  - Siti Sakopah
+  abstract: 'Artificial intelligence (AI) has provided students in higher education
+    with opportunities to obtain information, generate ideas, and support academic
+    activities. AI literacy, however, involves more than frequency of use; it also
+    includes understanding AI capabilities and limitations and recognizing ethical
+    responsibilities. This study describes students’ AI literacy across three dimensions:
+    AI awareness, AI use, and ethical understanding. A quantitative approach with
+    a descriptive research design was employed in the Study Program of Elementary
+    School Teacher Education (PGSD), Universitas Muhammadiyah Tangerang. The respondents
+    consisted of 100 students who had experience using or interacting with AI in academic
+    activities. Data were collected through a Likert-scale questionnaire and analyzed
+    using descriptive statistics. The findings showed that students’ overall AI literacy
+    was categorized as high, with an overall percentage of 78.1%. AI awareness obtained
+    the highest percentage at 82.1%, followed by AI use at 77.3% and ethical understanding
+    at 75.0%. Students generally recognized AI and its educational applications and
+    reported using AI to support academic activities. However, the findings also point
+    to areas requiring further attention, particularly verification of AI-generated
+    information, recognition of AI limitations, and ethical issues such as bias, disclosure,
+    and institutional regulations. These results suggest that AI literacy development
+    in higher education should extend beyond practical use and emphasize critical,
+    appropriate, and responsible engagement with AI in academic contexts.'
+  venue: Journal of Global Educational Perspectives
+- title: 'As Assessing AI-Assisted General Mathematics Instruction in Higher Education:
+    Structural Determinants of Students'' Perceived Value of Mathematical Literacy
+    sessing AI-Assisted General Mathematics Instruction in Higher Education: Structural
+    Determinants of Students'' Perceived Value of Mathematical Literacy'
+  date: 2026-12
+  url: https://doi.org/10.6084/m9.figshare.35171647
+  category: higher-education
+  subcategory: method
+  authors:
+  - Zhendong Wang
+  abstract: The integration of artificial intelligence (AI) into higher education
+    has generated substantial interest; however, empirical evaluations of its instructional
+    effectiveness from students' perspectives remain limited, particularly in foundational
+    university mathematics. Grounded in the Technology–Organization–Environment (TOE)
+    framework, this study investigates the structural determinants shaping instructional
+    effectiveness in university general mathematics courses, operationalized through
+    students' perceived value of mathematical literacy across interest, versatility,
+    and conceptual mastery. Survey data collected from 330 undergraduates enrolled
+    in general mathematics courses were analyzed using partial least squares structural
+    equation modeling (PLS-SEM). The results indicate that perceived instructional
+    effectiveness remained moderately high and showed no statistically significant
+    differences across gender, grade level, or academic major. Furthermore, while
+    data security, organizational readiness, and institutional policies exhibited
+    no significant direct associations with instructional effectiveness, perceived
+    ease of use, perceived usefulness, educational training, and peer effects exerted
+    significant positive impacts, collectively explaining 75.3% of the variance in
+    instructional effectiveness. Notably, peer effects demonstrated the strongest
+    predictive power (β=.536,p<.001), highlighting the pivotal role of collaborative
+    learning in abstract mathematical problem-solving. These findings provide practical
+    implications for mathematics educators and instructional designers to optimize
+    AI-assisted foundational mathematics instruction by prioritizing platform usability,
+    practice-oriented algorithmic training, and peer-driven collaborative learning
+    environments.
+  venue: Figshare

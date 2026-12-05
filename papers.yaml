@@ -456632,3 +456632,126 @@ papers:
     practice-oriented algorithmic training, and peer-driven collaborative learning
     environments.
   venue: Figshare
+- title: A framework for critical AI literacy in higher education
+  date: ''
+  url: https://doi.org/10.35542/osf.io/9j586_v1
+  category: ai-literacy-construct
+  subcategory: theory
+  authors:
+  - Emma Ransome
+  abstract: 'Generative artificial intelligence has made AI literacy a pressing concern
+    for higher education, yet competency models of AI literacy say comparatively little
+    about power, knowledge and agency, and the emerging field of critical AI literacy
+    (CAIL) remains conceptually contested. This paper asks how '
+  doi: 10.35542/osf.io/9j586_v1
+- title: Cultivating AI Literacy in University Teaching
+  date: 2026-01
+  url: https://doi.org/10.59668/2847.29061
+  category: ai-literacy-pedagogy
+  subcategory: application
+  authors:
+  - David Des Armier
+  doi: 10.59668/2847.29061
+  venue: '[AI and Me] Generative AI Guidebook for Higher Education Faculty'
+- title: Training program evaluation of Philadelphia metal manufacturers
+  date: ''
+  url: https://doi.org/10.17918/00004671
+  category: program-evaluation
+  subcategory: evaluation
+  authors:
+  - Joseph Edward Balderstone
+  doi: 10.17918/00004671
+- title: 'Corrigendum to “The AI literacy development canvas: Assessing and building
+    AI literacy in organizations” Bus Horiz 69 (2026) 795–775'
+  date: 2026-12
+  url: https://doi.org/10.1016/j.bushor.2026.11.004
+  category: org-implementation
+  subcategory: application
+  authors:
+  - Alexander Benlian
+  - Marc Pinski
+  doi: 10.1016/j.bushor.2026.11.004
+  venue: Business Horizons
+- title: Translators' GenAI ethical literacy
+  date: 2026-11
+  url: https://doi.org/10.4324/9781042044436-3
+  category: org-implementation
+  subcategory: application
+  authors:
+  - Yuezeng Niu
+  - Ali Jalalian Daghigh
+  doi: 10.4324/9781042044436-3
+  venue: Ethics of Generative AI in Translation
+- title: 'Strategic Entrepreneurship and Artificial Intelligence Adoption: The Role
+    of Adaptive Innovation in Building Competitive Advantage among Futuristic Firms'
+  date: 2026-11
+  url: https://doi.org/10.60027/iarj.2026.e300770
+  category: org-implementation
+  subcategory: application
+  authors:
+  - Xingran Zhao
+  abstract: 'Background and Aims: The widespread adoption of artificial intelligence
+    across businesses is presenting entrepreneurs with new capabilities to build better
+    business ideas that reflect futuristic market needs. Unlike decades ago, futuristic
+    entrepreneurs have entered a new age in which AI drives not '
+  doi: 10.60027/iarj.2026.e300770
+  venue: Interdisciplinary Academic and Research Journal
+- title: 'Rewriting Literacy: An Integrative Review of Generative AI and Its Implications
+    for School Based Literacy Practices'
+  date: 2026-12
+  url: https://doi.org/10.1111/lit.70058
+  category: k12-education
+  subcategory: application
+  authors:
+  - Edwin Creely
+  abstract: "ABSTRACT\n                  The emergence of generative artificial intelligence\
+    \ (AI) tools such as ChatGPT, Gemini and Copilot has introduced profound questions\
+    \ about the nature of literacy, writing and knowledge production in school settings.\
+    \ Adopting an integrative review methodology, this study ex"
+  doi: 10.1111/lit.70058
+  venue: Literacy
+- title: 'Data Protection and Artificial Intelligence Regulation: Rights, Regulation
+    and Justice'
+  date: ''
+  url: https://doi.org/10.83842/dataproart
+  category: compliance
+  subcategory: theory
+  authors: []
+  doi: 10.83842/dataproart
+- title: Impact of Generative AI Adoption on Employee Productivity and Job Satisfaction
+  date: 2026-11
+  url: https://doi.org/10.24321/2454.3268.202624
+  category: adoption-behavior
+  subcategory: application
+  authors:
+  - Goduguluri Harshavardhan
+  doi: 10.24321/2454.3268.202624
+  venue: Journal of Advanced Research in HR and Organizational Management
+- title: 'Adaptive AI-Driven Haptic Interfaces for Inclusive Education: A PRISMA-ScR–Reported
+    Scoping Review and Conceptual Regulatory, Reliability, and Risk Framework Under
+    the EU AI Act'
+  date: 2026-11
+  url: https://doi.org/10.3390/aieduc2040038
+  category: ai-literacy-pedagogy
+  subcategory: review
+  authors:
+  - Konstantinos Kalodanis
+  - Vassilios Papadimitriou
+  abstract: Research on adaptive AI-driven haptic interfaces has generally treated
+    reliability, educational implications, and legal status separately. This multi-component
+    conceptual study develops an evaluative framework without testing educational
+    effectiveness. The paper contains only one consistent sequence
+  doi: 10.3390/aieduc2040038
+  venue: AI in Education
+- title: Workforce Exposure to Generative AI and Cross-Border Acquisitions
+  date: ''
+  url: https://doi.org/10.2139/ssrn.7748378
+  category: workforce-upskilling
+  subcategory: review
+  authors:
+  - Azizjon Alimov
+  abstract: 'The benefits of acquiring a foreign business depend partly on what firms
+    can accomplish without owning it. Generative artificial intelligence (GenAI) introduces
+    competing possibilities: it may make certain capabilities easier to develop internally
+    while increasing the value of complementary resource'
+  doi: 10.2139/ssrn.7748378

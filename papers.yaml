@@ -35644,7 +35644,7 @@ papers:
 - title: 'AI Security Literacy: Ecosystem-based Competency Framework and K-12 Learning
     Platform'
   date: 2026-10
-  url: https://arxiv.org/abs/2610.28859v1
+  url: https://arxiv.org/abs/2610.28859
   category: ai-literacy-construct
   subcategory: theory
   authors:
@@ -55320,7 +55320,7 @@ papers:
   venue: Zenodo (CERN European Organization for Nuclear Research)
 - title: 'Artificial Intelligence Adoption and the Within-Firm Labor Share: Evidence
     from Chinese Listed Firms'
-  date: ''
+  date: 2026-10
   url: https://doi.org/10.21203/rs.3.rs-11368916/v1
   category: org-implementation
   subcategory: application
@@ -110534,7 +110534,7 @@ papers:
   venue: Advances in computational intelligence and robotics book series
 - title: Developing Critical AI Literacy Through Student-AI Dialogue in Engineering
     Education
-  date: ''
+  date: 2026-10
   url: https://doi.org/10.21203/rs.3.rs-11184004/v1
   category: ai-literacy-pedagogy
   subcategory: review
@@ -290936,7 +290936,7 @@ papers:
   venue: International Journal of Information and Education Technology
 - title: Teaching About AI or With AI? In-Service Teachers’ Experiences in a Korean
     AI Convergence Education Program
-  date: ''
+  date: 2026-10
   url: https://doi.org/10.21203/rs.3.rs-11109340/v1
   category: ai-literacy-pedagogy
   subcategory: review
@@ -332234,7 +332234,7 @@ papers:
   venue: Technology Knowledge and Learning
 - title: 'Understanding Process-Genre Pedagogy and AI-Assisted Research Writing: Critical
     AI Literacy, Scholarly Agency, and Researcher Identity'
-  date: ''
+  date: 2026-01
   url: https://doi.org/10.2139/ssrn.7635251
   category: ai-literacy-pedagogy
   subcategory: method
@@ -347766,7 +347766,7 @@ papers:
     Published: Substack: https://viorazu1000.substack.com/p/3 Official site: https://www.viorazu.com/'
   venue: Zenodo (CERN European Organization for Nuclear Research)
 - title: AI Adoption, Upskilling, and Workforce Transformation in the Global Economy
-  date: ''
+  date: 2026-01
   url: https://doi.org/10.2139/ssrn.7683162
   category: workforce-upskilling
   subcategory: method
@@ -347970,9 +347970,9 @@ papers:
     Assessment (CP4), Academic Integrity (CP5), and Reflection and Critical Thinking
     (CP6). The framework was evaluated through three progressively larger sets of
     constructed submissions to examine feasibility, robustness, and scalability. Phase
-    1 (\(\:N=10\) submissions) established proof of concept; Phase 2 (\(\:N=20\) submissions)
+    1 (\:N=10 submissions) established proof of concept; Phase 2 (\:N=20 submissions)
     introduced more complex error scenarios and structured reporting; and Phase 3
-    (\(\:N=50\) submissions) provided the primary evaluation with comparative baseline
+    (\:N=50 submissions) provided the primary evaluation with comparative baseline
     systems, approval strategies, and inter-rater reliability analysis. Phase 3 achieved
     an end-to-end accuracy of 0.980, with precision of 0.964, recall of 1.000, F1-score
     of 0.982, and MCC of 0.960. Deterministic checkpoints (CP1–CP4) achieved strong
@@ -351943,12 +351943,12 @@ papers:
     across these historical substrates possess a complete Directed Acyclic Graph (DAG)
     representation of task decomposition. Within a Human-in-Command (HIC) architecture
     integrated with Real-Time Orchestration (RTO P2.0) and QFS-zkVM over the 64-bit
-    Goldilocks prime field ($\mathbb{F}_p, p = 2^{64} - 2^{32} + 1$), this structural
-    literacy serves as a deterministic boundary condition, preventing stochastic hallucination
+    Goldilocks prime field ( F _p, p = 2^ 64 - 2^ 32 + 1), this structural literacy
+    serves as a deterministic boundary condition, preventing stochastic hallucination
     while safeguarding intellectual property sovereignty against uncompensated data
     extraction. 【日本語要旨】現代の生成AIは複雑な文書構造化や表計算の統合を自動化するが、手作業および初期計算機ワークフローの基礎経験を持たないオペレーターは、これらのシステムを実効的に統治(ガバナンス)することができない。本モノグラフは、1988年(15歳時)からの実務・技術変遷――すなわち「馬車から自動車、そして自律オーケストレーションへ」の乗り換えにも比肩する、ソロバン(珠算)、機械式加算機、伝票会計、かなタイプライター、専用ワードプロセッサ、手続き型プログラミング(BASIC)、日本語構造化文書・図形統合環境(一太郎・花子)、およびリレーショナル表計算(Excel)の段階的習得を通じて身体化された構造的認知スキーマを「身体化されたアルゴリズム・リテラシー(Embodied
-    Algorithmic Literacy)」として数理的に定式化する。64ビットGoldilocks素体($\mathbb{F}_p, p = 2^{64}
-    - 2^{32} + 1$)上のQFS-zkVMおよびRTO P2.0と統合されたHuman-in-Command(HIC)アーキテクチャにおいて、この構造的リテラシーは決定論的境界条件として機能し、確率的ハルシネーションを阻止するとともに、Strict
+    Algorithmic Literacy)」として数理的に定式化する。64ビットGoldilocks素体( F _p, p = 2^ 64 - 2^ 32
+    + 1)上のQFS-zkVMおよびRTO P2.0と統合されたHuman-in-Command(HIC)アーキテクチャにおいて、この構造的リテラシーは決定論的境界条件として機能し、確率的ハルシネーションを阻止するとともに、Strict
     No-Learn Covenant(NLL-v1.0-2026)の下で無償データ収奪から知的財産主権を厳格に保護する。 ======================================================================
     STRICT NOTICE REGARDING INTELLECTUAL PROPERTY, COMMERCIAL LICENSING, AND PROHIBITION
     OF UNAUTHORIZED AI TRAINING AND UTILIZATION ======================================================================
@@ -351995,8 +351995,8 @@ papers:
     including immediate injunctive relief to suspend the provision or sale of the
     applicable AI models, mandatory deletion and unlearning of the Works from all
     training datasets and model weights, claims for retroactive standard commercial
-    licensing fees, and demands for statutory and punitive damages. [CONCISE ENGLISH
-    VERSION FOR INTERNATIONAL ENFORCEMENT] 1. Strict Prohibition of Unauthorized AI
+    licensing fees, and demands for statutory and punitive damages. CONCISE ENGLISH
+    VERSION FOR INTERNATIONAL ENFORCEMENT 1. Strict Prohibition of Unauthorized AI
     Training and Data Ingestion All text, theories, methodologies (including the proprietary
     "Soroban Brain" framework), structures, formulas, and data contained within this
     publication and the author''s body of over 320 Zenodo monographs (collectively,
@@ -354276,7 +354276,7 @@ papers:
     learning pathways, automating tasks, and creating interactive technologies that
     expand access. Recent reports show that 87% of schools worldwide have adopted
     AI tools in some form, while the AI-in-education market is projected to grow from
-    $5.88 billion in 2024 to $32.3 billion by 2030. The aim of this paper is to critically
+    5.88 billion in 2024 to 32.3 billion by 2030. The aim of this paper is to critically
     examine the ethical and pedagogical implications of AI-generated feedback in university
     assessment and to identify principles that support its responsible and effective
     use. The paper employed an integrative narrative review approach. Findings show
@@ -374265,17 +374265,17 @@ papers:
     penalties in acute triage workflows. We formulate a deterministic custom ASIC
     dataflow architecture tailored for 3D Swin-UNETR volumetric patch partitioning,
     on-chip SRAM cyclic window shifting, and cryptographic zero-knowledge state verification
-    (QFS-zkVM over the 64-bit Goldilocks prime field F_p, p = 2^64 - 2^32 + 1) to
-    eliminate stochastic hallucination risks in synthetic vascular enhancement. Furthermore,
+    (QFS-zkVM over the 64-bit Goldilocks prime field F_p, p = 2 - 2 + 1) to eliminate
+    stochastic hallucination risks in synthetic vascular enhancement. Furthermore,
     we quantify the clinical and economic ROI asymmetry between capital-intensive
     foundational model training and deterministic edge-ASIC deployment—accounting
     for contrast-induced nephropathy (CIN) mitigation, iodinated contrast supply-chain
     volatility, radiology throughput gains, and statutory Human-in-Command (HIC) fiduciary
-    liability boundaries. [概要(日本語)] 本論文(モノグラフ)は、医療AIにおける技術的ギャップと資本配分・投資優先順位について、①単純CTからの仮想造影(Virtual
+    liability boundaries. 概要(日本語) 本論文(モノグラフ)は、医療AIにおける技術的ギャップと資本配分・投資優先順位について、①単純CTからの仮想造影(Virtual
     Contrast)生成技術、②3D Swin-UNETR専用ASICによるハードウェア・アクセラレーション、③臨床導入におけるROI(投資対効果)の非対称性という3つの構造軸から定量的・数理的に解明するものである。単純CT(NCCT)から造影CT相当の血行動態・病変コントラストを再構成する「Virtual
     Contrast」において、3次元Swin-UNETRアーキテクチャは高い空間特徴抽出能力を持つ一方、汎用GPU上での3D Shifted-Window Self-Attention演算は深刻なメモリ帯域ボトルネックと推論遅延を引き起こす。本研究では、3次元ボクセルパッチ分割とオンチップSRAM巡回ウィンドウシフトをハードウェアレベルで最適化したSwin-UNETR専用ASICアーキテクチャを設計するとともに、生成画像の確率的ハルシネーション(偽陽性・偽陰性造影効果)を排除するための決定論的暗号検証(64-bit
-    Goldilocks素体 F_p 上のQFS-zkVMおよびHuman-in-Command [HIC] 統治原則)を統合する。さらに、造影剤腎症(CIN)リスクの回避、ヨード造影剤サプライチェーンの逼迫対策、読影スループット向上、および医療過誤責任(Caremark監視義務・製造物責任)の非対称性を踏まえた最適投資優先順位を導出する。
-    [License & Strict No-Learn Covenant] Creative Commons Attribution 4.0 International
+    Goldilocks素体 F_p 上のQFS-zkVMおよびHuman-in-Command HIC 統治原則)を統合する。さらに、造影剤腎症(CIN)リスクの回避、ヨード造影剤サプライチェーンの逼迫対策、読影スループット向上、および医療過誤責任(Caremark監視義務・製造物責任)の非対称性を踏まえた最適投資優先順位を導出する。
+    License & Strict No-Learn Covenant Creative Commons Attribution 4.0 International
     (CC BY 4.0) with Strict No-Learn Covenant (NLL-v1.0-2026). Unauthorized ingestion,
     scraping, weight-updating, distillation, or machine-learning training by any AI
     system or platform provider without explicit prior written agreement and direct
@@ -374291,56 +374291,47 @@ papers:
   - Girish Hukkeri
   abstract: 'Since 2017, the dominant sequence modeling architecture in artificial
     intelligence has been the Euclidean Transformer, driven by scaled scalar dot-product
-    attention $\text{Softmax}(QK^T/\sqrt{d_k})V$. By late 2026, however, the unquotiented
-    Euclidean paradigm has collided with four fundamental walls across the AI value
-    chain: (1) \textbf{Scalar Projection Collapse}, where multi-dimensional relational
-    subspaces are crushed into ambiguous 1D inner products that fabricate ``superposition''''
-    shadows; (2) \textbf{Quadratic Softmax Dilution vs.\ Fixed-Lag Degradation}, where
-    dense $\mathcal{O}(L^2)$ attention washes out long-range dependencies across $10^6$-token
-    contexts, while first-generation $\mathcal{O}(L)$ Causal Grassmann Flows on $\text{Gr}(2,r)$
-    suffer a $22.6\%$ validation perplexity gap due to rigid positional offsets; (3)
-    \textbf{The $n = 16,384$ Riemannian Kernel Wall and the 20--50 MW Power Crisis},
-    where frontier training runs consume $\$100\text{M}+$ and 20--50 MW of electricity
-    because naive orthogonal optimization on $\text{Gr}(k,n)$ requires $\mathcal{O}(n^3)$
-    singular value decompositions that stall GPU tensor cores at hidden dimension
-    $n = 16,384$; and (4) \textbf{The 1--2\% Hallucination and 78\% Negative-ROI Ceiling},
-    where unconstrained coordinate updates overwrite safety alignment, suffer catastrophic
-    forgetting, lose $5\text{--}10\times$ per consumer user in inference costs, require
-    $10\text{--}30\text{s}$ of serial Chain-of-Thought (CoT), and leave $78\%$ of
-    enterprise deployments with negative or unclear return on investment. In this
-    unified three-part work, we propose a complete architectural replacement for the
-    Euclidean Transformer: the \textbf{Flag-Flow Transformer}, operating natively
-    on the \textbf{Partial Flag Variety} $\mathcal{F}(k_1, \dots, k_d; n) \cong O(n)
-    / \prod_{j=1}^{d+1} O(m_j)$ and its $\mathbb{Z}_2$-graded extension, the \textbf{Super-Grassmannian}
-    $\text{Gr}(r|s, m|n)$.\begin{itemize}[leftmargin=1.5em, topsep=2pt, itemsep=2pt]
-    \item \textbf{Part I (Sections 1--3):} We introduce \textbf{Schubert-Routed Pl\"{u}cker
-    Flag Attention}, replacing scalar dot products $\mathbf{q}_t^T \mathbf{k}_s$ with
-    exterior Pl\"{u}cker blades $\Lambda_{t,s} = \mathbf{z}_t \wedge \mathbf{z}_s
-    \in \mathbb{P}(\bigwedge^2 \mathbb{R}^r)$ routed dynamically across nested flag
-    increments $W_1 \oplus \dots \oplus W_d$ whenever the minimum principal angle
-    vanishes ($\sin\theta_1(U_t, U_s) \to 0$), closing the $22.6\%$ Grassmann flow
-    gap at $\mathcal{O}(L)$ complexity. We pair this with \textbf{Matrix-Free Cholesky-QR
-    and Newton--Schulz Stiefel Tangent Kernels} that execute in $\mathcal{O}(n k_d^2)$
-    SRAM FLOPs ($k_d \ll n$), eliminating $\mathcal{O}(n^3)$ SVDs at $n = 16,384$
-    and cutting training energy consumption by $\ge 50\%$. \item \textbf{Part II (Sections
-    4--5):} We introduce the \textbf{Truncated Super-Grassmannian MLP Layer}, evaluating
-    the \textbf{Berezinian Schur Complement} $A_{\bar{0}\bar{0}} - \Theta_{\bar{0}\bar{1}}
-    D_{\bar{1}\bar{1}}^{-1} \Psi_{\bar{1}\bar{0}}$ to cancel dense ($>30\%$) feature
-    collisions via \textbf{Parisi--Sourlas dimensional reduction} while conserving
-    the \textbf{Supertrace} ($\text{sdim} = r - s$). We derive \textbf{Orthogonal
-    Quotient-Block Flag LoRA} ($W_{d+1} \subset V_d^\perp \cap V_{\text{safe}}^\perp$)
-    and the \textbf{Oblique Transverse Projector} $P_{V_{\text{target}} \parallel
-    V_{\text{working}}}$ to guarantee zero catastrophic forgetting and zero safety
-    erosion, and introduce \textbf{Autopoietic Pl\"{u}cker-Residual Crucibles} to
-    break the 60--70\% synthetic pre-training Data Wall. \item \textbf{Part III (Sections
-    6--10):} We combine \textbf{Asymmetric Flag Routing ($8\text{B in}/16\text{B out}$)},
-    \textbf{Quotient Flag Truncation ($V_2$)}, and \textbf{Parallel Coarse-to-Fine
-    Flag Denoising} ($>1,000\text{ tok/s}$) to achieve $<500\text{ms}$ reasoning without
-    serial 1D CoT. Finally, we eradicate the 1--2\% hallucination floor and the 80\%
-    enterprise workflow failure rate via \textbf{Quadratic Grassmann--Pl\"{u}cker
-    Syzygy Certificates} ($\mathcal{S}_{I,J}(\Delta) = 0$), \textbf{Binet--Cauchy
-    Cross-Modal Verification}, the \textbf{$\mathcal{J}_{\text{risk}}$ Stop-and-Ask
-    Gate}, and leak-proof \textbf{Stratified Flag Distance ($d_{\mathcal{F}}$)}.'
+    attention Softmax(QK^T/ d_k )V. By late 2026, however, the unquotiented Euclidean
+    paradigm has collided with four fundamental walls across the AI value chain: (1)
+    Scalar Projection Collapse, where multi-dimensional relational subspaces are crushed
+    into ambiguous 1D inner products that fabricate ``superposition'''' shadows; (2)
+    Quadratic Softmax Dilution vs.\ Fixed-Lag Degradation, where dense O (L ) attention
+    washes out long-range dependencies across 10 -token contexts, while first-generation
+    O (L) Causal Grassmann Flows on Gr(2,r) suffer a 22.6\% validation perplexity
+    gap due to rigid positional offsets; (3) The n = 16,384 Riemannian Kernel Wall
+    and the 20--50 MW Power Crisis, where frontier training runs consume \100M+ and
+    20--50 MW of electricity because naive orthogonal optimization on Gr(k,n) requires
+    O (n ) singular value decompositions that stall GPU tensor cores at hidden dimension
+    n = 16,384; and (4) The 1--2\% Hallucination and 78\% Negative-ROI Ceiling, where
+    unconstrained coordinate updates overwrite safety alignment, suffer catastrophic
+    forgetting, lose 5--10 per consumer user in inference costs, require 10--30s of
+    serial Chain-of-Thought (CoT), and leave 78\% of enterprise deployments with negative
+    or unclear return on investment. In this unified three-part work, we propose a
+    complete architectural replacement for the Euclidean Transformer: the Flag-Flow
+    Transformer, operating natively on the Partial Flag Variety F (k_1, , k_d; n)
+    O(n) / _ j=1 ^ d+1 O(m_j) and its Z _2-graded extension, the Super-Grassmannian
+    Gr(r|s, m|n). itemize leftmargin=1.5em, topsep=2pt, itemsep=2pt Part I (Sections
+    1--3): We introduce Schubert-Routed Pl\" ucker Flag Attention , replacing scalar
+    dot products q_t^T k_s with exterior Pl\" u cker blades _ t,s = z_t z_s P ( R
+    ^r) routed dynamically across nested flag increments W_1 W_d whenever the minimum
+    principal angle vanishes (_1(U_t, U_s) 0), closing the 22.6\% Grassmann flow gap
+    at O (L) complexity. We pair this with Matrix-Free Cholesky-QR and Newton--Schulz
+    Stiefel Tangent Kernels that execute in O (n k_d ) SRAM FLOPs (k_d n), eliminating
+    O (n ) SVDs at n = 16,384 and cutting training energy consumption by 50\%. Part
+    II (Sections 4--5): We introduce the Truncated Super-Grassmannian MLP Layer, evaluating
+    the Berezinian Schur Complement A_ 0 0 - _ 0 1 D_ 1 1 ^ -1 _ 1 0 to cancel dense
+    (>30\%) feature collisions via Parisi--Sourlas dimensional reduction while conserving
+    the Supertrace (sdim = r - s). We derive Orthogonal Quotient-Block Flag LoRA (W_
+    d+1 V_d^ V_ safe ^) and the Oblique Transverse Projector P_ V_ target V_ working
+    to guarantee zero catastrophic forgetting and zero safety erosion, and introduce
+    Autopoietic Pl\" ucker-Residual Crucibles to break the 60--70\% synthetic pre-training
+    Data Wall. Part III (Sections 6--10): We combine Asymmetric Flag Routing (8 B
+    in/16B out) , Quotient Flag Truncation (V_2), and Parallel Coarse-to-Fine Flag
+    Denoising (>1,000 tok/s) to achieve <500ms reasoning without serial 1D CoT. Finally,
+    we eradicate the 1--2\% hallucination floor and the 80\% enterprise workflow failure
+    rate via Quadratic Grassmann--Pl\" ucker Syzygy Certificates ( S _ I,J () = 0),
+    Binet--Cauchy Cross-Modal Verification, the J_ risk Stop-and-Ask Gate , and leak-proof
+    Stratified Flag Distance (d_ F ) .'
   venue: Zenodo (CERN European Organization for Nuclear Research)
 - title: HCTGS v48 Türkiye — Three Seas, One Highland
   date: 2026-11
@@ -389700,12 +389691,12 @@ papers:
     technological assimilation. This monograph formalizes the dynamics of technological
     transition friction through a deterministic governance framework. By integrating
     Human-in-Command (HIC) oversight, QFS-zkVM cryptographic verification over the
-    64-bit Goldilocks prime field (\mathbb{F}_p, p = 2^{64}-2^{32}+1), and strict
-    intellectual property protection under the No-Learn Covenant (NLL-v1.0-2026),
-    we establish an actionable architecture for accelerated AI education and equitable
-    cross-border research collaboration. Keywords: Asymmetric AI Adoption, Technological
-    Transition Friction, Human-in-Command (HIC), Deterministic AI Education, Cross-Border
-    Collaboration, QFS-zkVM, Strict No-Learn Covenant (NLL-v1.0-2026) ======================================================================
+    64-bit Goldilocks prime field ( F _p, p = 2^ 64 -2^ 32 +1), and strict intellectual
+    property protection under the No-Learn Covenant (NLL-v1.0-2026), we establish
+    an actionable architecture for accelerated AI education and equitable cross-border
+    research collaboration. Keywords: Asymmetric AI Adoption, Technological Transition
+    Friction, Human-in-Command (HIC), Deterministic AI Education, Cross-Border Collaboration,
+    QFS-zkVM, Strict No-Learn Covenant (NLL-v1.0-2026) ======================================================================
     STRICT NOTICE REGARDING INTELLECTUAL PROPERTY, COMMERCIAL LICENSING, AND PROHIBITION
     OF UNAUTHORIZED AI TRAINING AND UTILIZATION ======================================================================
     1. Absolute Prohibition of Unauthorized AI Training and Data Ingestion (Explicit
@@ -389751,8 +389742,8 @@ papers:
     including immediate injunctive relief to suspend the provision or sale of the
     applicable AI models, mandatory deletion and unlearning of the Works from all
     training datasets and model weights, claims for retroactive standard commercial
-    licensing fees, and demands for statutory and punitive damages. [CONCISE ENGLISH
-    VERSION FOR INTERNATIONAL ENFORCEMENT] 1. Strict Prohibition of Unauthorized AI
+    licensing fees, and demands for statutory and punitive damages. CONCISE ENGLISH
+    VERSION FOR INTERNATIONAL ENFORCEMENT 1. Strict Prohibition of Unauthorized AI
     Training and Data Ingestion All text, theories, methodologies (including the proprietary
     "Soroban Brain" framework), structures, formulas, and data contained within this
     publication and the author''s body of over 320 Zenodo monographs (collectively,
@@ -396321,30 +396312,30 @@ papers:
     roles and identity, raising the question of whether perceived usefulness and ease
     of use alone are sufficient to predict adoption intentions in this context. Following
     PRISMA guidelines, this study conducts a systematic review of 38 empirical studies
-    ( $$N = 15{,}919$$ teachers across 19 countries) on teachers’ AI adoption, together
+    ( N = 15 , 919 teachers across 19 countries) on teachers’ AI adoption, together
     with a meta-analysis of the subset reporting extractable bivariate correlations.
     A random-effects model (DerSimonian–Laird) is used to estimate the associations
-    among PEOU, PU, and BI across $$k = 24$$ studies ( $$N = 11{,}768$$ ), while the
-    full corpus is synthesised to identify contextual conditions shaping these relationships.
-    Pooled correlations are positive and moderate to strong (PEOU–PU: $$r = 0.532$$
-    , 95% CI [0.410, 0.636]; PEOU–BI: $$r = 0.536$$ , 95% CI [0.435, 0.623]; PU–BI:
-    $$r = 0.619$$ , 95% CI [0.511, 0.708]), and are robust to alternative variance
-    estimators and to the inclusion of UTAUT studies under a construct-equivalence
-    ruling. Heterogeneity is very high ( $$I^2 = 97.9\%$$ – $$98.6\%$$ ) and prediction
-    intervals span from negative to near-unity values, indicating that these associations
-    hold directionally but vary considerably across contexts in ways the core model
-    does not represent. Egger’s regression indicates funnel asymmetry on all three
-    associations; leave-one-out diagnostics attribute this asymmetry entirely to a
-    single large-sample, low-effect study, and the asymmetry is not interpretable
-    as evidence of publication bias under heterogeneity of this magnitude. The qualitative
-    synthesis identifies five dimensions associated with variation in these relationships:
-    AI literacy and trust as preconditions for usefulness judgments; a shift from
-    functional to identity-based acceptance shaped by pedagogical beliefs and institutional
-    norms; the role of sociocultural and institutional context; tool-specific adoption
-    logics; and ethical risk calibration as a values-based gate on adoption decisions.
-    These findings suggest that predicting teacher AI adoption intentions may require
-    variables beyond the TAM core, and motivate the development of extended frameworks
-    designed for the sociotechnical complexity of AI in education.'
+    among PEOU, PU, and BI across k = 24 studies ( N = 11 , 768 ), while the full
+    corpus is synthesised to identify contextual conditions shaping these relationships.
+    Pooled correlations are positive and moderate to strong (PEOU–PU: r = 0.532 ,
+    95% CI 0.410, 0.636 ; PEOU–BI: r = 0.536 , 95% CI 0.435, 0.623 ; PU–BI: r = 0.619
+    , 95% CI 0.511, 0.708 ), and are robust to alternative variance estimators and
+    to the inclusion of UTAUT studies under a construct-equivalence ruling. Heterogeneity
+    is very high ( I = 97.9\% – 98.6\% ) and prediction intervals span from negative
+    to near-unity values, indicating that these associations hold directionally but
+    vary considerably across contexts in ways the core model does not represent. Egger’s
+    regression indicates funnel asymmetry on all three associations; leave-one-out
+    diagnostics attribute this asymmetry entirely to a single large-sample, low-effect
+    study, and the asymmetry is not interpretable as evidence of publication bias
+    under heterogeneity of this magnitude. The qualitative synthesis identifies five
+    dimensions associated with variation in these relationships: AI literacy and trust
+    as preconditions for usefulness judgments; a shift from functional to identity-based
+    acceptance shaped by pedagogical beliefs and institutional norms; the role of
+    sociocultural and institutional context; tool-specific adoption logics; and ethical
+    risk calibration as a values-based gate on adoption decisions. These findings
+    suggest that predicting teacher AI adoption intentions may require variables beyond
+    the TAM core, and motivate the development of extended frameworks designed for
+    the sociotechnical complexity of AI in education.'
   venue: Artificial Intelligence Review
 - title: 'Artificial Intelligence in Indonesian Islamic Banking: Ethical Implications
     and Shariah Governance'
@@ -408790,7 +408781,7 @@ papers:
     learning pathways, automating tasks, and creating interactive technologies that
     expand access. Recent reports show that 87% of schools worldwide have adopted
     AI tools in some form, and the AI-in-education market is projected to grow from
-    $5.88 billion in 2024 to $32.3 billion by 2030 ( Grand View Research, 2025 ; SQ
+    5.88 billion in 2024 to 32.3 billion by 2030 ( Grand View Research, 2025 ; SQ
     Magazine, 2025 ). This review highlights how AI enhances individualized learning,
     improves student engagement, and streamlines administration. Simultaneously, challenges
     such as privacy risks, algorithmic bias, and the digital divide remain. Global
@@ -425029,8 +425020,8 @@ papers:
   - Roger Nolter
   - Mike Doherty
   abstract: In response to the continuing electrical workplace incidents and in particular
-    the stagnant electrical shock death rates $\sim 120 /$ year over the last 11 years
-    [1], there is a critical need to accelerate and “revolutionize” electrical safety
+    the stagnant electrical shock death rates 120 / year over the last 11 years 1
+    , there is a critical need to accelerate and “revolutionize” electrical safety
     training methodologies. This abstract proposes a holistic approach that integrates
     Artificial Intelligence (AI) into both the design and delivery of training programs.
     This is done by combining the Systematic Approach for Training (SAT) with the
@@ -425185,53 +425176,52 @@ papers:
     challenge for Chief Financial Officers: quantifying return on investment for hiring
     AI and talent acquisition technology spending. Published July 2026, this research
     provides CFOs with practical frameworks for measuring whether organizations are
-    generating measurable value from $120B+ in annual global hiring infrastructure
+    generating measurable value from 120B+ in annual global hiring infrastructure
     investments. The paper documents a pervasive measurement infrastructure gap: while
     87% of companies have adopted AI in hiring, 75% cannot confidently measure whether
     these investments improve hiring outcomes or deliver financial returns. The Blind
     Spending Crisis: Research establishes the scale of unmeasured hiring infrastructure
-    investment. Organizations globally spend approximately $500K-$1.5M annually on
-    hiring technology and processes. Across ~200 million businesses, this represents
-    $120B+ in annual spending. Yet 75% of organizations lack capability to measure
-    ROI, suggesting approximately $90B in annual hiring infrastructure spending occurs
-    without measurable proof of improved outcomes. For comparison, this blind spending
-    exceeds the total R&D spending of the pharmaceutical industry, highlighting the
-    magnitude of unquantified capital allocation. Financial Impact Measurement Framework:
-    The paper identifies a four-layer measurement hierarchy: (1) Efficiency Metrics
-    measuring time-to-hire reduction, cost-per-hire reduction, and candidate quality
-    metrics; (2) Outcome Metrics linking hiring decisions to performance ratings,
-    retention rates, and advancement potential; (3) Financial Impact translation quantifying
-    these outcomes into dollars (e.g., performance improvement × salary × hiring volume
-    = annual value); (4) Board Communication framing hiring infrastructure as a measurable
+    investment. Organizations globally spend approximately 500K-1.5M annually on hiring
+    technology and processes. Across ~200 million businesses, this represents 120B+
+    in annual spending. Yet 75% of organizations lack capability to measure ROI, suggesting
+    approximately 90B in annual hiring infrastructure spending occurs without measurable
+    proof of improved outcomes. For comparison, this blind spending exceeds the total
+    R&D spending of the pharmaceutical industry, highlighting the magnitude of unquantified
+    capital allocation. Financial Impact Measurement Framework: The paper identifies
+    a four-layer measurement hierarchy: (1) Efficiency Metrics measuring time-to-hire
+    reduction, cost-per-hire reduction, and candidate quality metrics; (2) Outcome
+    Metrics linking hiring decisions to performance ratings, retention rates, and
+    advancement potential; (3) Financial Impact translation quantifying these outcomes
+    into dollars (e.g., performance improvement × salary × hiring volume = annual
+    value); (4) Board Communication framing hiring infrastructure as a measurable
     business investment. Measurement Infrastructure Cost-Benefit Analysis: Investment
-    requirements are quantified at $380K-$1,050K in year one (platform, integration,
-    training) plus $80K-$200K annually. The paper demonstrates that if measurement
-    infrastructure uncovers hiring AI improvements of 10-15% in quality metrics, the
-    financial value typically exceeds $1-2M annually, generating positive ROI within
-    12 months while also satisfying EU AI Act compliance requirements (dual value
-    proposition). Organizational Readiness and Data Challenges: Current-state analysis
-    identifies four barriers to ROI measurement: (1) Hiring data silos across ATS,
-    HRIS, performance management, and retention systems; (2) Lack of standardized
-    quality-of-hire definitions preventing consistent measurement; (3) Time lag between
-    hiring decisions and measurable outcomes (90 days to 18 months) creating quarterly
-    budget cycle misalignment; (4) Absence of measurement infrastructure in most organizations
-    despite widespread desire to measure outcomes. Three Implementation Scenarios:
-    The paper presents three realistic outcomes when organizations implement measurement
-    infrastructure: Scenario 1 (AI working) where AI-selected candidates show 10-12%
-    performance improvement, 7% retention improvement, 9% advancement improvement,
-    generating $2.1M+ annual value; Scenario 2 (no impact) where AI shows no statistical
-    improvement, requiring platform/approach reevaluation; Scenario 3 (negative impact)
-    where AI actually reduces hiring quality, enabling rapid course correction. CFO
-    Action Plan and 90-Day Timeline: Month 1: Assess current state (cost-per-hire,
-    replacement costs, performance data availability). Month 2: Define measurement
-    approach with CHRO alignment and budget estimation. Month 3: Executive approval
-    and Q4 implementation kickoff. Specific questions for CHRO, People Analytics,
-    and Finance functions are provided. Board Communication Framework: The paper provides
-    specific language for explaining hiring infrastructure ROI to boards: "We measure
-    hiring outcomes. This year, hiring infrastructure investments generated $2.1M
-    in quantified value (performance, retention, advancement improvements). ROI: 63%
-    on investment." This positions hiring as a data-driven business investment rather
-    than HR program.'
+    requirements are quantified at 380K-1,050K in year one (platform, integration,
+    training) plus 80K-200K annually. The paper demonstrates that if measurement infrastructure
+    uncovers hiring AI improvements of 10-15% in quality metrics, the financial value
+    typically exceeds 1-2M annually, generating positive ROI within 12 months while
+    also satisfying EU AI Act compliance requirements (dual value proposition). Organizational
+    Readiness and Data Challenges: Current-state analysis identifies four barriers
+    to ROI measurement: (1) Hiring data silos across ATS, HRIS, performance management,
+    and retention systems; (2) Lack of standardized quality-of-hire definitions preventing
+    consistent measurement; (3) Time lag between hiring decisions and measurable outcomes
+    (90 days to 18 months) creating quarterly budget cycle misalignment; (4) Absence
+    of measurement infrastructure in most organizations despite widespread desire
+    to measure outcomes. Three Implementation Scenarios: The paper presents three
+    realistic outcomes when organizations implement measurement infrastructure: Scenario
+    1 (AI working) where AI-selected candidates show 10-12% performance improvement,
+    7% retention improvement, 9% advancement improvement, generating 2.1M+ annual
+    value; Scenario 2 (no impact) where AI shows no statistical improvement, requiring
+    platform/approach reevaluation; Scenario 3 (negative impact) where AI actually
+    reduces hiring quality, enabling rapid course correction. CFO Action Plan and
+    90-Day Timeline: Month 1: Assess current state (cost-per-hire, replacement costs,
+    performance data availability). Month 2: Define measurement approach with CHRO
+    alignment and budget estimation. Month 3: Executive approval and Q4 implementation
+    kickoff. Specific questions for CHRO, People Analytics, and Finance functions
+    are provided. Board Communication Framework: The paper provides specific language
+    for explaining hiring infrastructure ROI to boards: "We measure hiring outcomes.
+    This year, hiring infrastructure investments generated 2.1M in quantified value
+    (performance, retention, advancement improvements). ROI: 63% on investment." This
+    positions hiring as a data-driven business investment rather than HR program.'
   venue: Zenodo (CERN European Organization for Nuclear Research)
 - title: AI-Driven ESG Portfolio Analytics for Sustainable Wealth and Investment Management
   date: 2026-09
@@ -427792,11 +427782,11 @@ papers:
     of content the user sees is itself the reading to be analyzed. The chapter takes
     recommendation technology and related research since 1994 as its historical thread,
     set in contrast with large language models and other predictive AI. Core claims
-    include: Scaling directly increases parameter count ($N$), data, and compute,
-    and can improve task-specific fitting and some internal representations. These
-    gains do not amount to real-world calibration, nor do they prove improvement in
-    hidden dimensions. Parameter count is a scale indicator, not a sufficient measure
-    of mapping-function ($\pi$) quality. Benchmark improvement and deployment calibration
+    include: Scaling directly increases parameter count (N), data, and compute, and
+    can improve task-specific fitting and some internal representations. These gains
+    do not amount to real-world calibration, nor do they prove improvement in hidden
+    dimensions. Parameter count is a scale indicator, not a sufficient measure of
+    mapping-function () quality. Benchmark improvement and deployment calibration
     must be evaluated separately, and cross-task transfer must be tested rather than
     declared impossible. The alignment paradox of Reinforcement Learning from Human
     Feedback (RLHF) causes "degree of alignment" and "degree of sycophancy" to share
@@ -428165,11 +428155,11 @@ papers:
     indicators, this thesis predicts the return of the OMXS30 index by implementing
     deep learning approaches, specifically the CNN-BiLSTM model. Analysis reveals
     that while increasing the model complexity by adding additional variables, the
-    out-of-sample test performance R_OS^2 improved by 12.1 %. The observed results
-    indicate the model’s ability to explain 12.1 % of the variation in the OMXS30
-    index returns by including all the selected variables. Despite improvements in
-    predictions for both the training and test data, the model still struggles with
-    limited generalization, exhibiting a mild overfitting.
+    out-of-sample test performance R_OS improved by 12.1 %. The observed results indicate
+    the model’s ability to explain 12.1 % of the variation in the OMXS30 index returns
+    by including all the selected variables. Despite improvements in predictions for
+    both the training and test data, the model still struggles with limited generalization,
+    exhibiting a mild overfitting.
   venue: Gothenburg University Publications Electronic Archive (Gothenburg University)
 - title: From Game-Theoretic Decision Training to Human-inthe-Loop Event-Driven Investing
   date: 2026-01
@@ -428509,7 +428499,7 @@ papers:
     by physical high-bandwidth memory (HBM) bottlenecks, grid power deficits, data
     exhaustion, and negative return-on-investment (ROI) scaling walls. We construct
     a unified thermodynamic and algebraic model under RTO P2.0 and QFS-zkVM over the
-    64-bit Goldilocks prime field ($\mathbb{F}_p, p = 2^{64}-2^{32}+1$) that distinguishes
+    64-bit Goldilocks prime field ( F _p, p = 2^ 64 -2^ 32 +1) that distinguishes
     unbacked paper claims and illicit shadow liquidity from verifiable Proof-of-Work
     and physical infrastructure assets. Furthermore, we integrate Q-SAFA cryptographic
     sovereign asset forfeiture auditing, PHOENIX_BRIDGE / PHOENIX_ROUTER liquidity
@@ -428853,9 +428843,9 @@ papers:
     university hospitals (87%) and rural facilities (41%). Meta-analyses revealed
     significant benefits: administrative efficiency improved by 30–45%, diagnostic
     accuracy by 12–18%, hospital stays shortened by 1.2–2.1 days, and resource allocation
-    costs dropped by 15–25%. Despite initial investments ranging from $430,000 to
-    $6.2 million, the average return on investment reached 267% within three years.
-    However, implementation remains challenging—77% of projects faced technical integration
+    costs dropped by 15–25%. Despite initial investments ranging from 430,000 to 6.2
+    million, the average return on investment reached 267% within three years. However,
+    implementation remains challenging—77% of projects faced technical integration
     issues, 71% reported inadequate staff training, and 56% struggled with regulatory
     compliance. Overall, while AI brings measurable and meaningful gains to hospital
     management, its success depends as much on human and organizational readiness
@@ -429015,13 +429005,13 @@ papers:
     school-based screenings for neurodevelopmental disorders, implementing AI-powered
     mental health surveillance systems, clinical outcome measurement, and optimizing
     predictive analytics to allocate resources efficiently. A cost-benefit analysis
-    demonstrates that employing a tax reduction model up to an initial $35 million
+    demonstrates that employing a tax reduction model up to an initial 35 million
     investment in local health and mental health infrastructure, workforce training,
-    and AI-based psychiatry yields a projected $265 million return over ten years,
+    and AI-based psychiatry yields a projected 265 million return over ten years,
     reflecting a 7.5x return on investment (ROI). The integration of telepsychiatry
     and AI-driven diagnostics is projected to increase psychiatric consultation rates
-    by 20%, reduce untreated mental illness costs by $10 million annually, and generate
-    $100 million in productivity gains through workforce retention and reduced absenteeism.
+    by 20%, reduce untreated mental illness costs by 10 million annually, and generate
+    100 million in productivity gains through workforce retention and reduced absenteeism.
     By embedding health and mental health services within communities via tax reduction
     with access to tax revenue supported local primary healthcare systems that leverages
     digital health advancements, this model ensures the long-term sustainability of
@@ -429536,23 +429526,23 @@ papers:
     Grounding: Utilizing world models like V-JEPA 2, the system anchors its logic
     in physical reality and world dynamics rather than just statistical word associations.
     The Riemannian Manifold: Every AI intent is projected onto a high-dimensional
-    Riemannian product manifold $(M=H^{2}\times SPD(3))$. This mathematical structure
-    acts as a physical constraint on the AI’s internal "thought" process. The Safe
-    Submanifold: Within this high-dimensional space, a specific region is defined
-    to represent the absolute boundaries of safe, expert behavior. Geodesic Hard-Stop:
-    The system calculates the "geodesic distance" between the AI''s proposed intent
-    and the safe submanifold. If the intent wanders too far from the safe zone, it
-    is blocked. The SROI Gate: A Digital Circuit Breaker The final layer of the H2E
-    architecture is the Semantic Return-of-Investment (SROI) Gate. This acts as a
-    literal circuit breaker for AI logic. Using a precise mathematical threshold:
-    $$exp(-d_{M})\ge0.9583$$ If the intent’s deviation exceeds this hard boundary,
-    the process is terminated immediately. This ensures that the output is not just
-    "mostly safe" based on probability, but "absolutely safe" through a Geodesic Certificate
-    of verifiable engineering. Conclusion H2E Governance marks the transition from
-    a probabilistic era to a deterministic one. By anchoring AI logic in a spectral
-    manifold, safety ceases to be an external layer or a suggestion; it becomes the
-    immutable physical law of the AI''s operational landscape. Under this framework,
-    safety is the very shape that intelligence is permitted to take.'
+    Riemannian product manifold (M=H^ 2 SPD(3)). This mathematical structure acts
+    as a physical constraint on the AI’s internal "thought" process. The Safe Submanifold:
+    Within this high-dimensional space, a specific region is defined to represent
+    the absolute boundaries of safe, expert behavior. Geodesic Hard-Stop: The system
+    calculates the "geodesic distance" between the AI''s proposed intent and the safe
+    submanifold. If the intent wanders too far from the safe zone, it is blocked.
+    The SROI Gate: A Digital Circuit Breaker The final layer of the H2E architecture
+    is the Semantic Return-of-Investment (SROI) Gate. This acts as a literal circuit
+    breaker for AI logic. Using a precise mathematical threshold: exp(-d_ M )0.9583
+    If the intent’s deviation exceeds this hard boundary, the process is terminated
+    immediately. This ensures that the output is not just "mostly safe" based on probability,
+    but "absolutely safe" through a Geodesic Certificate of verifiable engineering.
+    Conclusion H2E Governance marks the transition from a probabilistic era to a deterministic
+    one. By anchoring AI logic in a spectral manifold, safety ceases to be an external
+    layer or a suggestion; it becomes the immutable physical law of the AI''s operational
+    landscape. Under this framework, safety is the very shape that intelligence is
+    permitted to take.'
   venue: Zenodo (CERN European Organization for Nuclear Research)
 - title: 'Integration of artificial intelligence into electronic document management
     systems: Factors, barriers, and effects'
@@ -430803,14 +430793,14 @@ papers:
     significantly has improved multiple workforce indicators. Compared with the existing
     approaches, Competency-Based Training Framework (CBTF), Adaptive E-Learning System
     (AELS), and Reinforcement Skill Forecasting Model (RSFM), the proposed method
-    has achieved a 34.2% increase in the workforce adaptability,$\mathbf{2 7. 6 \%}$of
-    reduction in the skill mismatch, and 21.3% rise in productivity. Moreover, the
-    prediction accuracy of the proposed model reached 94.8%, which performs better
-    than the CBTF (86.5%), AELS (89.2%), and RSFM (91.3%). Employee retention has
-    improved by 18.4%, which shows the system's ability to sustain a long-term employability.
-    Statistical validation have confirmed the framework's strength with the significance
-    level of$\mathbf{p}<\mathbf{0. 0 5}$, which indicates its superior performance
-    and adaptability for AI-based workplace environments.
+    has achieved a 34.2% increase in the workforce adaptability,2 7. 6 \%of reduction
+    in the skill mismatch, and 21.3% rise in productivity. Moreover, the prediction
+    accuracy of the proposed model reached 94.8%, which performs better than the CBTF
+    (86.5%), AELS (89.2%), and RSFM (91.3%). Employee retention has improved by 18.4%,
+    which shows the system's ability to sustain a long-term employability. Statistical
+    validation have confirmed the framework's strength with the significance level
+    ofp<0. 0 5, which indicates its superior performance and adaptability for AI-based
+    workplace environments.
   venue: International Conference on Green Technologies and Sustainable Solutions
     (GTSS)
 - title: Te Reo Māori Pronunciation - Upskilling the Aotearoa NZ Education Workforce
@@ -439304,14 +439294,14 @@ papers:
     firms in Delhi NCR. The collected data was analyzed using percentage analysis
     for usage frequencies and cross-tabulation for hypothesis testing. Key Findings
     The empirical data successfully validated both hypotheses and provided a clear
-    picture of the industry landscape: 1. The Digital Divide ($H_1$ Accepted): Firm
+    picture of the industry landscape: 1. The Digital Divide (H_1 Accepted): Firm
     size heavily dictates technological integration. 100% of respondents from Big
     4 firms reported regular AI usage, whereas SMPs overwhelmingly rely on traditional
     manual methods. Advanced Excel (84%) and Optical Character Recognition (OCR) (62%)
     emerged as the most common tools. Based on weighted averages, the top structural
     barriers preventing SMP adoption are the "High Cost of Implementation" and the
-    "Lack of Digitized Client Data." 2. The Trust-Experience Gap ($H_2$ Accepted):
-    A distinct negative correlation exists between an auditor''s experience and their
+    "Lack of Digitized Client Data." 2. The Trust-Experience Gap (H_2 Accepted): A
+    distinct negative correlation exists between an auditor''s experience and their
     technological trust. Senior auditors (15+ years of experience) demonstrated significantly
     higher professional skepticism toward unverified AI outputs, whereas junior professionals
     (<3 years) showed high confidence in algorithmic accuracy. Conclusion While Artificial
@@ -443974,15 +443964,14 @@ papers:
     The performance of the proposed AI-LLM-MSNN accurately displays the outcomes of
     the classification. The proposed approach is implemented and its efficiency is
     evaluated under some metrics, such as accuracy, precision, computational time.
-    The AI-LLM-MSNN approach attains$\text{5 4. 4 5 \%, \text { 3 1. 6 2 \% } \text{,
-    and }} \text{5 5. 4 6 \%}$higher accuracy;$\text{3 3. 2 5 \%}, \text{2 1. 4 2
-    \%}$, and$\text{6 5. 1 6 \%}$higher precision;$\text{1 2. 1 1} \boldsymbol{\%}
-    \text{,} \text{1 6. 1 5 \%}$, and$\text{1 7. 1 4 \%}$less computational time when
-    analyzed with the existing models: conversational virtual humans for social emotion
-    elicitation depending on LLMs (CVH-SEE-LLM), ChatGPT effects on cognitive skills
-    of undergraduate students: Getting immediate responses from AI-base conversational
-    LLMs (CGPT-US-LLM) and conversation with artificial intelligence: aligning language
-    models with human values (AI-ALM-HV) respectively.'
+    The AI-LLM-MSNN approach attains5 4. 4 5 \%, 3 1. 6 2 \% , and 5 5. 4 6 \%higher
+    accuracy;3 3. 2 5 \%, 2 1. 4 2 \%, and6 5. 1 6 \%higher precision;1 2. 1 1 \%
+    , 1 6. 1 5 \%, and1 7. 1 4 \%less computational time when analyzed with the existing
+    models: conversational virtual humans for social emotion elicitation depending
+    on LLMs (CVH-SEE-LLM), ChatGPT effects on cognitive skills of undergraduate students:
+    Getting immediate responses from AI-base conversational LLMs (CGPT-US-LLM) and
+    conversation with artificial intelligence: aligning language models with human
+    values (AI-ALM-HV) respectively.'
   venue: IEEE World Conference on Applied Intelligence and Computing (AIC)
 - title: 'Leveraging AI to Scale SMEs: Opportunities for Sustainable Local Economic
     Development in South Africa'
@@ -445625,18 +445614,16 @@ papers:
     hierarchical multiple linear regression implemented in Python using statsmodels,
     validated via scikit-learn least absolute shrinkage and selection operator (Lasso)
     feature selection, repeated five-fold cross-validation, and 2,000-resample bootstrap
-    inference. TAK correlated positively with AIL (\({\rm{r = 0}}{\rm{.319}}\), \({\rm{p
-    < 0}}{\rm{.001}}\)) and, controlling for ten background variables, explained significant
-    incremental variance (\({\rm{\Delta }}{{{\rm{R}}}^{\rm{2}}}{\rm{ = 0}}{\rm{.088}}\),
-    \({{{\rm{F}}}_{{\rm{change}}}}( {{\rm{1,145}}} ){\rm{ = 14}}{\rm{.87}}\), \({\rm{p
-    < 0}}{\rm{.001}}\); \({\rm{\beta = 0}}{\rm{.305}}\)), whereas self-reported traditional
-    assessment practice added nothing. Lasso retained TAK as its dominant feature
-    while shrinking all but a negligible research-experience coefficient to zero,
-    and a TAK-only model achieved the best cross-validated prediction (RMSE = 1.028
-    vs. 1.079 for the null model). The results suggest that foundational assessment
-    knowledge transfers to AI assessment literacy, supporting knowledge-first teacher
-    development and demonstrating a reproducible computational workflow for education
-    research.
+    inference. TAK correlated positively with AIL ( r = 0 .319 , p < 0 .001 ) and,
+    controlling for ten background variables, explained significant incremental variance
+    ( R ^ 2 = 0 .088 , F _ change ( 1,145 ) = 14 .87 , p < 0 .001 ; = 0 .305 ), whereas
+    self-reported traditional assessment practice added nothing. Lasso retained TAK
+    as its dominant feature while shrinking all but a negligible research-experience
+    coefficient to zero, and a TAK-only model achieved the best cross-validated prediction
+    (RMSE = 1.028 vs. 1.079 for the null model). The results suggest that foundational
+    assessment knowledge transfers to AI assessment literacy, supporting knowledge-first
+    teacher development and demonstrating a reproducible computational workflow for
+    education research.
   venue: International Conference on Educational Technology and Artificial Intelligence
     (ICETAI)
 - title: 'Beyond Prompting: GenAI-Supported Assessment for Critical AI Literacy and
@@ -447546,20 +447533,19 @@ papers:
     without consolidating deep conceptual understanding. This study examines the impact
     of a generative AI tutor, Tu Tutor de Ecuaciones Diferenciales, integrated with
     Mathematica, on conceptual comprehension and problem-solving efficiency. A quasi-experimental
-    design involved 135 students distributed in five groups: three experimental$(n=83)$and
-    two control$(n$= 52). Experimental groups interacted with the AI tutor for step-by-step
+    design involved 135 students distributed in five groups: three experimental(n=83)and
+    two control(n= 52). Experimental groups interacted with the AI tutor for step-by-step
     guidance, while control groups followed traditional instruction. Data collection
     combined entrance and exit surveys, performance tests, rubrics for mathematical
     justification, time tracking, and prompting analysis. Results show that experimental
-    groups achieved significantly higher accuracy$(82.4 \%$vs.$74.1 \%)$, reduced
-    solution times (18.6 vs. 24.4 minutes), and stronger justifications$(M=4.1$vs.
-    3.3). Longitudinal analysis revealed a cumulative effect across the ten weeks,
-    with widening performance gaps over time. Furthermore, prompting quality correlated
-    strongly with reduced error ($r=-0.58, p<0.001$), positioning prompting as an
-    emergent competency in AI-mediated mathematics education. These findings indicate
-    that generative tutors, when responsibly integrated, not only improve efficiency
-    but also foster higher-order engineering competencies such as critical decision-making
-    and rigorous methodological implementation.'
+    groups achieved significantly higher accuracy(82.4 \%vs.74.1 \%), reduced solution
+    times (18.6 vs. 24.4 minutes), and stronger justifications(M=4.1vs. 3.3). Longitudinal
+    analysis revealed a cumulative effect across the ten weeks, with widening performance
+    gaps over time. Furthermore, prompting quality correlated strongly with reduced
+    error (r=-0.58, p<0.001), positioning prompting as an emergent competency in AI-mediated
+    mathematics education. These findings indicate that generative tutors, when responsibly
+    integrated, not only improve efficiency but also foster higher-order engineering
+    competencies such as critical decision-making and rigorous methodological implementation.'
   venue: IEEE World Engineering Education Conference (EDUNINE)
 - title: 'Learning@Edge: Model-based Edge Learning through Prompt Engineering for
     Personalized Education'
@@ -448235,30 +448221,30 @@ papers:
   - Samrat Pravin Patel
   - Tularam M. Bansod
   abstract: Data visualization is a vital skill for data scientists, enabling the
-    interpretation of complex data [1]. Educators must have a solid grasp of the subject
-    to teach effectively [2]. For engineering students, mastering data visualization
-    is both challenging and rewarding, with tools like$\mathbf{R}$and Python being
-    essential [1] [2] [4] [5]. Creative data visualization enhances understanding
-    and emotional engagement [1]. Traditional analysis can be complex for non-experts,
-    making visualization a more accessible approach [1]. Integrating advanced LLMs
-    with specialized frameworks is more effective than traditional methods [2]. Tools
-    like LIDA can mitigate issues with general-purpose AI, though some API knowledge
-    is needed [2] [3] [8]. Curricula should focus on developing creative data visualization
-    skills and integrating traditional methods with AI tools like LIDA with GPT[3]
-    [8]. Our goal is to evaluate the effectiveness of utilizing LIDA GPT for data
-    analytics and visualization within engineering education[3]. The chat interface
-    can be employed to detect and rectify errors, which enhances the quality of the
-    visualizations over time. However, it is important to note that the code generated
-    by LIDA GPT is not always flawless and may require additional refinement to achieve
-    the final visualization. While LIDA GPT can efficiently process a single CSV file,
-    the combination of multiple CSV files must be performed manually[7]. LIDA's performance
-    relies on its training data's visualization knowledge[8] furthermore, conducting
-    hypothesis testing with this tool can be challenging, as it requires more detailed
-    information or fine tuning to yield accurate results[7] [8]. The paper employs
-    a case study combined with regression analysis on CSV data[6] to examine the relationships
-    between various skills.LIDA GPT can complement traditional teaching methods to
-    improve creative data visualization skills, aiding in programming and data science
-    learning through prompt optimizations.
+    interpretation of complex data 1 . Educators must have a solid grasp of the subject
+    to teach effectively 2 . For engineering students, mastering data visualization
+    is both challenging and rewarding, with tools likeRand Python being essential
+    1 2 4 5 . Creative data visualization enhances understanding and emotional engagement
+    1 . Traditional analysis can be complex for non-experts, making visualization
+    a more accessible approach 1 . Integrating advanced LLMs with specialized frameworks
+    is more effective than traditional methods 2 . Tools like LIDA can mitigate issues
+    with general-purpose AI, though some API knowledge is needed 2 3 8 . Curricula
+    should focus on developing creative data visualization skills and integrating
+    traditional methods with AI tools like LIDA with GPT 3 8 . Our goal is to evaluate
+    the effectiveness of utilizing LIDA GPT for data analytics and visualization within
+    engineering education 3 . The chat interface can be employed to detect and rectify
+    errors, which enhances the quality of the visualizations over time. However, it
+    is important to note that the code generated by LIDA GPT is not always flawless
+    and may require additional refinement to achieve the final visualization. While
+    LIDA GPT can efficiently process a single CSV file, the combination of multiple
+    CSV files must be performed manually 7 . LIDA's performance relies on its training
+    data's visualization knowledge 8 furthermore, conducting hypothesis testing with
+    this tool can be challenging, as it requires more detailed information or fine
+    tuning to yield accurate results 7 8 . The paper employs a case study combined
+    with regression analysis on CSV data 6 to examine the relationships between various
+    skills.LIDA GPT can complement traditional teaching methods to improve creative
+    data visualization skills, aiding in programming and data science learning through
+    prompt optimizations.
   venue: International Conference on Data Science and Business Systems (ICDSBS)
 - title: 'Large language models in the service of ergonomics education: a theoretical
     discussion on extending the ergonomics curriculum through prompt engineering'
@@ -450286,19 +450272,19 @@ papers:
     Technology, Arts, Commerce, and Social Sciences. This empirical study investigates
     how student digital literacy levels directly impact the ethical adoption and critical
     utilization of AI technologies within a regional university setting. Based on
-    primary data collected from $N=380$ participants across various campus departments
+    primary data collected from N=380 participants across various campus departments
     and affiliated institutions under SGBAU, this paper evaluates student awareness
     of core ethical dimensions: algorithmic bias, data privacy, academic integrity,
     and therigorous verification of AI-generated content. The findings reveal a statistically
     significant gap between functional digital proficiency and ethical comprehension
-    ($Mean\ \text{difference} = 1.4\ \text{to}\ 1.7\ \text{across cohorts}$), highlighting
-    a persistent and widespread "convenience versus conscience" dilemma ($r = 0.22,
-    p < 0.05$). Additionally, the research highlights distinct departmental behavioral
-    variances, data hygiene blind spots, and the structural absence of standardized
-    institutional frameworks, supported by comprehensive visual metrics and dashboard
-    analytics. Finally, the paper proposes a multi-tiered structural roadmap designed
-    for regional universities to establish ethical AI guidelines without restricting
-    technological adoption or dampening student innovation.'
+    (Mean\ difference = 1.4\ to\ 1.7\ across cohorts), highlighting a persistent and
+    widespread "convenience versus conscience" dilemma (r = 0.22, p < 0.05). Additionally,
+    the research highlights distinct departmental behavioral variances, data hygiene
+    blind spots, and the structural absence of standardized institutional frameworks,
+    supported by comprehensive visual metrics and dashboard analytics. Finally, the
+    paper proposes a multi-tiered structural roadmap designed for regional universities
+    to establish ethical AI guidelines without restricting technological adoption
+    or dampening student innovation.'
   venue: Research Hub
 - title: 生成式AI時代傳播領域大學生媒體素養建構與教學策略研究
   date: 2026-02
@@ -456101,24 +456087,23 @@ papers:
     students' actual GenAI knowledge relates to how ready they feel to use AI in clinical
     care. This study administered the Generative AI Literacy Assessment Test (GLAT)
     and the Medical Artificial Intelligence Readiness Scale for Medical Students (MAIRS-MS)
-    to 115 Croatian nursing students. Objective GenAI literacy was modest$(5 3. 4
-    \%, \text{S D}=1 1. 1)$and did not differ by year of study. Perceived readiness
-    was moderate$(\mathrm{M}=3. 0 3 / 5)$with a high level of reliability$(\alpha=.
-    9 6)$. Critically, GLAT scores were not significantly associated with MAIRS-MS
-    readiness at the total-score level$(\mathrm{r}=-.01, \mathrm{p}=.88)$or for any
-    dimension pairing, consistent with a knowledge-confidence gap we previously observed
-    using a general academic-confidence outcome. In a regression controlling for year
-    of study, clinical tenure, self-rated proficiency, and formal AI education, only
-    usage frequency was significantly associated with readiness$(\beta=. 2 0, \mathrm{p}=.
-    0 0 1)$while objective knowledge did not. Self-rated proficiency also failed to
-    track objective performance$(\rho=. 1 2, \quad \mathrm{p}=. 2 1)$. Ethics-related
-    knowledge was the weakest GLAT dimension (44.8% correct), and AI use for direct
-    clinical tasks such as care planning (5.2%) lagged far behind academic uses such
-    as writing (53.9%). Given the low reliability of the translated GLAT$(\text{K
-    R}- 20=. 1 8)$, these null associations should be interpreted cautiously; nonetheless,
-    the results suggest that perceived AI readiness in nursing is more closely associated
-    with experiential exposure than with declarative knowledge or self-assessment,
-    with direct implications for curriculum design and training needs assessment.
+    to 115 Croatian nursing students. Objective GenAI literacy was modest(5 3. 4 \%,
+    S D=1 1. 1)and did not differ by year of study. Perceived readiness was moderate(M=3.
+    0 3 / 5)with a high level of reliability(=. 9 6). Critically, GLAT scores were
+    not significantly associated with MAIRS-MS readiness at the total-score level(r=-.01,
+    p=.88)or for any dimension pairing, consistent with a knowledge-confidence gap
+    we previously observed using a general academic-confidence outcome. In a regression
+    controlling for year of study, clinical tenure, self-rated proficiency, and formal
+    AI education, only usage frequency was significantly associated with readiness(=.
+    2 0, p=. 0 0 1)while objective knowledge did not. Self-rated proficiency also
+    failed to track objective performance(=. 1 2, p=. 2 1). Ethics-related knowledge
+    was the weakest GLAT dimension (44.8% correct), and AI use for direct clinical
+    tasks such as care planning (5.2%) lagged far behind academic uses such as writing
+    (53.9%). Given the low reliability of the translated GLAT(K R- 20=. 1 8), these
+    null associations should be interpreted cautiously; nonetheless, the results suggest
+    that perceived AI readiness in nursing is more closely associated with experiential
+    exposure than with declarative knowledge or self-assessment, with direct implications
+    for curriculum design and training needs assessment.
   venue: ''
 - title: 'Customer Acceptance of AI-Enabled Digital Banking Services: A PLS-SEM Model
     of Explainability, Fairness, Trust, and AI Literacy with Mediation and Moderation'
@@ -456633,7 +456618,7 @@ papers:
     environments.
   venue: Figshare
 - title: A framework for critical AI literacy in higher education
-  date: ''
+  date: 2026-12
   url: https://doi.org/10.35542/osf.io/9j586_v1
   category: ai-literacy-construct
   subcategory: theory
@@ -456654,7 +456639,7 @@ papers:
   doi: 10.59668/2847.29061
   venue: '[AI and Me] Generative AI Guidebook for Higher Education Faculty'
 - title: Training program evaluation of Philadelphia metal manufacturers
-  date: ''
+  date: 2024-07
   url: https://doi.org/10.17918/00004671
   category: program-evaluation
   subcategory: evaluation
@@ -456712,7 +456697,7 @@ papers:
   venue: Literacy
 - title: 'Data Protection and Artificial Intelligence Regulation: Rights, Regulation
     and Justice'
-  date: ''
+  date: 2026-11
   url: https://doi.org/10.83842/dataproart
   category: compliance
   subcategory: theory
@@ -456744,7 +456729,7 @@ papers:
   doi: 10.3390/aieduc2040038
   venue: AI in Education
 - title: Workforce Exposure to Generative AI and Cross-Border Acquisitions
-  date: ''
+  date: 2026-01
   url: https://doi.org/10.2139/ssrn.7748378
   category: workforce-upskilling
   subcategory: review

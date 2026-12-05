@@ -1,27 +1,23 @@
-<h1 align="center">
-  <strong>AI Literacy Research Corpus</strong>
-</h1>
-<h3 align="center">AI-literacy implementation & evaluation — evidence base for closing the development/evaluation gap</h3>
+# AI-Literacy Research Corpus
 
-### 🔗 Links
+**Research program** — AI-literacy implementation & evaluation. Close the two
+emptiest cells of the business-development corpus (`ai-adoption/development`
+and `ai-adoption/evaluation`): *how to implement* AI-literacy programs in
+organizations and *how to measure* them.
 
-- **GitHub**: https://github.com/tobias-weiss-ai-xr/ai-literacy-research
-- **License**: https://github.com/tobias-weiss-ai-xr/ai-literacy-research/blob/main/LICENSE
-- **CI**: https://github.com/tobias-weiss-ai-xr/ai-literacy-research/actions/workflows/validate.yml
-
-> 📚 **AI literacy research corpus:** implementation and evaluation of AI-literacy
-> programs in organizations. Part of the family of consistent `*-research` corpora.
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tobias-weiss-ai-xr/ai-literacy-research/main/assets/visualizations/category_distribution.png" alt="Teaser" width="600" />
-</p>
+**Author:** Tobias Weiss
+**Contact:** ki-kompetenz-training@tobias-weiss.org
+**Website:** [ki-kompetenz-training.org](https://www.ki-kompetenz-training.org)
 
 ---
 
 ## 🎯 Overview
 
 This repository is the evidence base for the AI-literacy research program:
-a corpus of 9,653 papers across 20 AI-literacy disciplines.
+a corpus of 18,539 papers across 20 AI-literacy disciplines, analyzed with
+the same taxonomy → momentum → burst → gap pipeline as
+[business-development-research](https://github.com/tobias-weiss-ai-xr/business-development-research)
+and [graph-research](https://github.com/tobias-weiss-ai-xr/graph-research).
 
 **Research target:** the definitive, corpus-grounded guides on
 (1) **implementing** AI-literacy programs (development gap) and
@@ -32,21 +28,21 @@ feeding the ALaaS offer, the content site and the learning platform.
 
 | Metric | Value |
 |--------|-------|
-| **Papers Analyzed** | 9,653 |
+| **Papers Analyzed** | 18,539 |
 | **AI-Literacy Disciplines** | 20 |
 | **Time Span** | 1984-2026 |
 | **Research Aspects** | 8 |
 | **Taxonomy Cells** | 160 |
-| **Saturation** | 100.0% (160/160 cells) |
+| **Saturation** | 113.1% (181/160 cells) |
 
 ### Top Evidence Areas
 
-1. **Compliance & AI Act** — 755 papers
-2. **Generative AI Skills** — 734 papers
-3. **Attitudes, Trust & Acceptance** — 731 papers
-4. **Tools, Platforms & AI Tutors** — 581 papers
-5. **AI Literacy Constructs & Models** — 567 papers
-6. **Adoption Behavior & Engagement** — 521 papers
+1. **AI Literacy Pedagogy** — 2462 papers
+2. **AI Literacy Constructs & Models** — 1899 papers
+3. **Program Evaluation & Outcomes** — 1361 papers
+4. **Assessment & Measurement** — 1302 papers
+5. **Learning Design & Curriculum** — 1213 papers
+6. **Compliance & AI Act** — 1080 papers
 
 ---
 
@@ -54,50 +50,50 @@ feeding the ALaaS offer, the content site and the learning platform.
 
 | Category | Papers |
 |----------|--------|
-| AI Literacy Constructs & Models | 567 |
-| AI Literacy Pedagogy | 392 |
-| Learning Design & Curriculum | 466 |
-| Assessment & Measurement | 409 |
-| Workforce Upskilling | 455 |
-| Org Implementation & Change | 443 |
-| SME Training & Adoption | 375 |
-| Compliance & AI Act | 755 |
-| K-12 Education | 340 |
-| Higher Education | 437 |
-| Professional & Executive Ed | 461 |
-| Teacher AI Literacy | 397 |
-| Critical & Ethical AI Literacy | 372 |
-| Generative AI Skills | 734 |
-| Attitudes, Trust & Acceptance | 731 |
-| Adoption Behavior & Engagement | 521 |
-| Program Evaluation & Outcomes | 409 |
-| ROI & Business Impact | 423 |
-| Tools, Platforms & AI Tutors | 581 |
-| Lifelong & Self-Directed Learning | 385 |
+| AI Literacy Constructs & Models | 1899 |
+| AI Literacy Pedagogy | 2462 |
+| Learning Design & Curriculum | 1213 |
+| Assessment & Measurement | 1302 |
+| Workforce Upskilling | 837 |
+| Org Implementation & Change | 819 |
+| SME Training & Adoption | 456 |
+| Compliance & AI Act | 1080 |
+| K-12 Education | 360 |
+| Higher Education | 780 |
+| Professional & Executive Ed | 570 |
+| Teacher AI Literacy | 792 |
+| Critical & Ethical AI Literacy | 423 |
+| Generative AI Skills | 1032 |
+| Attitudes, Trust & Acceptance | 936 |
+| Adoption Behavior & Engagement | 701 |
+| Program Evaluation & Outcomes | 1361 |
+| ROI & Business Impact | 455 |
+| Tools, Platforms & AI Tutors | 579 |
+| Lifelong & Self-Directed Learning | 482 |
 
 ### Research Aspects (Subcategories)
 
 | Aspect | Papers |
 |--------|--------|
-| Theory | 945 |
-| Mechanism | 875 |
-| Method | 2164 |
-| Application | 2382 |
-| Development | 336 |
-| Systems & Technology | 1940 |
-| Evaluation & Benchmarks | 240 |
-| Reviews & Surveys | 771 |
+| Theory | 3416 |
+| Mechanism | 1096 |
+| Method | 6130 |
+| Application | 3241 |
+| Development | 516 |
+| Systems & Technology | 2546 |
+| Evaluation & Benchmarks | 442 |
+| Reviews & Surveys | 983 |
 
 ---
 
 ## 🚀 Emerging Themes (Last 12 Months)
 
-1. **continuum** — 10 papers
-2. **micro-learning** — 2 papers
-3. **agentic** — 150 papers
-4. **transfer** — 89 papers
-5. **avoidance** — 16 papers
-6. **agent** — 513 papers
+1. **continuum** — 41 papers
+2. **micro-learning** — 5 papers
+3. **transfer** — 342 papers
+4. **measurement** — 333 papers
+5. **agentic** — 252 papers
+6. **avoidance** — 35 papers
 
 ## 📈 Category Momentum (Last 12 Months)
 
@@ -105,12 +101,12 @@ Ranked by output density × year-over-year growth — the strongest leading indi
 
 | Category | Total | Last 12m | Growth | 12-m share |
 |----------|------:|---------:|-------:|-----------:|
-| Compliance & AI Act | 755 | 518 | +157.7% | 69% |
-| Generative AI Skills | 734 | 431 | +138.1% | 59% |
-| Adoption Behavior & Engagement | 521 | 315 | +120.3% | 60% |
-| Attitudes, Trust & Acceptance | 731 | 385 | +54.6% | 53% |
-| Org Implementation & Change | 443 | 239 | +50.3% | 54% |
-| Higher Education | 437 | 240 | +43.7% | 55% |
+| Program Evaluation & Outcomes | 1361 | 1030 | +436.5% | 76% |
+| AI Literacy Constructs & Models | 1899 | 1351 | +267.1% | 71% |
+| Assessment & Measurement | 1302 | 938 | +255.3% | 72% |
+| AI Literacy Pedagogy | 2462 | 1632 | +240.7% | 66% |
+| Compliance & AI Act | 1080 | 762 | +195.3% | 71% |
+| Org Implementation & Change | 819 | 564 | +193.8% | 69% |
 
 ---
 
@@ -119,14 +115,14 @@ Ranked by output density × year-over-year growth — the strongest leading indi
 Cells with the fewest papers mark the white space this program targets
 (especially `*/development` and `*/evaluation`):
 
-- `org-implementation/evaluation` — 2 papers
-- `sme-training/evaluation` — 2 papers
-- `k12-education/evaluation` — 4 papers
-- `workforce-upskilling/evaluation` — 5 papers
-- `compliance/evaluation` — 5 papers
-- `lifelong-learning/evaluation` — 5 papers
-- `ai-literacy-construct/evaluation` — 6 papers
-- `critical-ai-literacy/evaluation` — 6 papers
+- `assessment/experiment` — 1 papers
+- `org-implementation/experiment` — 1 papers
+- `generative-ai-skills/experiment` — 1 papers
+- `lifelong-learning/survey` — 1 papers
+- `adoption-behavior/survey` — 1 papers
+- `critical-ai-literacy/survey` — 1 papers
+- `org-implementation/survey` — 2 papers
+- `program-evaluation/experiment` — 2 papers
 
 ---
 
@@ -153,7 +149,8 @@ ai-literacy-research/
 │   ├── topic_planner.py               # Topic planner ✨
 │   ├── trend_scanner.py               # Emerging trend scanner ✨
 │   ├── brief_generator.py             # Brief generator ✨
-│   └── landscape_analyzer.py          # Landscape report ✨
+│   ├── landscape_analyzer.py          # Landscape report ✨
+│   └── research_gap_analyzer.py       # Ranked research gaps ✨
 │
 ├── scripts/                           # Research pipeline
 │   ├── fetch/                         # OpenAlex (primary), arXiv, DBLP/CrossRef
@@ -183,19 +180,7 @@ python3 trend_scanner.py --months 6             # keyword bursts
 python3 brief_generator.py "EU AI Act literacy obligations" --papers 5
 python3 landscape_analyzer.py --write-doc       # full landscape
 python3 research_gap_analyzer.py --write-doc    # ranked research gaps
-python3 extract_concepts.py --out concepts.json            # extract concepts/ideas
-python3 relate_concepts.py --concepts concepts.json --write-doc > concept_graph.json  # concept knowledge graph
 ```
-
-> 📊 **Gap targeting:** `research_gap_analyzer.py` ranks under-saturated
-> taxonomy cells by thinness × 12-month momentum (thin-and-surging wins),
-> writing `docs/research/gap_analysis.md` — the same white-space signal the
-> research plan uses to steer RQ2/RQ3.
->
-> 🕸️ **Concept graph:** `extract_concepts.py` + `relate_concepts.py` mine
-> concepts/ideas from the corpus (taxonomy categories + curated seeds in
-> `config/concepts.yaml` + emergent bigrams) and relate them by co-occurrence,
-> writing `concept_graph.json` + `docs/research/concept_map.md`.
 
 ---
 
@@ -205,7 +190,6 @@ python3 relate_concepts.py --concepts concepts.json --write-doc > concept_graph.
 2. **Validate** — `python3 scripts/validate_papers.py`
 3. **Analyze** — `python3 scripts/analysis/generate_analysis.py`
 4. **Gap analysis** — `python3 tools/research_gap_analyzer.py --write-doc`
-4.5 **Concept graph** — `python3 tools/extract_concepts.py --out concepts.json && python3 tools/relate_concepts.py --concepts concepts.json --write-doc > concept_graph.json`
 5. **Visualize** — `python3 scripts/visualize_statistics.py`
 6. **Report** — `python3 scripts/analysis/generate_reports.py`
 7. **Generate** — `python3 scripts/generate_readme.py`
@@ -224,92 +208,6 @@ a weekly scheduled job opens a PR with newly discovered papers.
 
 ---
 
-## 📊 Corpus Statistics
-
-**18,539 papers** across **20 categories**.  
-Sources: **arXiv** 2,719 (14%) · **DOI** 14,886 (80%) · **Other** 934 (5%).  
-Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/ai-literacy-research).
-
-### Top categories
-
-| Category | Papers | Recent | |
-|----------|--------|--------|-|
-| ai-literacy-pedagogy | **2,462** | 0 | ████████████ |
-| ai-literacy-construct | **1,899** | 0 | █████████░░░ |
-| program-evaluation | **1,361** | 0 | ██████░░░░░░ |
-| assessment | **1,302** | 0 | ██████░░░░░░ |
-| learning-design | **1,213** | 0 | █████░░░░░░░ |
-| compliance | **1,080** | 0 | █████░░░░░░░ |
-| generative-ai-skills | **1,032** | 0 | █████░░░░░░░ |
-| attitudes-trust | **936** | 0 | ████░░░░░░░░ |
-| workforce-upskilling | **837** | 0 | ████░░░░░░░░ |
-| org-implementation | **819** | 0 | ███░░░░░░░░░ |
-| *other* | **5,598** | | |
-
-
-### By year
-
-| Year | Papers | |
-|------|--------|-|
-| 2025 | 4,979 | █████░░░░░░░ |
-| 2026 | 10,559 | ████████████ |
-| unknown | 5 | ░░░░░░░░░░░░ |
-
-
-### Momentum (hottest categories)
-
-| Category | Total | Rate | Recent | Score |
-|----------|-------|------|--------|-------|
-| Program Evaluation & Outcomes | 1,361 | 85.8/mo | 76% | 512 |
-| AI Literacy Constructs & Models | 1,899 | 112.6/mo | 71% | 338 |
-| Assessment & Measurement | 1,302 | 78.2/mo | 72% | 327 |
-| AI Literacy Pedagogy | 2,462 | 136.0/mo | 66% | 307 |
-| Compliance & AI Act | 1,080 | 63.5/mo | 71% | 266 |
-
-
-### Trending keywords
-
-| Keyword | Papers | Burst |
-|---------|--------|-------|
-| continuum | 41 | 1.62 |
-| micro-learning | 5 | 1.62 |
-| transfer | 388 | 1.42 |
-| measurement | 379 | 1.42 |
-| agentic | 287 | 1.42 |
-| avoidance | 41 | 1.38 |
-| workshop | 283 | 1.36 |
-| readiness | 1,062 | 1.35 |
-
-
-### Top venues
-
-| Venue | Papers |
-|-------|--------|
-| Zenodo (CERN European Organization for Nuclear Research) | 1229 |
-| SSRN Electronic Journal | 224 |
-| Frontiers in Education | 198 |
-| Advances in computational intelligence and robotics book series | 172 |
-| Education and Information Technologies | 148 |
-| Education Sciences | 142 |
-| Research Square | 142 |
-| Frontiers in Psychology | 131 |
-
-
-### Research gaps (thinnest cells)
-
-| Cell | Papers |
-|------|--------|
-| `assessment/experiment` | 1 |
-| `org-implementation/experiment` | 1 |
-| `generative-ai-skills/experiment` | 1 |
-| `lifelong-learning/survey` | 1 |
-| `adoption-behavior/survey` | 1 |
-
-
-
-*Generated 2026-11 by `scripts/standard_stats.py`.*
-
-
 ## 📄 License
 
 **© 2026 KI-Kompetenz-Training | Tobias Weiss**
@@ -321,7 +219,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/ai-lit
 
 ## 🙏 Acknowledgments
 
-This corpus synthesizes 9,653 papers across 1984-2026 to create the
+This corpus synthesizes 18,539 papers across 1984-2026 to create the
 evidence base for the AI-literacy implementation and evaluation research
 program — and ultimately for better AI-literacy programs everywhere.
 

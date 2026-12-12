@@ -123,21 +123,14 @@ def get_subcategory_keywords(cfg):
     mapping with ``id`` (matching a subcategory id) and ``keywords`` (list).
     Falls back to an empty list (callers then use heuristic rules).
     """
-    raw = cfg.get("subcategory_keywords", [])
     out = []
-    if isinstance(raw, dict):
-        # Schema: {subcat_id: [keywords]} (dict map)
-        items = [{"id": k, "keywords": v if isinstance(v, list) else [v]} for k, v in raw.items()]
-    elif isinstance(raw, list):
-        # Schema: [{id, keywords}] or [id, ...] (bare ids)
-        items = [i if isinstance(i, dict) else {"id": i, "keywords": []} for i in raw]
-    else:
-        items = []
-    for item in items:
+    for item in cfg.get("subcategory_keywords", []):
+        if not isinstance(item, dict):
+            # Malformed entry (e.g. plain string or dict-shaped yaml); the
+            # validator reports it, here we skip it instead of crashing.
+            continue
         sid = item.get("id", "")
         kws = item.get("keywords", [])
-        if not isinstance(kws, list):
-            kws = [kws]
         if sid and kws:
             out.append((sid, kws))
     return out
@@ -146,7 +139,7 @@ def get_subcategory_keywords(cfg):
 def get_openalex_mailto(cfg):
     """Return the OpenAlex polite-pool email from config or env."""
     cfg_mailto = cfg.get("topic", {}).get("openalex_mailto", "")
-    return os.environ.get("OPENALEX_MAILTO", cfg_mailto or "tobias@tobias-weiss.org")
+    return os.environ.get("OPENALEX_MAILTO", cfg_mailto or "research@tobias-weiss-ai-xr.de")
 
 
 def load_papers(path=None):
@@ -216,7 +209,10 @@ def validate_config(cfg, path=None):
 
     # Validate subcategory_keywords reference real subcategories
     for item in cfg.get("subcategory_keywords", []) or []:
-        sid = item.get("id", "") if isinstance(item, dict) else ""
+        if not isinstance(item, dict):
+            errors.append(f"subcategory_keywords entries must be mappings with 'id' + 'keywords', got {type(item).__name__}")
+            continue
+        sid = item.get("id", "")
         if sid and subs and sid not in {s.get("id") for s in subs}:
             errors.append(f"subcategory_keywords id '{sid}' does not match any subcategory")
 

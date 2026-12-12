@@ -10,7 +10,6 @@ Usage:
 """
 
 import argparse
-import os
 import re
 import sys
 from datetime import datetime
@@ -74,14 +73,6 @@ def clean_latex_artifacts(text):
     text = re.sub(r"\$\{([^}]+)\}\$", r"\1", text)
     # Remove \textit{...}, \textbf{...}, \emph{...} etc.
     text = re.sub(r"\\(?:textit|textbf|emph|text|mathrm|mathbf)\{([^}]+)\}", r"\1", text)
-    text = re.sub(r"\\[()\[\]]", "", text)
-    text = re.sub(r"\$", " ", text)
-    # Generic \cmd{...} / \cmd[opt]{...} (possibly nested): keep arg content
-    for _ in range(8):
-        text = re.sub(r"\\[a-zA-Z]+(?:\[[^\]]*\])?\{", "{", text)
-    text = re.sub(r"\\[a-zA-Z]+", "", text)
-    text = re.sub(r"\^\s*\d+", " ", text)
-    text = re.sub(r"[${\[\]}]", " ", text)
     # Clean up double spaces
     text = re.sub(r"\s+", " ", text).strip()
     return text
@@ -94,8 +85,6 @@ def normalize_arxiv_url(url):
     core = url
     core = ARXIV_PATH_PREFIX.sub("", core)
     core = ARXIV_DOI_PREFIX.sub("", core)
-    # Strip a stray "arXiv:" prefix (e.g. arxiv.org/abs/arXiv:2412.13474)
-    core = re.sub(r"(?i)arxiv:", "", core)
     m = ARXIV_ID_PATTERN.search(core)
     if m:
         return f"https://arxiv.org/abs/{m.group(1)}"
@@ -119,16 +108,6 @@ def validate_papers(data, cfg, fix=False, sort=False):
 
     valid_categories = {c["id"] for c in research_config.get_categories(cfg)}
     valid_subcategories = {s["id"] for s in research_config.get_subcategories(cfg)}
-
-    # --fix: backfill any missing subcategory with a valid value so the
-    # paper remains validation-compliant (fetch may leave it empty).
-    if fix:
-        for _p in papers:
-            if not _p.get("subcategory"):
-                _sub = sorted(valid_subcategories)[0] if valid_subcategories else _p.get("category", "")
-                if _sub:
-                    _p["subcategory"] = _sub
-                    fixed += 1
 
     if not papers:
         errors.append("papers.yaml contains no papers under the 'papers' key")
@@ -266,12 +245,10 @@ def main():
             print(f"  - {w}", flush=True)
 
     if fixed > 0 or args.sort:
-        _tmp = yaml_path.parent / f".papers.yaml.tmp.{os.getpid()}"
-        with open(_tmp, "w", encoding="utf-8") as f:
-            yaml.safe_dump(
+        with open(yaml_path, "w", encoding="utf-8") as f:
+            yaml.dump(
                 data, f, default_flow_style=False, allow_unicode=True, sort_keys=False
             )
-        os.replace(_tmp, yaml_path)
         if fixed > 0:
             print(f"FIXED: {fixed} issue(s) fixed", flush=True)
         if args.sort:

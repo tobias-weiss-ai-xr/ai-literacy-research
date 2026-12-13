@@ -1,24 +1,24 @@
 # Concept Map — Knowledge Graph of the Corpus
 
-**Generated:** 42 concepts, 404 relationships from 17829 papers. Edges = co-occurrence (shared papers).
+**Generated:** 42 concepts, 404 relationships from 17805 papers. Edges = co-occurrence (shared papers).
 
 ## Top concepts
 
 | Concept | Kind | Papers |
 |----------|------|--------|
-| framework | curated | 3879 |
-| Ai Literacy Construct | taxonomy | 1808 |
-| Ai Literacy Pedagogy | taxonomy | 1458 |
-| Compliance | taxonomy | 1261 |
-| Attitudes Trust | taxonomy | 1219 |
+| framework | curated | 3874 |
+| Ai Literacy Construct | taxonomy | 1804 |
+| Ai Literacy Pedagogy | taxonomy | 1455 |
+| Compliance | taxonomy | 1256 |
+| Attitudes Trust | taxonomy | 1216 |
 | qualitative | curated | 1193 |
 | Learning Design | taxonomy | 1188 |
 | survey | curated | 1125 |
 | Generative Ai Skills | taxonomy | 1100 |
 | Assessment | taxonomy | 1062 |
-| Program Evaluation | taxonomy | 1021 |
-| Workforce Upskilling | taxonomy | 904 |
-| Org Implementation | taxonomy | 885 |
+| Program Evaluation | taxonomy | 1019 |
+| Workforce Upskilling | taxonomy | 900 |
+| Org Implementation | taxonomy | 883 |
 | Teacher Ai Literacy | taxonomy | 876 |
 | quantitative | curated | 841 |
 | Adoption Behavior | taxonomy | 758 |
@@ -29,7 +29,7 @@
 | Tooling | taxonomy | 581 |
 | Professional Education | taxonomy | 578 |
 | Lifelong Learning | taxonomy | 503 |
-| Sme Training | taxonomy | 480 |
+| Sme Training | taxonomy | 479 |
 | Roi Measurement | taxonomy | 469 |
 | case study | curated | 444 |
 | dataset | curated | 402 |
@@ -51,7 +51,7 @@
 
 ### framework
 
-- Ai Literacy Construct — 863 shared paper(s)
+- Ai Literacy Construct — 859 shared paper(s)
 - qualitative — 399 shared paper(s)
 - Compliance — 349 shared paper(s)
 - survey — 298 shared paper(s)
@@ -62,7 +62,7 @@
 
 ### Ai Literacy Construct
 
-- framework — 863 shared paper(s)
+- framework — 859 shared paper(s)
 - systematic review — 192 shared paper(s)
 - literature review — 185 shared paper(s)
 - qualitative — 124 shared paper(s)
@@ -172,7 +172,7 @@
 
 ### Workforce Upskilling
 
-- framework — 157 shared paper(s)
+- framework — 156 shared paper(s)
 - qualitative — 38 shared paper(s)
 - survey — 35 shared paper(s)
 - literature review — 35 shared paper(s)

@@ -4,18 +4,18 @@
     "edges": 404,
     "components": 1,
     "communities": 1,
-    "modularity": -1008.0409
+    "modularity": -1007.4114
   },
   "nodes": [
     {
       "id": 0,
       "term": "framework",
       "kind": "curated",
-      "df": 3879,
+      "df": 3874,
       "degree": 38,
-      "weighted_degree": 5982,
+      "weighted_degree": 5977,
       "degree_centrality": 0.9268,
-      "pagerank": 0.183336,
+      "pagerank": 0.183258,
       "betweenness": 38.766,
       "clustering": 0.5206
     },
@@ -27,7 +27,7 @@
       "degree": 38,
       "weighted_degree": 2534,
       "degree_centrality": 0.9268,
-      "pagerank": 0.078758,
+      "pagerank": 0.07878,
       "betweenness": 38.766,
       "clustering": 0.5206
     },
@@ -39,7 +39,7 @@
       "degree": 37,
       "weighted_degree": 2054,
       "degree_centrality": 0.9024,
-      "pagerank": 0.064441,
+      "pagerank": 0.064459,
       "betweenness": 30.0362,
       "clustering": 0.539
     },
@@ -51,7 +51,7 @@
       "degree": 36,
       "weighted_degree": 1966,
       "degree_centrality": 0.878,
-      "pagerank": 0.060824,
+      "pagerank": 0.060841,
       "betweenness": 25.6906,
       "clustering": 0.5556
     },
@@ -59,11 +59,11 @@
       "id": 1,
       "term": "Ai Literacy Construct",
       "kind": "taxonomy",
-      "df": 1808,
+      "df": 1804,
       "degree": 18,
-      "weighted_degree": 1650,
+      "weighted_degree": 1646,
       "degree_centrality": 0.439,
-      "pagerank": 0.049903,
+      "pagerank": 0.049815,
       "betweenness": 5.0424,
       "clustering": 0.6667
     },
@@ -75,7 +75,7 @@
       "degree": 35,
       "weighted_degree": 1250,
       "degree_centrality": 0.8537,
-      "pagerank": 0.040723,
+      "pagerank": 0.040736,
       "betweenness": 27.3586,
       "clustering": 0.5311
     },
@@ -87,7 +87,7 @@
       "degree": 36,
       "weighted_degree": 1238,
       "degree_centrality": 0.878,
-      "pagerank": 0.039747,
+      "pagerank": 0.03976,
       "betweenness": 28.2539,
       "clustering": 0.5397
     },
@@ -95,11 +95,11 @@
       "id": 2,
       "term": "Ai Literacy Pedagogy",
       "kind": "taxonomy",
-      "df": 1458,
+      "df": 1455,
       "degree": 18,
       "weighted_degree": 1052,
       "degree_centrality": 0.439,
-      "pagerank": 0.033507,
+      "pagerank": 0.033516,
       "betweenness": 4.3844,
       "clustering": 0.6928
     },
@@ -107,11 +107,11 @@
       "id": 4,
       "term": "Attitudes Trust",
       "kind": "taxonomy",
-      "df": 1219,
+      "df": 1216,
       "degree": 16,
       "weighted_degree": 846,
       "degree_centrality": 0.3902,
-      "pagerank": 0.02741,
+      "pagerank": 0.027417,
       "betweenness": 1.6511,
       "clustering": 0.7917
     },
@@ -123,7 +123,7 @@
       "degree": 33,
       "weighted_degree": 790,
       "degree_centrality": 0.8049,
-      "pagerank": 0.027362,
+      "pagerank": 0.027369,
       "betweenness": 19.6118,
       "clustering": 0.5701
     },
@@ -135,7 +135,7 @@
       "degree": 34,
       "weighted_degree": 745,
       "degree_centrality": 0.8293,
-      "pagerank": 0.026646,
+      "pagerank": 0.026652,
       "betweenness": 21.5306,
       "clustering": 0.5633
     },
@@ -147,7 +147,7 @@
       "degree": 18,
       "weighted_degree": 778,
       "degree_centrality": 0.439,
-      "pagerank": 0.026519,
+      "pagerank": 0.026526,
       "betweenness": 4.1505,
       "clustering": 0.6993
     },
@@ -159,7 +159,7 @@
       "degree": 18,
       "weighted_degree": 756,
       "degree_centrality": 0.439,
-      "pagerank": 0.025457,
+      "pagerank": 0.025463,
       "betweenness": 4.3844,
       "clustering": 0.6928
     },
@@ -167,11 +167,11 @@
       "id": 3,
       "term": "Compliance",
       "kind": "taxonomy",
-      "df": 1261,
+      "df": 1256,
       "degree": 16,
       "weighted_degree": 687,
       "degree_centrality": 0.3902,
-      "pagerank": 0.02294,
+      "pagerank": 0.022946,
       "betweenness": 1.6099,
       "clustering": 0.7917
     },
@@ -183,7 +183,7 @@
       "degree": 16,
       "weighted_degree": 571,
       "degree_centrality": 0.3902,
-      "pagerank": 0.019666,
+      "pagerank": 0.019671,
       "betweenness": 1.2256,
       "clustering": 0.8167
     },
@@ -195,7 +195,7 @@
       "degree": 30,
       "weighted_degree": 512,
       "degree_centrality": 0.7317,
-      "pagerank": 0.019226,
+      "pagerank": 0.019231,
       "betweenness": 13.8427,
       "clustering": 0.5977
     },
@@ -207,7 +207,7 @@
       "degree": 15,
       "weighted_degree": 495,
       "degree_centrality": 0.3659,
-      "pagerank": 0.017734,
+      "pagerank": 0.017739,
       "betweenness": 1.9308,
       "clustering": 0.8
     },
@@ -215,11 +215,11 @@
       "id": 10,
       "term": "Program Evaluation",
       "kind": "taxonomy",
-      "df": 1021,
+      "df": 1019,
       "degree": 15,
       "weighted_degree": 488,
       "degree_centrality": 0.3659,
-      "pagerank": 0.017599,
+      "pagerank": 0.017603,
       "betweenness": 0.856,
       "clustering": 0.8476
     },
@@ -231,7 +231,7 @@
       "degree": 16,
       "weighted_degree": 470,
       "degree_centrality": 0.3902,
-      "pagerank": 0.017164,
+      "pagerank": 0.017168,
       "betweenness": 1.862,
       "clustering": 0.7833
     },
@@ -239,11 +239,11 @@
       "id": 12,
       "term": "Org Implementation",
       "kind": "taxonomy",
-      "df": 885,
+      "df": 883,
       "degree": 15,
       "weighted_degree": 433,
       "degree_centrality": 0.3659,
-      "pagerank": 0.015793,
+      "pagerank": 0.015797,
       "betweenness": 1.3416,
       "clustering": 0.8095
     },
@@ -255,7 +255,7 @@
       "degree": 16,
       "weighted_degree": 415,
       "degree_centrality": 0.3902,
-      "pagerank": 0.015585,
+      "pagerank": 0.015588,
       "betweenness": 1.9079,
       "clustering": 0.7833
     },
@@ -267,7 +267,7 @@
       "degree": 29,
       "weighted_degree": 395,
       "degree_centrality": 0.7073,
-      "pagerank": 0.01532,
+      "pagerank": 0.015323,
       "betweenness": 12.4003,
       "clustering": 0.601
     },
@@ -275,11 +275,11 @@
       "id": 11,
       "term": "Workforce Upskilling",
       "kind": "taxonomy",
-      "df": 904,
+      "df": 900,
       "degree": 13,
-      "weighted_degree": 371,
+      "weighted_degree": 370,
       "degree_centrality": 0.3171,
-      "pagerank": 0.013991,
+      "pagerank": 0.013969,
       "betweenness": 0.7007,
       "clustering": 0.859
     },
@@ -291,7 +291,7 @@
       "degree": 29,
       "weighted_degree": 328,
       "degree_centrality": 0.7073,
-      "pagerank": 0.01338,
+      "pagerank": 0.013383,
       "betweenness": 11.4745,
       "clustering": 0.6281
     },
@@ -303,7 +303,7 @@
       "degree": 27,
       "weighted_degree": 314,
       "degree_centrality": 0.6585,
-      "pagerank": 0.012849,
+      "pagerank": 0.012851,
       "betweenness": 12.0878,
       "clustering": 0.5641
     },
@@ -315,7 +315,7 @@
       "degree": 12,
       "weighted_degree": 291,
       "degree_centrality": 0.2927,
-      "pagerank": 0.01188,
+      "pagerank": 0.011883,
       "betweenness": 0.1201,
       "clustering": 0.9545
     },
@@ -327,7 +327,7 @@
       "degree": 15,
       "weighted_degree": 268,
       "degree_centrality": 0.3659,
-      "pagerank": 0.011373,
+      "pagerank": 0.011375,
       "betweenness": 0.8259,
       "clustering": 0.8476
     },
@@ -339,7 +339,7 @@
       "degree": 23,
       "weighted_degree": 263,
       "degree_centrality": 0.561,
-      "pagerank": 0.011192,
+      "pagerank": 0.011194,
       "betweenness": 6.1144,
       "clustering": 0.6561
     },
@@ -351,7 +351,7 @@
       "degree": 13,
       "weighted_degree": 219,
       "degree_centrality": 0.3171,
-      "pagerank": 0.010137,
+      "pagerank": 0.010139,
       "betweenness": 0.3342,
       "clustering": 0.9103
     },
@@ -359,11 +359,11 @@
       "id": 23,
       "term": "Sme Training",
       "kind": "taxonomy",
-      "df": 480,
+      "df": 479,
       "degree": 10,
       "weighted_degree": 175,
       "degree_centrality": 0.2439,
-      "pagerank": 0.008678,
+      "pagerank": 0.00868,
       "betweenness": 0.1499,
       "clustering": 0.9333
     },
@@ -375,7 +375,7 @@
       "degree": 13,
       "weighted_degree": 160,
       "degree_centrality": 0.3171,
-      "pagerank": 0.008345,
+      "pagerank": 0.008346,
       "betweenness": 0.7276,
       "clustering": 0.8718
     },
@@ -387,7 +387,7 @@
       "degree": 20,
       "weighted_degree": 155,
       "degree_centrality": 0.4878,
-      "pagerank": 0.008274,
+      "pagerank": 0.008275,
       "betweenness": 4.4928,
       "clustering": 0.6842
     },
@@ -399,7 +399,7 @@
       "degree": 20,
       "weighted_degree": 139,
       "degree_centrality": 0.4878,
-      "pagerank": 0.008064,
+      "pagerank": 0.008065,
       "betweenness": 6.3926,
       "clustering": 0.6737
     },
@@ -411,7 +411,7 @@
       "degree": 20,
       "weighted_degree": 126,
       "degree_centrality": 0.4878,
-      "pagerank": 0.007475,
+      "pagerank": 0.007476,
       "betweenness": 4.0959,
       "clustering": 0.6895
     },
@@ -423,7 +423,7 @@
       "degree": 11,
       "weighted_degree": 131,
       "degree_centrality": 0.2683,
-      "pagerank": 0.007465,
+      "pagerank": 0.007466,
       "betweenness": 0.0,
       "clustering": 1.0
     },
@@ -435,7 +435,7 @@
       "degree": 8,
       "weighted_degree": 94,
       "degree_centrality": 0.1951,
-      "pagerank": 0.006413,
+      "pagerank": 0.006414,
       "betweenness": 0.0,
       "clustering": 1.0
     },
@@ -447,7 +447,7 @@
       "degree": 13,
       "weighted_degree": 57,
       "degree_centrality": 0.3171,
-      "pagerank": 0.005427,
+      "pagerank": 0.005428,
       "betweenness": 1.54,
       "clustering": 0.7308
     },
@@ -471,7 +471,7 @@
       "degree": 10,
       "weighted_degree": 29,
       "degree_centrality": 0.2439,
-      "pagerank": 0.004644,
+      "pagerank": 0.004645,
       "betweenness": 0.619,
       "clustering": 0.7778
     },

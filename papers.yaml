@@ -206468,20 +206468,6 @@ papers:
     processes, employees are required not only to operate digital technol
   doi: 10.1177/02663821261486173
   venue: Business Information Review
-- title: Design and Implementation of an AI-based Digital Media Literacy Training
-    Platform for English Teaching
-  date: ''
-  url: https://doi.org/10.2139/ssrn.5348125
-  category: org-implementation
-  subcategory: application
-  authors:
-  - Tao Zhang
-  - Uranus Saadat
-  abstract: 'This study presents an Artificial Intelligence (AI)-driven platform designed
-    to enhance digital media literacy in English language education. By integrating
-    natural language processing (NLP), deep learning, and reinforcement learning algorithms,
-    the platform dynamically assesses users'' competencies '
-  doi: 10.2139/ssrn.5348125
 - title: Artificial Intelligence Adoption in Procurement and Operational Performance
     of Manufacturing Firms
   date: 2026-08
@@ -206574,70 +206560,6 @@ papers:
   - Jörg Storm
   doi: 10.5771/9783748954293-191
   venue: The AI Revolution
-- title: 'Jurisdictional Capital and AI Regulation: Evidence from the EU AI Act'
-  date: ''
-  url: https://doi.org/10.5089/9798229060196.001.a001
-  category: compliance
-  subcategory: application
-  authors:
-  - Yi Chen
-  - Zhe Wang
-  - Jing Zhou
-  doi: 10.5089/9798229060196.001.a001
-- title: 'Better Savvy than Sorry: The requirements for AI Literacy in the EU AI Act'
-  date: ''
-  url: https://doi.org/10.31219/osf.io/wskfv_v1
-  category: compliance
-  subcategory: application
-  authors:
-  - Elora Fernandes
-  - Abdullah Elbi
-  abstract: Artificial Intelligence (AI) systems are ever more embedded in our daily
-    lives, shaping the way we learn, work, communicate, and access both public and
-    private products and services. The integration of AI in information and communication
-    technology is perceived as holding the potential to automate t
-  doi: 10.31219/osf.io/wskfv_v1
-- title: 'Audit Trails and AI Transparency: Regulatory Compliance under the EU AI
-    Act'
-  date: ''
-  url: https://doi.org/10.2139/ssrn.7295318
-  category: compliance
-  subcategory: application
-  authors:
-  - Athanasios Davalas
-  - Mara Grivokostopoulou
-  - Maria Tsiogka
-  abstract: Audit trails serve as pivotal technical mechanisms for ensuring transparency
-    and traceability, both of which are critical for compliance with the European
-    Union's AI Act. This paper provides an analysis of the regulatory imperatives
-    regarding operational transparency, automated event logging, and hu
-  doi: 10.2139/ssrn.7295318
-- title: ARTIFICIAL INTELLIGENCE LAW AND REGULATION IN A NUTSHELL ® CHAPTER 9 CONSIDERATIONS
-    FOR THE LAW AND REGULATION OF ARTIFICIAL INTELLIGENCE
-  date: ''
-  url: https://doi.org/10.2139/ssrn.5384048
-  category: compliance
-  subcategory: theory
-  authors:
-  - Jon M. Garon
-  abstract: 'This chapter serves as both a summary and a primer, identifying the key
-    themes of the Nutshell from four perspectives: regulators, end users, enterprise
-    deployers, and society as a whole. Each of these stakeholders has a different
-    set of goals and interests. By reframing earlier discussions within t'
-  doi: 10.2139/ssrn.5384048
-- title: 'AI-Use Dependency and Career Search Self-Efficacy among University Students:
-    Serial Mediation by Employment Anxiety and Generative AI Acceptance'
-  date: ''
-  url: https://doi.org/10.21203/rs.3.rs-10303966/v1
-  category: attitudes-trust
-  subcategory: mechanism
-  authors:
-  - Zhenghao Zhao
-  abstract: "Abstract\n                Objective\n This study examined the mechanism\
-    \ linking AI-use dependency tendency with career search self-efficacy among university\
-    \ students, focusing on the separate and serial mediating roles of future employment\
-    \ anxiety and generative AI acceptance. By incorporating these f"
-  doi: 10.21203/rs.3.rs-10303966/v1
 - title: 'Reflective AI use and student engagement in AI-supported programming: technology
     acceptance, programming self-efficacy, and behavioral trace evidence'
   date: 2026-09
@@ -206653,35 +206575,6 @@ papers:
     \ self-regulated learning, and self-efficacy theory, this study exa"
   doi: 10.3389/fpsyg.2026.1929887
   venue: Frontiers in Psychology
-- title: Technology Readiness for Artificial Intelligence Influences Individual's
-    Purchasing Intention on Social Media through Technology Acceptance Model
-  date: ''
-  url: https://doi.org/10.2139/ssrn.4541969
-  category: attitudes-trust
-  subcategory: mechanism
-  authors:
-  - Watcharapong Tunpornchai
-  - Wilaiwon Thongprayoon
-  - Wilaipun Tarickul
-  abstract: Artificial intelligence role the most essential and influential for digital
-    marketing. For social media, AI is one of the most powerful tools to gain buying
-    intention. This research aims to study the effect of the technology readiness
-    index model to be mediated through the technology acceptance mode
-  doi: 10.2139/ssrn.4541969
-- title: The Adoption of Technology Acceptance Model in E-commerce with Artificial
-    Intelligence as a Mediator
-  date: ''
-  url: https://doi.org/10.2139/ssrn.5190191
-  category: attitudes-trust
-  subcategory: mechanism
-  authors:
-  - Aram H. Massoudi
-  - Muslim Zaidan
-  abstract: The rapid advancement of technology has significantly changed how consumers
-    approach their purchasing habits. The global volume of online commerce has seen
-    a significant surge, largely due to the COVID-19 pandemic, which has accelerated
-    the growth of e-commerce. Increasingly, online merchants are in
-  doi: 10.2139/ssrn.5190191
 - title: 'From AI Adoption to AI-Augmented Work: How AI-Enabled HRM Shapes Hospitality
     Employee Well-Being through Job Redesign and Work Autonomy'
   date: 2026-09
@@ -206746,32 +206639,6 @@ papers:
   - Tirtha Karki
   doi: 10.3102/ip.26.2284141
   venue: AERA 2026
-- title: 'REAL-AI: AI Competence for Accountability-bearing Enterprise Roles - A Working
-    Note on the Conceptual Framework'
-  date: ''
-  url: https://doi.org/10.2139/ssrn.7259902
-  category: ai-literacy-construct
-  subcategory: review
-  authors:
-  - Joseph Puthenpurackal Chakko
-  abstract: The two predominant approaches for artificial intelligence (AI) competence,
-    AI Literacy and AI Fluency, have produced validated competence instruments, but
-    neither was designed for professionals whose AI-augmented decisions carry organizational
-    accountability. This note sets out, in compact form, th
-  doi: 10.2139/ssrn.7259902
-- title: 'The AI Competence Framework Landscape: A Comparative Analysis of Frameworks
-    for Education and Workforce Development'
-  date: ''
-  url: https://doi.org/10.35542/osf.io/ygr6n_v1
-  category: ai-literacy-construct
-  subcategory: review
-  authors:
-  - Panos FITSILIS
-  abstract: The rapid growth of Artificial Intelligence (AI) competence frameworks
-    has made it increasingly difficult for educators and workforce-development professionals
-    to identify those suited to their purposes. This study maps and compares institutionally
-    endorsed frameworks for education, professional dev
-  doi: 10.35542/osf.io/ygr6n_v1
 - title: 'The Role of Generative AI in Redefining Retail Workforce Dynamics: An Empirical
     Analysis'
   date: 2026-08
@@ -206789,31 +206656,6 @@ papers:
     interviews with retail employees and managers, and secon'
   doi: 10.2174/9798898817565126010008
   venue: Generative AI for Retail Innovation
-- title: Generative AI for Smarter Workforce Planning and Enterprise Resource Decisions
-  date: ''
-  url: https://doi.org/10.2139/ssrn.6367978
-  category: workforce-upskilling
-  subcategory: review
-  authors:
-  - Venkatraman Viswanathan
-  abstract: This paper introduces a novel generative-AI-driven framework designed
-    to enhance workforce planning and enterprise resource optimization through adaptive,
-    data-centric decision modeling. Building on advances in large language models
-    and predictive analytics, the proposed approach integrates generati
-  doi: 10.2139/ssrn.6367978
-- title: 'Generative AI and the Workforce: What Are the Risks?'
-  date: ''
-  url: https://doi.org/10.2139/ssrn.4568684
-  category: workforce-upskilling
-  subcategory: review
-  authors:
-  - Emmanuelle Walkowiak
-  - Trent MacDonald
-  abstract: '&lt;p&gt;&lt;span&gt;The unprecedented and rapid diffusion of generative
-    AI represents a major disruption for the labour market, bringing new opportunities
-    and risks within the same transformation. Our paper addresses two significant
-    questions: What are the occupations exposed to generative AI in Au'
-  doi: 10.2139/ssrn.4568684
 - title: 'AI Security Literacy: Ecosystem-based Competency Framework and K-12 Learning
     Platform'
   date: 2026-10
@@ -206863,21 +206705,6 @@ papers:
   authors: []
   doi: 10.62441/actainnovations.v63i.1960
   venue: Acta Innovations
-- title: 'Understanding Process-Genre Pedagogy and AI-Assisted Research Writing: Critical
-    AI Literacy, Scholarly Agency, and Researcher Identity'
-  date: ''
-  url: https://doi.org/10.2139/ssrn.7635251
-  category: ai-literacy-pedagogy
-  subcategory: method
-  authors:
-  - Safnil Arsyad
-  - Budi Waluyo
-  - Ira Maisarah
-  abstract: Research on generative artificial intelligence (GenAI) in academic writing
-    has examined technological applications and ethical concerns, leaving relationships
-    between perceived AI literacy, scholarly agency, and researcher identity insufficiently
-    understood. Guided by process-genre pedagogy, an expl
-  doi: 10.2139/ssrn.7635251
 - title: Teaching Generative AI in Education (EDU 6389)
   date: 2026-01
   url: https://doi.org/10.59668/2869.30140
@@ -206915,19 +206742,6 @@ papers:
     in 2019. However, significant gaps persist between industry '
   doi: 10.58737/jpled.v6i2.1117
   venue: Journal of Practice Learning and Educational Development
-- title: Disciplinary Task Force (DTF) Summer Training (An Evaluation Using the Kirkpatrick
-    Model)&amp;nbsp;
-  date: ''
-  url: https://doi.org/10.2139/ssrn.7553221
-  category: program-evaluation
-  subcategory: method
-  authors:
-  - Edilhynie Jambangan
-  abstract: This evaluation is conducted in order to see whether the Disciplinary
-    Task Force Summer Training Program is advantageous, engaging, and applicable to
-    their future task, and if they have assimilated the desired knowledge, skills,
-    commitment, confidence, and attitude the training is aiming for the par
-  doi: 10.2139/ssrn.7553221
 - title: AI Awareness, Literacy, and Training Strategy
   date: 2026-10
   url: https://doi.org/10.4324/9781042007721-11
@@ -206937,19 +206751,6 @@ papers:
   - Muthu Ramachandran
   doi: 10.4324/9781042007721-11
   venue: A Strategic Guide to AI in Healthcare
-- title: 'Artificial Intelligence Adoption and the Within-Firm Labor Share: Evidence
-    from Chinese Listed Firms'
-  date: ''
-  url: https://doi.org/10.21203/rs.3.rs-11368916/v1
-  category: org-implementation
-  subcategory: application
-  authors:
-  - Jiawei Ma
-  abstract: "Abstract\n                \n                  Does artificial intelligence\
-    \ rewire the division of value added between labor and capital inside the firm?\
-    \ We answer this question using a staggered-adoption panel of 2,274 Chinese A-share\
-    \ listed firms over 2010–2024 (26,579 firm-year observations), measur"
-  doi: 10.21203/rs.3.rs-11368916/v1
 - title: Digital Citizens and AI Literacy
   date: 2026-10
   url: https://doi.org/10.4324/9781003717584-9
@@ -207002,20 +206803,6 @@ papers:
     differ in interaction patterns, instructional designs, asses'
   doi: 10.3390/aieduc2040034
   venue: AI in Education
-- title: Teaching About AI or With AI? In-Service Teachers’ Experiences in a Korean
-    AI Convergence Education Program
-  date: ''
-  url: https://doi.org/10.21203/rs.3.rs-11109340/v1
-  category: ai-literacy-pedagogy
-  subcategory: review
-  authors:
-  - Seunghyup Shin
-  - Subin Sarah Yeo
-  abstract: "Abstract\n                As Korea’s digital talent development agenda\
-    \ advanced, the 2022 curriculum revision incorporated basic AI literacy into schooling,\
-    \ while the Ministry of Education and local education offices expanded AI convergence\
-    \ education programs for in-service teachers through graduate "
-  doi: 10.21203/rs.3.rs-11109340/v1
 - title: 'Review: Systematic Literature Review (SLR) for the development of a Competence
     Framework on Entrepreneurship: The case of the EICAA-Competence Framework (Round1/Review2)'
   date: 2025-10
@@ -305494,19 +305281,6 @@ papers:
     those limits, the three strands of evidence agree on what the qualification should
     contain and on what stands in the way of teaching it.'
   venue: Zenodo (CERN European Organization for Nuclear Research)
-- title: Developing Critical AI Literacy Through Student-AI Dialogue in Engineering
-    Education
-  date: ''
-  url: https://doi.org/10.21203/rs.3.rs-11184004/v1
-  category: ai-literacy-pedagogy
-  subcategory: review
-  authors:
-  - Asya Kosyan
-  abstract: "Abstract\n                The rapid integration of artificial intelligence\
-    \ tools into higher education has created a critical paradox: students engage\
-    \ with AI daily yet rarely develop the skills to evaluate, question, or challenge\
-    \ AI-generated content. This paper presents the Cognitive Bridge methodo"
-  doi: 10.21203/rs.3.rs-11184004/v1
 - title: 'A five-dimensional framework for AI literacy in higher education: a human-in-the-loop
     computational meta-synthesis'
   date: 2026-10
@@ -332047,18 +331821,6 @@ papers:
     the cross-sectional, non-experimental design, all findings reflect associations
     rather than causal effects.
   venue: Journal of theoretical and applied electronic commerce research
-- title: AI Adoption, Upskilling, and Workforce Transformation in the Global Economy
-  date: ''
-  url: https://doi.org/10.2139/ssrn.7683162
-  category: workforce-upskilling
-  subcategory: method
-  authors:
-  - Dustin Ferrone
-  abstract: "&lt;span&gt;\n &lt;p&gt;&lt;span&gt;Experts hold divergent views on AI\
-    \ and its potential impact on the labor market. Generative AI has the potential\
-    \ to improve workforce productivity by automating tasks, accelerating them, or\
-    \ reducing the skills required to perform them. As is true with any transform"
-  doi: 10.2139/ssrn.7683162
 - title: 'Generative AI in Fashion Design Education: A Framework for Prompt Literacy'
   date: 2026-10
   url: https://doi.org/10.4018/979-8-3373-8332-3.ch009
@@ -342042,13 +341804,6 @@ papers:
     & Redmond, J. (2025). Green human resource management practices in the hospitality
     and tourism industry: An i'
   venue: Journal of Business Insight and Innovation
-- title: 2.7. Credit guarantees for small and medium-sized enterprises
-  date: ''
-  url: https://doi.org/10.1787/725217347725
-  category: sme-training
-  subcategory: application
-  authors: []
-  doi: 10.1787/725217347725
 - title: 'AACN Competencies as an AI Literacy Framework: A Graduate PMHNP Evaluation'
   date: 2026-11
   url: https://doi.org/10.3928/01484834-20261014-01
@@ -361537,22 +361292,6 @@ papers:
     organisational levels, strengthen workforce training and data governance, and
     document approved uses before scaling AI.
   venue: Zenodo (CERN European Organization for Nuclear Research)
-- title: Training program evaluation of Philadelphia metal manufacturers
-  date: ''
-  url: https://doi.org/10.17918/00004671
-  category: program-evaluation
-  subcategory: evaluation
-  authors:
-  - Joseph Edward Balderstone
-  doi: 10.17918/00004671
-- title: 'Data Protection and Artificial Intelligence Regulation: Rights, Regulation
-    and Justice'
-  date: ''
-  url: https://doi.org/10.83842/dataproart
-  category: compliance
-  subcategory: theory
-  authors: []
-  doi: 10.83842/dataproart
 - title: 'AI LITERACY AMONG UNIVERSITY EFL STUDENTS: PERCEPTIONS, PRACTICES AND CHALLENGES'
   date: 2026-11
   url: https://doi.org/10.5281/zenodo.24446809
@@ -369566,17 +369305,6 @@ papers:
     while promoting balanced regional development, particularly in emerging states
     such as Bihar.
   venue: Iterative International Publishers eBooks
-- title: Scaffolded AI Literacy Framework for Equitable Competency Development Across
-    Education
-  date: ''
-  url: https://doi.org/10.64240/53b56b5312
-  category: ai-literacy-construct
-  subcategory: theory
-  authors:
-  - David Parsons
-  abstract: How can a scaffolded AI literacy framework address digital divides and
-    provide equitable, competency-based pathways for all learners?
-  doi: 10.64240/53b56b5312
 - title: 'Reading literacy in the AI era: A systematic review and framework synthesis
     of primary and secondary school students'' reading competence'
   date: 2026-11
@@ -392002,18 +391730,6 @@ papers:
     axis governing how technical competence is exercised. The model is a conceptual
     proposition that requires empirical validation'
   venue: Edukasi Islami Jurnal Pendidikan Islam
-- title: A framework for critical AI literacy in higher education
-  date: ''
-  url: https://doi.org/10.35542/osf.io/9j586
-  category: ai-literacy-construct
-  subcategory: theory
-  authors:
-  - Emma Ransome
-  abstract: 'Generative artificial intelligence has made AI literacy a pressing concern
-    for higher education, yet competency models of AI literacy say comparatively little
-    about power, knowledge and agency, and the emerging field of critical AI literacy
-    (CAIL) remains conceptually contested. This paper asks how '
-  doi: 10.35542/osf.io/9j586
 - title: 'Corrigendum to “The AI literacy development canvas: Assessing and building
     AI literacy in organizations” Bus Horiz 69 (2026) 795–775'
   date: 2026-12
@@ -392025,18 +391741,6 @@ papers:
   - Marc Pinski
   doi: 10.1016/j.bushor.2026.11.004
   venue: Business Horizons
-- title: Workforce Exposure to Generative AI and Cross-Border Acquisitions
-  date: ''
-  url: https://doi.org/10.2139/ssrn.7748378
-  category: workforce-upskilling
-  subcategory: review
-  authors:
-  - Azizjon Alimov
-  abstract: 'The benefits of acquiring a foreign business depend partly on what firms
-    can accomplish without owning it. Generative artificial intelligence (GenAI) introduces
-    competing possibilities: it may make certain capabilities easier to develop internally
-    while increasing the value of complementary resource'
-  doi: 10.2139/ssrn.7748378
 - title: 'AI Literacy as an Essential Competency: A Review of Frameworks for Integration
     Into University Curricula'
   date: 2026-12

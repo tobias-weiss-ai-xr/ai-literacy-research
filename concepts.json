@@ -5,14 +5,14 @@
       "term": "framework",
       "kind": "curated",
       "seed": true,
-      "df": 3879,
+      "df": 3874,
       "match": {
         "type": "text",
         "forms": [
           "framework"
         ]
       },
-      "papers": 3879,
+      "papers": 3874,
       "top_cells": [
         "ai-literacy-construct/method",
         "ai-literacy-construct/theory",
@@ -24,7 +24,7 @@
       "term": "Ai Literacy Construct",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1808,
+      "df": 1804,
       "match": {
         "type": "field",
         "field": "category",
@@ -36,13 +36,13 @@
         "ai-literacy-construct/systems",
         "ai-literacy-construct/application"
       ],
-      "papers": 1808
+      "papers": 1804
     },
     {
       "term": "Ai Literacy Pedagogy",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1458,
+      "df": 1455,
       "match": {
         "type": "field",
         "field": "category",
@@ -54,13 +54,13 @@
         "ai-literacy-pedagogy/systems",
         "ai-literacy-pedagogy/application"
       ],
-      "papers": 1458
+      "papers": 1455
     },
     {
       "term": "Compliance",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1261,
+      "df": 1256,
       "match": {
         "type": "field",
         "field": "category",
@@ -72,13 +72,13 @@
         "compliance/theory",
         "compliance/systems"
       ],
-      "papers": 1261
+      "papers": 1256
     },
     {
       "term": "Attitudes Trust",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1219,
+      "df": 1216,
       "match": {
         "type": "field",
         "field": "category",
@@ -90,7 +90,7 @@
         "attitudes-trust/application",
         "attitudes-trust/systems"
       ],
-      "papers": 1219
+      "papers": 1216
     },
     {
       "term": "qualitative",
@@ -188,7 +188,7 @@
       "term": "Program Evaluation",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1021,
+      "df": 1019,
       "match": {
         "type": "field",
         "field": "category",
@@ -200,13 +200,13 @@
         "program-evaluation/theory",
         "program-evaluation/systems"
       ],
-      "papers": 1021
+      "papers": 1019
     },
     {
       "term": "Workforce Upskilling",
       "kind": "taxonomy",
       "seed": true,
-      "df": 904,
+      "df": 900,
       "match": {
         "type": "field",
         "field": "category",
@@ -218,13 +218,13 @@
         "workforce-upskilling/systems",
         "workforce-upskilling/theory"
       ],
-      "papers": 904
+      "papers": 900
     },
     {
       "term": "Org Implementation",
       "kind": "taxonomy",
       "seed": true,
-      "df": 885,
+      "df": 883,
       "match": {
         "type": "field",
         "field": "category",
@@ -236,7 +236,7 @@
         "org-implementation/theory",
         "org-implementation/systems"
       ],
-      "papers": 885
+      "papers": 883
     },
     {
       "term": "Teacher Ai Literacy",
@@ -425,7 +425,7 @@
       "term": "Sme Training",
       "kind": "taxonomy",
       "seed": true,
-      "df": 480,
+      "df": 479,
       "match": {
         "type": "field",
         "field": "category",
@@ -437,7 +437,7 @@
         "sme-training/systems",
         "sme-training/theory"
       ],
-      "papers": 480
+      "papers": 479
     },
     {
       "term": "Roi Measurement",

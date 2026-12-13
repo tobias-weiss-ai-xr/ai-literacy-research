@@ -27,7 +27,7 @@
   {
    "id": "ai-literacy-construct",
    "name": "Ai Literacy Construct",
-   "count": 1808,
+   "count": 1804,
    "trajectory": {
     "2019": 2,
     "2021": 4,
@@ -40,19 +40,19 @@
    "momentum": {
     "id": "ai-literacy-construct",
     "name": "Ai Literacy Construct",
-    "total": 1808,
+    "total": 1804,
     "recent": 1228,
     "prior": 372,
     "growth_pct": 230.1,
-    "recent_share": 0.679,
+    "recent_share": 0.681,
     "papers_per_month": 102.3,
-    "score": 298.0
+    "score": 298.2
    }
   },
   {
    "id": "ai-literacy-pedagogy",
    "name": "Ai Literacy Pedagogy",
-   "count": 1458,
+   "count": 1455,
    "trajectory": {
     "2010": 1,
     "2018": 1,
@@ -66,13 +66,13 @@
    "momentum": {
     "id": "ai-literacy-pedagogy",
     "name": "Ai Literacy Pedagogy",
-    "total": 1458,
+    "total": 1455,
     "recent": 973,
     "prior": 300,
     "growth_pct": 224.3,
-    "recent_share": 0.667,
+    "recent_share": 0.669,
     "papers_per_month": 81.1,
-    "score": 291.0
+    "score": 291.2
    }
   },
   {
@@ -105,7 +105,7 @@
   {
    "id": "attitudes-trust",
    "name": "Attitudes Trust",
-   "count": 1219,
+   "count": 1216,
    "trajectory": {
     "2022": 25,
     "2023": 34,
@@ -116,19 +116,19 @@
    "momentum": {
     "id": "attitudes-trust",
     "name": "Attitudes Trust",
-    "total": 1219,
+    "total": 1216,
     "recent": 756,
     "prior": 303,
     "growth_pct": 149.5,
-    "recent_share": 0.62,
+    "recent_share": 0.622,
     "papers_per_month": 63.0,
-    "score": 211.5
+    "score": 211.7
    }
   },
   {
    "id": "compliance",
    "name": "Compliance",
-   "count": 1261,
+   "count": 1256,
    "trajectory": {
     "2013": 1,
     "2018": 1,
@@ -141,13 +141,13 @@
    "momentum": {
     "id": "compliance",
     "name": "Compliance",
-    "total": 1261,
+    "total": 1256,
     "recent": 909,
     "prior": 279,
     "growth_pct": 225.8,
-    "recent_share": 0.721,
+    "recent_share": 0.724,
     "papers_per_month": 75.8,
-    "score": 297.9
+    "score": 298.2
    }
   },
   {
@@ -298,7 +298,7 @@
   {
    "id": "org-implementation",
    "name": "Org Implementation",
-   "count": 885,
+   "count": 883,
    "trajectory": {
     "2021": 1,
     "2022": 4,
@@ -310,13 +310,13 @@
    "momentum": {
     "id": "org-implementation",
     "name": "Org Implementation",
-    "total": 885,
+    "total": 883,
     "recent": 611,
     "prior": 198,
     "growth_pct": 208.6,
-    "recent_share": 0.69,
+    "recent_share": 0.692,
     "papers_per_month": 50.9,
-    "score": 277.6
+    "score": 277.8
    }
   },
   {
@@ -347,7 +347,7 @@
   {
    "id": "program-evaluation",
    "name": "Program Evaluation",
-   "count": 1021,
+   "count": 1019,
    "trajectory": {
     "1984": 1,
     "1991": 1,
@@ -369,13 +369,13 @@
    "momentum": {
     "id": "program-evaluation",
     "name": "Program Evaluation",
-    "total": 1021,
+    "total": 1019,
     "recent": 676,
     "prior": 187,
     "growth_pct": 261.5,
-    "recent_share": 0.662,
+    "recent_share": 0.663,
     "papers_per_month": 56.3,
-    "score": 327.7
+    "score": 327.8
    }
   },
   {
@@ -406,7 +406,7 @@
   {
    "id": "sme-training",
    "name": "Sme Training",
-   "count": 480,
+   "count": 479,
    "trajectory": {
     "2021": 1,
     "2022": 8,
@@ -418,13 +418,13 @@
    "momentum": {
     "id": "sme-training",
     "name": "Sme Training",
-    "total": 480,
+    "total": 479,
     "recent": 217,
     "prior": 184,
     "growth_pct": 17.9,
-    "recent_share": 0.452,
+    "recent_share": 0.453,
     "papers_per_month": 18.1,
-    "score": 63.1
+    "score": 63.2
    }
   },
   {
@@ -477,7 +477,7 @@
   {
    "id": "workforce-upskilling",
    "name": "Workforce Upskilling",
-   "count": 904,
+   "count": 900,
    "trajectory": {
     "2022": 10,
     "2023": 21,
@@ -488,13 +488,13 @@
    "momentum": {
     "id": "workforce-upskilling",
     "name": "Workforce Upskilling",
-    "total": 904,
+    "total": 900,
     "recent": 551,
     "prior": 217,
     "growth_pct": 153.9,
-    "recent_share": 0.61,
+    "recent_share": 0.612,
     "papers_per_month": 45.9,
-    "score": 214.9
+    "score": 215.1
    }
   }
  ],
@@ -502,7 +502,7 @@
   {
    "id": "application",
    "name": "Application",
-   "count": 3196
+   "count": 3190
   },
   {
    "id": "development",
@@ -512,7 +512,7 @@
   {
    "id": "evaluation",
    "name": "Evaluation",
-   "count": 436
+   "count": 435
   },
   {
    "id": "experiment",
@@ -522,17 +522,17 @@
   {
    "id": "mechanism",
    "name": "Mechanism",
-   "count": 1086
+   "count": 1083
   },
   {
    "id": "method",
    "name": "Method",
-   "count": 5674
+   "count": 5671
   },
   {
    "id": "review",
    "name": "Review",
-   "count": 978
+   "count": 971
   },
   {
    "id": "survey",
@@ -547,7 +547,7 @@
   {
    "id": "theory",
    "name": "Theory",
-   "count": 3274
+   "count": 3270
   }
  ],
  "timeline": [
@@ -89686,7 +89686,7 @@
    "keyword": "return",
    "recent": 150,
    "total": 168,
-   "burst_score": 1.48,
+   "burst_score": 1.47,
    "recent_share": 0.0139
   },
   {
@@ -89706,7 +89706,7 @@
   {
    "keyword": "instrument",
    "recent": 549,
-   "total": 625,
+   "total": 624,
    "burst_score": 1.45,
    "recent_share": 0.0509
   },
@@ -89714,22 +89714,15 @@
    "keyword": "dimensions",
    "recent": 826,
    "total": 965,
-   "burst_score": 1.42,
+   "burst_score": 1.41,
    "recent_share": 0.0766
   },
   {
    "keyword": "professional education",
    "recent": 34,
    "total": 40,
-   "burst_score": 1.41,
-   "recent_share": 0.0032
-  },
-  {
-   "keyword": "investment",
-   "recent": 320,
-   "total": 379,
    "burst_score": 1.4,
-   "recent_share": 0.0297
+   "recent_share": 0.0032
   },
   {
    "keyword": "workforce upskilling",
@@ -89739,9 +89732,16 @@
    "recent_share": 0.0026
   },
   {
+   "keyword": "investment",
+   "recent": 320,
+   "total": 379,
+   "burst_score": 1.39,
+   "recent_share": 0.0297
+  },
+  {
    "keyword": "competence",
    "recent": 1251,
-   "total": 1498,
+   "total": 1496,
    "burst_score": 1.38,
    "recent_share": 0.116
   }

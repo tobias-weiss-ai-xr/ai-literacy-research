@@ -1,7 +1,7 @@
 # AI-Literacy Research — Literature Review
 
 **Generated:** 2026-12-13  
-**Corpus:** 17,829 papers across 20 categories
+**Corpus:** 17,805 papers across 20 categories
 
 > Synthesis of the AI-literacy research corpus. Category insights are drawn from title/abstract analysis of the papers themselves.
 
@@ -11,14 +11,14 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | AI Literacy Constructs & Models | 1808 |
-| 2 | AI Literacy Pedagogy | 1458 |
-| 3 | Compliance & AI Act | 1261 |
-| 4 | Attitudes, Trust & Acceptance | 1219 |
+| 1 | AI Literacy Constructs & Models | 1804 |
+| 2 | AI Literacy Pedagogy | 1455 |
+| 3 | Compliance & AI Act | 1256 |
+| 4 | Attitudes, Trust & Acceptance | 1216 |
 | 5 | Learning Design & Curriculum | 1188 |
 
 **Time span:** 1984–2026 (median year 2013)
-**Dominant aspects:** Method (5674), Theory (3274), Application (3196)
+**Dominant aspects:** Method (5671), Theory (3270), Application (3190)
 
 ---
 
@@ -29,21 +29,21 @@ Categories ranked by a momentum score combining recent output density with year-
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Assessment | 1062 | 782 | 191 | +309.4% | 74% | 65.2 |
-| Program Evaluation | 1021 | 676 | 187 | +261.5% | 66% | 56.3 |
-| Ai Literacy Construct | 1808 | 1228 | 372 | +230.1% | 68% | 102.3 |
-| Compliance | 1261 | 909 | 279 | +225.8% | 72% | 75.8 |
-| Ai Literacy Pedagogy | 1458 | 973 | 300 | +224.3% | 67% | 81.1 |
-| Org Implementation | 885 | 611 | 198 | +208.6% | 69% | 50.9 |
+| Program Evaluation | 1019 | 676 | 187 | +261.5% | 66% | 56.3 |
+| Ai Literacy Construct | 1804 | 1228 | 372 | +230.1% | 68% | 102.3 |
+| Compliance | 1256 | 909 | 279 | +225.8% | 72% | 75.8 |
+| Ai Literacy Pedagogy | 1455 | 973 | 300 | +224.3% | 67% | 81.1 |
+| Org Implementation | 883 | 611 | 198 | +208.6% | 69% | 50.9 |
 | Teacher Ai Literacy | 876 | 591 | 211 | +180.1% | 68% | 49.2 |
 | Generative Ai Skills | 1100 | 686 | 249 | +175.5% | 62% | 57.2 |
-| Workforce Upskilling | 904 | 551 | 217 | +153.9% | 61% | 45.9 |
-| Attitudes Trust | 1219 | 756 | 303 | +149.5% | 62% | 63.0 |
+| Workforce Upskilling | 900 | 551 | 217 | +153.9% | 61% | 45.9 |
+| Attitudes Trust | 1216 | 756 | 303 | +149.5% | 62% | 63.0 |
 | Learning Design | 1188 | 696 | 304 | +128.9% | 59% | 58.0 |
 | Adoption Behavior | 758 | 456 | 205 | +122.4% | 60% | 38.0 |
 | Higher Education | 699 | 407 | 225 | +80.9% | 58% | 33.9 |
 | Critical Ai Literacy | 610 | 338 | 203 | +66.5% | 55% | 28.2 |
 | Professional Education | 578 | 250 | 175 | +42.9% | 43% | 20.8 |
-| Sme Training | 480 | 217 | 184 | +17.9% | 45% | 18.1 |
+| Sme Training | 479 | 217 | 184 | +17.9% | 45% | 18.1 |
 | Lifelong Learning | 503 | 220 | 190 | +15.8% | 44% | 18.3 |
 | Roi Measurement | 469 | 166 | 220 | -24.5% | 35% | 13.8 |
 | K12 Education | 369 | 106 | 153 | -30.7% | 29% | 8.8 |
@@ -107,7 +107,7 @@ Top venues by paper count (where present in the metadata):
 
 AI-literacy construct research is consolidating frameworks and taxonomies: definitions, dimensions and stage models (e.g. avoidance versus uncritical reliance as extremes) dominate recent output. A consensus definition is still missing — white space for synthesis.
 
-**Corpus size:** 1808 papers
+**Corpus size:** 1804 papers
 
 **Recent papers:**
 
@@ -121,7 +121,7 @@ AI-literacy construct research is consolidating frameworks and taxonomies: defin
 
 Pedagogy papers test teaching methods for AI literacy across settings; the evidence favors hands-on, task-based and critical-reflection approaches over tool-centric instruction.
 
-**Corpus size:** 1458 papers
+**Corpus size:** 1455 papers
 
 **Recent papers:**
 
@@ -135,7 +135,7 @@ Pedagogy papers test teaching methods for AI literacy across settings; the evide
 
 Compliance research is driven by the EU AI Act, including Article 4 literacy obligations. Papers document regulatory complexity and compliance cost for SMEs — ALaaS as 'practical interpreter' is well positioned against this evidence.
 
-**Corpus size:** 1261 papers
+**Corpus size:** 1256 papers
 
 **Recent papers:**
 
@@ -149,7 +149,7 @@ Compliance research is driven by the EU AI Act, including Article 4 literacy obl
 
 Attitudes and trust research (TAM, self-efficacy, AI anxiety) explains who engages with training and who resists. Expectation recalibration appears as a success factor across adoption studies.
 
-**Corpus size:** 1219 papers
+**Corpus size:** 1216 papers
 
 **Recent papers:**
 
@@ -205,7 +205,7 @@ Assessment research is fast-moving but fragmented: many self-report scales, few 
 
 Program evaluation applies Kirkpatrick-style outcome models to AI training. Few studies reach levels 3–4 (behavior, business results) — the evaluation gap this research program targets.
 
-**Corpus size:** 1021 papers
+**Corpus size:** 1019 papers
 
 **Recent papers:**
 
@@ -219,7 +219,7 @@ Program evaluation applies Kirkpatrick-style outcome models to AI training. Few 
 
 Workforce upskilling papers connect AI training to firm outcomes; panel studies (e.g. German establishment data) show training mediates adoption ROI — the empirical backbone of the ALaaS offer.
 
-**Corpus size:** 904 papers
+**Corpus size:** 900 papers
 
 **Recent papers:**
 
@@ -233,7 +233,7 @@ Workforce upskilling papers connect AI training to firm outcomes; panel studies 
 
 Org implementation research covers change management, readiness and capability building. The evidence stresses organizational factors (management support, processes) over tool access — adoption failures are mostly organizational.
 
-**Corpus size:** 885 papers
+**Corpus size:** 883 papers
 
 **Recent papers:**
 
@@ -345,7 +345,7 @@ Lifelong-learning research frames AI literacy as continuous capability: self-dir
 
 SME training research is dominated by survey studies (TOE/DOI frameworks); barriers rank skills first. Large-scale panel evidence for SME training ROI is scarce — a genuine gap.
 
-**Corpus size:** 480 papers
+**Corpus size:** 479 papers
 
 **Recent papers:**
 

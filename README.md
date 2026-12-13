@@ -14,7 +14,7 @@ organizations and *how to measure* them.
 ## 🎯 Overview
 
 This repository is the evidence base for the AI-literacy research program:
-a corpus of 17,829 papers across 20 AI-literacy disciplines, analyzed with
+a corpus of 17,805 papers across 20 AI-literacy disciplines, analyzed with
 the same taxonomy → momentum → burst → gap pipeline as
 [business-development-research](https://github.com/tobias-weiss-ai-xr/business-development-research)
 and [graph-research](https://github.com/tobias-weiss-ai-xr/graph-research).
@@ -28,7 +28,7 @@ feeding the ALaaS offer, the content site and the learning platform.
 
 | Metric | Value |
 |--------|-------|
-| **Papers Analyzed** | 17,829 |
+| **Papers Analyzed** | 17,805 |
 | **AI-Literacy Disciplines** | 20 |
 | **Time Span** | 1984-2026 |
 | **Research Aspects** | 8 |
@@ -37,10 +37,10 @@ feeding the ALaaS offer, the content site and the learning platform.
 
 ### Top Evidence Areas
 
-1. **AI Literacy Constructs & Models** — 1808 papers
-2. **AI Literacy Pedagogy** — 1458 papers
-3. **Compliance & AI Act** — 1261 papers
-4. **Attitudes, Trust & Acceptance** — 1219 papers
+1. **AI Literacy Constructs & Models** — 1804 papers
+2. **AI Literacy Pedagogy** — 1455 papers
+3. **Compliance & AI Act** — 1256 papers
+4. **Attitudes, Trust & Acceptance** — 1216 papers
 5. **Learning Design & Curriculum** — 1188 papers
 6. **Generative AI Skills** — 1100 papers
 
@@ -50,23 +50,23 @@ feeding the ALaaS offer, the content site and the learning platform.
 
 | Category | Papers |
 |----------|--------|
-| AI Literacy Constructs & Models | 1808 |
-| AI Literacy Pedagogy | 1458 |
+| AI Literacy Constructs & Models | 1804 |
+| AI Literacy Pedagogy | 1455 |
 | Learning Design & Curriculum | 1188 |
 | Assessment & Measurement | 1062 |
-| Workforce Upskilling | 904 |
-| Org Implementation & Change | 885 |
-| SME Training & Adoption | 480 |
-| Compliance & AI Act | 1261 |
+| Workforce Upskilling | 900 |
+| Org Implementation & Change | 883 |
+| SME Training & Adoption | 479 |
+| Compliance & AI Act | 1256 |
 | K-12 Education | 369 |
 | Higher Education | 699 |
 | Professional & Executive Ed | 578 |
 | Teacher AI Literacy | 876 |
 | Critical & Ethical AI Literacy | 610 |
 | Generative AI Skills | 1100 |
-| Attitudes, Trust & Acceptance | 1219 |
+| Attitudes, Trust & Acceptance | 1216 |
 | Adoption Behavior & Engagement | 758 |
-| Program Evaluation & Outcomes | 1021 |
+| Program Evaluation & Outcomes | 1019 |
 | ROI & Business Impact | 469 |
 | Tools, Platforms & AI Tutors | 581 |
 | Lifelong & Self-Directed Learning | 503 |
@@ -75,14 +75,14 @@ feeding the ALaaS offer, the content site and the learning platform.
 
 | Aspect | Papers |
 |--------|--------|
-| Theory | 3274 |
-| Mechanism | 1086 |
-| Method | 5674 |
-| Application | 3196 |
+| Theory | 3270 |
+| Mechanism | 1083 |
+| Method | 5671 |
+| Application | 3190 |
 | Development | 505 |
 | Systems & Technology | 2536 |
-| Evaluation & Benchmarks | 436 |
-| Reviews & Surveys | 978 |
+| Evaluation & Benchmarks | 435 |
+| Reviews & Surveys | 971 |
 
 ---
 
@@ -102,11 +102,11 @@ Ranked by output density × year-over-year growth — the strongest leading indi
 | Category | Total | Last 12m | Growth | 12-m share |
 |----------|------:|---------:|-------:|-----------:|
 | Assessment | 1062 | 782 | +309.4% | 74% |
-| Program Evaluation | 1021 | 676 | +261.5% | 66% |
-| Ai Literacy Construct | 1808 | 1228 | +230.1% | 68% |
-| Compliance | 1261 | 909 | +225.8% | 72% |
-| Ai Literacy Pedagogy | 1458 | 973 | +224.3% | 67% |
-| Org Implementation | 885 | 611 | +208.6% | 69% |
+| Program Evaluation | 1019 | 676 | +261.5% | 66% |
+| Ai Literacy Construct | 1804 | 1228 | +230.1% | 68% |
+| Compliance | 1256 | 909 | +225.8% | 72% |
+| Ai Literacy Pedagogy | 1455 | 973 | +224.3% | 67% |
+| Org Implementation | 883 | 611 | +208.6% | 69% |
 
 ---
 
@@ -219,7 +219,7 @@ a weekly scheduled job opens a PR with newly discovered papers.
 
 ## 🙏 Acknowledgments
 
-This corpus synthesizes 17,829 papers across 1984-2026 to create the
+This corpus synthesizes 17,805 papers across 1984-2026 to create the
 evidence base for the AI-literacy implementation and evaluation research
 program — and ultimately for better AI-literacy programs everywhere.
 

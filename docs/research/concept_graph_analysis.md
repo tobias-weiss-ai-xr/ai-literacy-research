@@ -1,51 +1,51 @@
 # Concept Graph Analysis
 
-**Generated:** 41 nodes, 296 edges, 1 components, 1 communities (modularity -151.281). Edges = co-occurrence.
+**Generated:** 42 nodes, 404 edges, 1 components, 1 communities (modularity -1008.041). Edges = co-occurrence.
 
 ## Top hubs (by PageRank)
 
-- **framework** — PR 0.1943, degree 33, df 1534
-- **survey** — PR 0.0518, degree 30, df 339
-- **qualitative** — PR 0.0451, degree 30, df 270
-- **Generative Ai Skills** — PR 0.0446, degree 15, df 734
-- **dataset** — PR 0.0424, degree 29, df 248
-- **benchmark** — PR 0.0382, degree 27, df 225
-- **systematic review** — PR 0.0380, degree 27, df 280
-- **Ai Literacy Construct** — PR 0.0378, degree 15, df 848
-- **Compliance** — PR 0.0356, degree 13, df 909
-- **case study** — PR 0.0331, degree 29, df 227
-- **Attitudes Trust** — PR 0.0329, degree 14, df 730
-- **quantitative** — PR 0.0298, degree 27, df 138
+- **framework** — PR 0.1833, degree 38, df 3879
+- **qualitative** — PR 0.0788, degree 38, df 1193
+- **survey** — PR 0.0644, degree 37, df 1125
+- **quantitative** — PR 0.0608, degree 36, df 841
+- **Ai Literacy Construct** — PR 0.0499, degree 18, df 1808
+- **systematic review** — PR 0.0407, degree 35, df 715
+- **literature review** — PR 0.0397, degree 36, df 659
+- **Ai Literacy Pedagogy** — PR 0.0335, degree 18, df 1458
+- **Attitudes Trust** — PR 0.0274, degree 16, df 1219
+- **case study** — PR 0.0274, degree 33, df 444
+- **dataset** — PR 0.0266, degree 34, df 402
+- **Generative Ai Skills** — PR 0.0265, degree 18, df 1100
 
 ## Bridge nodes (high betweenness — connect clusters)
 
-- Learning Design
 - framework
 - qualitative
+- survey
+- literature review
+- systematic review
+- quantitative
 - dataset
 - case study
-- literature review
-- survey
-- systematic review
 - benchmark
-- quantitative
+- taxonomy
 
 ## Bridge edges (high edge-betweenness)
 
-- Learning Design ↔ open access (weight 2, EB 36.0)
-- Learning Design ↔ grounded theory (weight 2, EB 18.7008)
-- Ai Literacy Construct ↔ grounded theory (weight 2, EB 17.5849)
-- Generative Ai Skills ↔ research gap (weight 2, EB 13.8637)
-- Attitudes Trust ↔ research gap (weight 2, EB 12.5619)
-- Lifelong Learning ↔ research gap (weight 2, EB 10.0808)
-- framework ↔ K12 Education (weight 22, EB 7.7667)
-- Learning Design ↔ literature review (weight 5, EB 7.6574)
-- framework ↔ reproducibility (weight 10, EB 7.3992)
-- framework ↔ Learning Design (weight 97, EB 7.1785)
+- framework ↔ grounded theory (weight 8, EB 9.7298)
+- qualitative ↔ grounded theory (weight 5, EB 9.7298)
+- framework ↔ open access (weight 7, EB 5.5456)
+- qualitative ↔ open access (weight 2, EB 5.5456)
+- framework ↔ K12 Education (weight 29, EB 5.3548)
+- qualitative ↔ K12 Education (weight 9, EB 5.3548)
+- survey ↔ open access (weight 2, EB 5.3456)
+- literature review ↔ open access (weight 2, EB 5.2206)
+- systematic review ↔ open access (weight 3, EB 5.0917)
+- survey ↔ K12 Education (weight 9, EB 4.8548)
 
 ## Communities (clusters of related concepts)
 
-### Cluster 1 (37 concepts)
+### Cluster 1 (39 concepts)
 
 Adoption Behavior, Ai Literacy Construct, Ai Literacy Pedagogy, Assessment, Attitudes Trust, Compliance, Critical Ai Literacy, Generative Ai Skills, Higher Education, K12 Education, Learning Design, Lifelong Learning
 

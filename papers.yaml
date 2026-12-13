@@ -105420,7 +105420,7 @@ papers:
   - Akash Ghosh
   abstract: 'Language Models (LMs) are primarily evaluated on globally popular sports,
     often overlooking regional and indigenous sporting traditions. To address this
-    gap, we introduce \textit{CultSportQA}, a benchmark designed to assess LMs'' understanding
+    gap, we introduce CultSportQA, a benchmark designed to assess LMs'' understanding
     of traditional sports across 60 countries and 6 continents, encompassing four
     distinct cultural categories. The dataset features 33,000 multiple-choice questions
     (MCQs) across text and image modalities, each of which is categorized into three
@@ -105428,8 +105428,8 @@ papers:
     we employ zero-shot, few-shot, and chain-of-thought (CoT) prompting across a diverse
     set of Large Language Models (LLMs), Small Language Models (SLMs), and Multimodal
     Large Language Models (MLMs). By providing a comprehensive multilingual and multicultural
-    sports benchmark, \textit{CultSportQA} establishes a new standard for assessing
-    AI''s ability to understand and reason about traditional sports.'
+    sports benchmark, CultSportQA establishes a new standard for assessing AI''s ability
+    to understand and reason about traditional sports.'
 - title: 'MoCo: A One-Stop Shop for Model Collaboration Research'
   date: 2026-01
   url: https://arxiv.org/abs/2601.21257
@@ -202811,12 +202811,12 @@ papers:
     and Google Colab, using a pre-trained VGG16 model to classify four morphologically
     similar plant species. Conceptual understanding was assessed using a 15-item test
     and analysed through paired samples t-tests and Wilcoxon signed-rank tests. Results
-    indicated a statistically significant improvement in post-test scores ($\mathbf{p}\lt.001,
-    \mathbf{d}=0.92$), with students demonstrating enhanced comprehension of AI-related
-    tools and techniques. The findings suggest that even shortduration workshops,
-    when grounded in culturally relevant content and authentic coding practice, can
-    effectively foster AI literacy in secondary education. Implications and limitations
-    for curriculum design and further research are discussed.
+    indicated a statistically significant improvement in post-test scores (p\lt.001,
+    d=0.92), with students demonstrating enhanced comprehension of AI-related tools
+    and techniques. The findings suggest that even shortduration workshops, when grounded
+    in culturally relevant content and authentic coding practice, can effectively
+    foster AI literacy in secondary education. Implications and limitations for curriculum
+    design and further research are discussed.
   venue: ''
 - title: 'The Educational Effects of Generative AI in University Programming Courses:
     Focusing on AI Literacy Enhancement and Changes in the Perceived AI Literacy Gap'
@@ -206817,7 +206817,7 @@ papers:
 - title: 'AI Security Literacy: Ecosystem-based Competency Framework and K-12 Learning
     Platform'
   date: 2026-10
-  url: https://arxiv.org/abs/2610.28859v1
+  url: https://arxiv.org/abs/2610.28859
   category: ai-literacy-construct
   subcategory: theory
   authors:
@@ -216659,8 +216659,8 @@ papers:
     Asia, and Africa. The framework achieves a 40% increase in qualified cybersecurity
     professionals, reduces hiring timelines by 35%, and enhances workforce diversity
     by 25%. Key findings highlight its scalability across small-tolarge enterprises,
-    affordability ($5,000–$20,000 per program), and alignment with standards like
-    NIST NICE and ISO 27001. Challenges include funding constraints, regional disparities,
+    affordability (5,000–20,000 per program), and alignment with standards like NIST
+    NICE and ISO 27001. Challenges include funding constraints, regional disparities,
     and resistance to upskilling, while opportunities involve AI-driven skill assessments,
     blockchain for credentialing, and public-private partnerships. The study contributes
     to cybersecurity and workforce development literature by offering a scalable,
@@ -219869,10 +219869,10 @@ papers:
   authors:
   - D. RAKESH .
   abstract: The use of artificial intelligence (AI) in healthcare systems is rapidly
-    increasing in India, with the market estimated to grow from $0.83 billion in 2023
-    to $17.75 billion by 2032. Employee satisfaction remains a major concern that
-    relevant studies in the healthcare sector have yet to address. This article explores
-    how AI integration is affecting employee satisfaction in India’s healthcare industry.
+    increasing in India, with the market estimated to grow from 0.83 billion in 2023
+    to 17.75 billion by 2032. Employee satisfaction remains a major concern that relevant
+    studies in the healthcare sector have yet to address. This article explores how
+    AI integration is affecting employee satisfaction in India’s healthcare industry.
     The healthcare industry faces a 60% shortage of digital skills; 47% of Indian
     healthcare workers are not digitally literate, and only 34% of organizations are
     advancing toward piloting AI projects, despite 86% having adopted AI. Implementation
@@ -223069,7 +223069,7 @@ papers:
     together with breakthroughs in genomics and the power of medical informatics,
     has enabled earlier and more precise diagnosis as well as more personalized therapeutic
     strategies. A clear indicator of this expansion is the global digital health market,
-    which was valued at $197 billion in 2025, and is projected to reach $258.25 billion
+    which was valued at 197 billion in 2025, and is projected to reach 258.25 billion
     by 2029, reflecting a robust compound annual growth rate of 6.88% (1). Likewise,
     investment in research and development in this field is growing steadily. Besides
     pharmaceutical improvements, emerging technologies, such as telemedicine, artificial
@@ -230514,7 +230514,7 @@ papers:
     learning pathways, automating tasks, and creating interactive technologies that
     expand access. Recent reports show that 87% of schools worldwide have adopted
     AI tools in some form, while the AI-in-education market is projected to grow from
-    $5.88 billion in 2024 to $32.3 billion by 2030. The aim of this paper is to critically
+    5.88 billion in 2024 to 32.3 billion by 2030. The aim of this paper is to critically
     examine the ethical and pedagogical implications of AI-generated feedback in university
     assessment and to identify principles that support its responsible and effective
     use. The paper employed an integrative narrative review approach. Findings show
@@ -238752,38 +238752,38 @@ papers:
     factors. It proposes that effective cyber resilience requires more than awareness
     of cyber threats; individuals must convert knowledge into secure digital practices.
     The research establishes a relationship between: Awareness→Responsible Behaviour→Risk
-    Reduction→Cyber Resilience\text{Awareness} \rightarrow \text{Responsible Behaviour}
-    \rightarrow \text{Risk Reduction} \rightarrow \text{Cyber Resilience} The proposed
-    framework is applicable to students, faculty, employees, organizations and citizens.
-    3. ALTERNATIVE TITLE – II Beyond Cyber Awareness: Building a Culture of Digital
-    Responsibility and Cybersecurity Resilience Subtitle A Preventive Framework for
-    Phishing, Social Engineering, Data Theft and Digital Fraud Detailed Description
-    This paper moves beyond conventional awareness campaigns and focuses on creating
-    a sustainable cybersecurity culture. Awareness alone does not guarantee secure
-    behaviour. Users must be trained to identify suspicious communication, verify
-    digital identities, protect credentials, minimize information sharing and report
-    incidents promptly. The study proposes a preventive cybersecurity model based
-    on: Recognize → Verify → Protect → Detect → Report → Recover This approach can
-    help institutions move from reactive cybersecurity to proactive cyber-risk management.
-    4. ALTERNATIVE TITLE – III Human-Centric Cybersecurity in the Digital Era: From
-    Phishing Awareness to Responsible Digital Behaviour Subtitle Understanding the
-    Human Factor in Cyber Threat Prevention and Digital Risk Management Detailed Description
-    This research emphasizes the human element of cybersecurity. Many cyberattacks
-    exploit trust, urgency, fear, curiosity or lack of awareness rather than relying
-    exclusively on sophisticated technical vulnerabilities. The study therefore investigates
-    how human decision-making influences cybersecurity outcomes. It proposes that
-    cybersecurity education should incorporate behavioural awareness alongside technical
-    knowledge. The framework emphasizes: Critical thinking Identity verification Password
-    security Multifactor authentication Privacy protection Safe browsing Responsible
-    information sharing Incident reporting 5. ALTERNATIVE TITLE – IV Digital Safety
-    in a Connected Society: A Framework for Cyber Hygiene, Privacy Protection and
-    Online Fraud Prevention Subtitle Strengthening Individual and Institutional Cybersecurity
-    Through Preventive Digital Practices Detailed Description The increasing dependence
-    on smartphones, online banking, digital payments, cloud services, social media
-    and e-governance has created a highly interconnected digital society. This connectivity
-    provides significant benefits but also increases the potential impact of cyber
-    incidents. This research develops a practical framework for digital safety based
-    on everyday cyber-hygiene practices. It addresses the importance of secure authentication,
+    Reduction→Cyber ResilienceAwareness \rightarrow Responsible Behaviour \rightarrow
+    Risk Reduction \rightarrow Cyber Resilience The proposed framework is applicable
+    to students, faculty, employees, organizations and citizens. 3. ALTERNATIVE TITLE
+    – II Beyond Cyber Awareness: Building a Culture of Digital Responsibility and
+    Cybersecurity Resilience Subtitle A Preventive Framework for Phishing, Social
+    Engineering, Data Theft and Digital Fraud Detailed Description This paper moves
+    beyond conventional awareness campaigns and focuses on creating a sustainable
+    cybersecurity culture. Awareness alone does not guarantee secure behaviour. Users
+    must be trained to identify suspicious communication, verify digital identities,
+    protect credentials, minimize information sharing and report incidents promptly.
+    The study proposes a preventive cybersecurity model based on: Recognize → Verify
+    → Protect → Detect → Report → Recover This approach can help institutions move
+    from reactive cybersecurity to proactive cyber-risk management. 4. ALTERNATIVE
+    TITLE – III Human-Centric Cybersecurity in the Digital Era: From Phishing Awareness
+    to Responsible Digital Behaviour Subtitle Understanding the Human Factor in Cyber
+    Threat Prevention and Digital Risk Management Detailed Description This research
+    emphasizes the human element of cybersecurity. Many cyberattacks exploit trust,
+    urgency, fear, curiosity or lack of awareness rather than relying exclusively
+    on sophisticated technical vulnerabilities. The study therefore investigates how
+    human decision-making influences cybersecurity outcomes. It proposes that cybersecurity
+    education should incorporate behavioural awareness alongside technical knowledge.
+    The framework emphasizes: Critical thinking Identity verification Password security
+    Multifactor authentication Privacy protection Safe browsing Responsible information
+    sharing Incident reporting 5. ALTERNATIVE TITLE – IV Digital Safety in a Connected
+    Society: A Framework for Cyber Hygiene, Privacy Protection and Online Fraud Prevention
+    Subtitle Strengthening Individual and Institutional Cybersecurity Through Preventive
+    Digital Practices Detailed Description The increasing dependence on smartphones,
+    online banking, digital payments, cloud services, social media and e-governance
+    has created a highly interconnected digital society. This connectivity provides
+    significant benefits but also increases the potential impact of cyber incidents.
+    This research develops a practical framework for digital safety based on everyday
+    cyber-hygiene practices. It addresses the importance of secure authentication,
     software updates, data minimization, backup systems, suspicious-link detection
     and timely incident reporting. 6. ALTERNATIVE TITLE – V Phishing, Data Theft and
     Online Fraud: A Comprehensive Cyber Resilience Framework for Individuals and Institutions
@@ -238792,59 +238792,58 @@ papers:
     highlighted in the source material. The research systematically examines the mechanisms
     through which phishing and social engineering can lead to credential theft, financial
     fraud and unauthorized access. The proposed framework divides cybersecurity into
-    three stages: Prevention Awareness+Authentication+Verification\text{Awareness}+\text{Authentication}+\text{Verification}
-    Detection Monitoring+Threat Recognition\text{Monitoring}+\text{Threat Recognition}
-    Response Reporting+Containment+Recovery\text{Reporting}+\text{Containment}+\text{Recovery}
-    This makes the framework particularly suitable for institutional cybersecurity
-    programmes. 7. ALTERNATIVE TITLE – VI Digital Responsibility as the Next Frontier
-    of Cybersecurity: A Framework for Human-Centred Cyber Resilience Subtitle Bridging
-    the Gap Between Cybersecurity Awareness and Secure Digital Behaviour Detailed
-    Description The central research gap addressed by this paper is the difference
-    between knowing about cybersecurity and practicing cybersecurity. The study proposes:
-    Cyber Awareness+Cyber Behaviour=Digital Responsibility\boxed{ \text{Cyber Awareness}+\text{Cyber
-    Behaviour} = \text{Digital Responsibility} } Digital responsibility is therefore
-    defined as the consistent application of safe, ethical and informed practices
-    while interacting with digital systems. The research can be particularly valuable
-    for educational institutions because students and young digital users represent
-    an important population for developing long-term cyber-safe behaviour. 8. ALTERNATIVE
-    TITLE – VII Cyber Hygiene and Digital Literacy for a Safer Digital Society: An
-    Integrated Framework for Cyber Risk Reduction Subtitle Promoting Secure Authentication,
-    Privacy, Phishing Awareness and Responsible Technology Use Detailed Description
-    This study investigates the role of cyber hygiene and digital literacy in reducing
-    everyday cybersecurity risks. It proposes that simple preventive practices, when
-    consistently applied across large populations, can significantly strengthen overall
-    cyber resilience. The research focuses on: Strong passwords Multifactor authentication
-    Software updates Secure networks Privacy protection Data minimization Phishing
-    recognition Safe digital payments Incident reporting 9. ALTERNATIVE TITLE – VIII
-    From Digital Vulnerability to Cyber Resilience: A Strategic Framework for Preventing
-    Online Fraud and Data Breaches Subtitle Integrating Technology, Human Behaviour,
-    Governance and Incident Response Detailed Description This research examines how
-    digital vulnerability can be reduced through a layered cybersecurity architecture.
-    The proposed model is: Digital Vulnerability→Risk Identification→Prevention→Detection→Response→Resilience\text{Digital
-    Vulnerability} \rightarrow \text{Risk Identification} \rightarrow \text{Prevention}
-    \rightarrow \text{Detection} \rightarrow \text{Response} \rightarrow \text{Resilience}
-    The study recognizes cybersecurity as a continuous process rather than a one-time
-    technical intervention. 10. ALTERNATIVE TITLE – IX Strengthening Cybersecurity
-    Through Digital Responsibility: An Integrated Model for Phishing, Privacy and
-    Data Protection Subtitle Developing Safer Digital Behaviour Among Individuals,
-    Students and Organizations Detailed Description This paper focuses particularly
-    on the educational and behavioural dimensions of cybersecurity. It proposes integrating
-    cyber education into formal educational programmes and organizational training.
-    The study argues that students and employees should not merely be taught what
-    cyber threats are; they should be trained to respond appropriately when confronted
+    three stages: Prevention Awareness+Authentication+VerificationAwareness+Authentication+Verification
+    Detection Monitoring+Threat RecognitionMonitoring+Threat Recognition Response
+    Reporting+Containment+RecoveryReporting+Containment+Recovery This makes the framework
+    particularly suitable for institutional cybersecurity programmes. 7. ALTERNATIVE
+    TITLE – VI Digital Responsibility as the Next Frontier of Cybersecurity: A Framework
+    for Human-Centred Cyber Resilience Subtitle Bridging the Gap Between Cybersecurity
+    Awareness and Secure Digital Behaviour Detailed Description The central research
+    gap addressed by this paper is the difference between knowing about cybersecurity
+    and practicing cybersecurity. The study proposes: Cyber Awareness+Cyber Behaviour=Digital
+    Responsibility\boxed{ Cyber Awareness+Cyber Behaviour = Digital Responsibility
+    } Digital responsibility is therefore defined as the consistent application of
+    safe, ethical and informed practices while interacting with digital systems. The
+    research can be particularly valuable for educational institutions because students
+    and young digital users represent an important population for developing long-term
+    cyber-safe behaviour. 8. ALTERNATIVE TITLE – VII Cyber Hygiene and Digital Literacy
+    for a Safer Digital Society: An Integrated Framework for Cyber Risk Reduction
+    Subtitle Promoting Secure Authentication, Privacy, Phishing Awareness and Responsible
+    Technology Use Detailed Description This study investigates the role of cyber
+    hygiene and digital literacy in reducing everyday cybersecurity risks. It proposes
+    that simple preventive practices, when consistently applied across large populations,
+    can significantly strengthen overall cyber resilience. The research focuses on:
+    Strong passwords Multifactor authentication Software updates Secure networks Privacy
+    protection Data minimization Phishing recognition Safe digital payments Incident
+    reporting 9. ALTERNATIVE TITLE – VIII From Digital Vulnerability to Cyber Resilience:
+    A Strategic Framework for Preventing Online Fraud and Data Breaches Subtitle Integrating
+    Technology, Human Behaviour, Governance and Incident Response Detailed Description
+    This research examines how digital vulnerability can be reduced through a layered
+    cybersecurity architecture. The proposed model is: Digital Vulnerability→Risk
+    Identification→Prevention→Detection→Response→ResilienceDigital Vulnerability \rightarrow
+    Risk Identification \rightarrow Prevention \rightarrow Detection \rightarrow Response
+    \rightarrow Resilience The study recognizes cybersecurity as a continuous process
+    rather than a one-time technical intervention. 10. ALTERNATIVE TITLE – IX Strengthening
+    Cybersecurity Through Digital Responsibility: An Integrated Model for Phishing,
+    Privacy and Data Protection Subtitle Developing Safer Digital Behaviour Among
+    Individuals, Students and Organizations Detailed Description This paper focuses
+    particularly on the educational and behavioural dimensions of cybersecurity. It
+    proposes integrating cyber education into formal educational programmes and organizational
+    training. The study argues that students and employees should not merely be taught
+    what cyber threats are; they should be trained to respond appropriately when confronted
     with suspicious digital situations. 11. ALTERNATIVE TITLE – X Towards a Cyber-Resilient
     Digital Society: Integrating Cyber Awareness, Secure Behaviour and Institutional
     Preparedness Subtitle A Comprehensive Framework for Managing Phishing, Social
     Engineering, Data Theft and Digital Fraud Detailed Description This broader title
     positions the research at the societal level. It recognizes that digital security
     is a collective responsibility involving: Individuals+Educational Institutions+Organizations+Technology
-    Providers+Government\boxed{ \text{Individuals} + \text{Educational Institutions}
-    + \text{Organizations} + \text{Technology Providers} + \text{Government} } The
-    research proposes coordinated cybersecurity education, technical protection, institutional
-    governance and incident-response mechanisms. 12. BEST COMBINED TITLE FOR A SCOPUS-STYLE
-    PAPER I recommend this as the strongest academic version: Cyber Awareness, Digital
-    Responsibility and Cyber Resilience: A Multidimensional Framework for Preventing
-    Phishing, Data Theft and Online Fraud Subtitle Integrating H'
+    Providers+Government\boxed{ Individuals + Educational Institutions + Organizations
+    + Technology Providers + Government } The research proposes coordinated cybersecurity
+    education, technical protection, institutional governance and incident-response
+    mechanisms. 12. BEST COMBINED TITLE FOR A SCOPUS-STYLE PAPER I recommend this
+    as the strongest academic version: Cyber Awareness, Digital Responsibility and
+    Cyber Resilience: A Multidimensional Framework for Preventing Phishing, Data Theft
+    and Online Fraud Subtitle Integrating H'
   venue: Zenodo (CERN European Organization for Nuclear Research)
 - title: Empowering Faculty, Advancing Academic Excellence
   date: 2026-10
@@ -239196,47 +239195,45 @@ papers:
     vulnerabilities by enforcing invariant mathematical constraints at the agent runtime
     level, formalizing agent decision-making within explicit utility maximization
     frameworks and validating cohort distributions against empirical references via
-    Jensen-Shannon Divergence ($D_{\text{JS}}$). --- ## 2. Mathematical & Methodological
-    Foundations ### 2.1 McFadden''s Random Utility Model (RUM) & Choice Probability
-    Individual agent deliberation is governed by the Random Utility Model: $$U_{i,
-    j} = V(x_j; \theta_i) - \beta_{p, i} \cdot \left(\frac{p_j}{I_i / 12}\right)^{\frac{1}{\alpha_i}}
-    + \epsilon_{i, j}$$ where: * $V(x_j; \theta_i)$ represents the deterministic valuation
-    of product attribute vector $x_j$ conditioned on the agent''s psychometric vector
-    $\theta_i$ (OCEAN traits and Schwartz personal values). * $\beta_{p, i}$ represents
-    price sensitivity, scaled non-linearly by monthly disposable income $I_i / 12$
-    and risk aversion parameter $\alpha_i$. * $\epsilon_{i, j} \sim \text{Gumbel}(0,
-    1)$ represents independent identically distributed stochastic unobserved utility
-    shocks. Integrating the Gumbel distribution yields the classic Multinomial Logit
-    (Softmax) choice probability for alternative $j$ in choice set $\mathcal{C}_k$:
-    $$P(y_{i,k} = j \mid \mathcal{C}_k) = \frac{\exp(V_{i,j})}{\sum_{m \in \mathcal{C}_k}
-    \exp(V_{i,m})}$$ ### 2.2 Multivariate Gaussian Copula Synthesis To ensure authentic
-    joint dependencies between continuous income, age, education, and five-factor
-    psychometrics without assuming multivariate normality, PersonaUsai employs a Gaussian
-    Copula formulation: $$C(u_1, \dots, u_d; \mathbf{\Sigma}) = \Phi_{\mathbf{\Sigma}}\left(\Phi^{-1}(u_1),
-    \dots, \Phi^{-1}(u_d)\right)$$ where $\Phi_{\mathbf{\Sigma}}$ is the joint cumulative
-    distribution function of a zero-mean multivariate Gaussian distribution with positive
-    semi-definite correlation matrix $\mathbf{\Sigma} = \mathbf{L}\mathbf{L}^T$ (Cholesky
-    factorization), and $\Phi^{-1}$ is the standard normal quantile function. ###
-    2.3 Anti-Sycophancy Simplex Invariant To eliminate sycophantic appraisal, resource
-    prioritization tasks enforce a strict zero-sum simplex invariant: $$\sum_{k=1}^K
-    c_k = B \quad \text{such that} \quad c_k \ge 0, \; \forall k \in \{1, \dots, K\}$$
-    This forces agents to allocate constrained cognitive or financial currency over
-    candidate features, rendering unconstrained qualitative flattery impossible. ###
-    2.4 Normalized Jensen-Shannon Divergence ($D_{\text{JS}}$) & Mode Collapse Detection
-    Synthetic cohort diversity is continuously evaluated against theoretical or empirical
-    baseline distributions $P_{\text{ref}}$: $$D_{\text{JS}}(P \parallel Q) = \frac{1}{2}
-    D_{\text{KL}}(P \parallel M) + \frac{1}{2} D_{\text{KL}}(Q \parallel M), \quad
-    M = \frac{1}{2}(P + Q)$$ Cohort generation automatically flags mode collapse if
-    $D_{\text{JS}} > \tau_{\text{collapse}}$ or when the intra-cohort entropy $H(P_{\text{syn}})
-    \to 0$. ### 2.5 Van Westendorp Price Sensitivity Meter (PSM) Pricing curves are
-    modeled by capturing four subjective price thresholds per agent: $$P_{\text{too\_cheap}}
-    \le P_{\text{cheap}} \le P_{\text{expensive}} \le P_{\text{too\_expensive}}$$
-    Cumulative empirical distribution function intersections rigorously determine:
-    * **Point of Marginal Cheapness (PMC):** Intersection of *Too Cheap* and *Expensive*.
-    * **Optimal Price Point (OPP):** Intersection of *Too Cheap* and *Too Expensive*.
+    Jensen-Shannon Divergence (D_{JS}). --- ## 2. Mathematical & Methodological Foundations
+    ### 2.1 McFadden''s Random Utility Model (RUM) & Choice Probability Individual
+    agent deliberation is governed by the Random Utility Model: U_{i, j} = V(x_j;
+    \theta_i) - \beta_{p, i} \cdot \left(\frac{p_j}{I_i / 12}\right)^{\frac{1}{\alpha_i}}
+    + \epsilon_{i, j} where: * V(x_j; \theta_i) represents the deterministic valuation
+    of product attribute vector x_j conditioned on the agent''s psychometric vector
+    \theta_i (OCEAN traits and Schwartz personal values). * \beta_{p, i} represents
+    price sensitivity, scaled non-linearly by monthly disposable income I_i / 12 and
+    risk aversion parameter \alpha_i. * \epsilon_{i, j} \sim Gumbel(0, 1) represents
+    independent identically distributed stochastic unobserved utility shocks. Integrating
+    the Gumbel distribution yields the classic Multinomial Logit (Softmax) choice
+    probability for alternative j in choice set \mathcal{C}_k: P(y_{i,k} = j \mid
+    \mathcal{C}_k) = \frac{\exp(V_{i,j})}{\sum_{m \in \mathcal{C}_k} \exp(V_{i,m})}
+    ### 2.2 Multivariate Gaussian Copula Synthesis To ensure authentic joint dependencies
+    between continuous income, age, education, and five-factor psychometrics without
+    assuming multivariate normality, PersonaUsai employs a Gaussian Copula formulation:
+    C(u_1, \dots, u_d; \Sigma) = \Phi_{\Sigma}\left(\Phi^{-1}(u_1), \dots, \Phi^{-1}(u_d)\right)
+    where \Phi_{\Sigma} is the joint cumulative distribution function of a zero-mean
+    multivariate Gaussian distribution with positive semi-definite correlation matrix
+    \Sigma = LL^T (Cholesky factorization), and \Phi^{-1} is the standard normal quantile
+    function. ### 2.3 Anti-Sycophancy Simplex Invariant To eliminate sycophantic appraisal,
+    resource prioritization tasks enforce a strict zero-sum simplex invariant: \sum_{k=1}^K
+    c_k = B \quad such that \quad c_k \ge 0, \; \forall k \in \{1, \dots, K\} This
+    forces agents to allocate constrained cognitive or financial currency over candidate
+    features, rendering unconstrained qualitative flattery impossible. ### 2.4 Normalized
+    Jensen-Shannon Divergence (D_{JS}) & Mode Collapse Detection Synthetic cohort
+    diversity is continuously evaluated against theoretical or empirical baseline
+    distributions P_{ref}: D_{JS}(P \parallel Q) = \frac{1}{2} D_{KL}(P \parallel
+    M) + \frac{1}{2} D_{KL}(Q \parallel M), \quad M = \frac{1}{2}(P + Q) Cohort generation
+    automatically flags mode collapse if D_{JS} > \tau_{collapse} or when the intra-cohort
+    entropy H(P_{syn}) \to 0. ### 2.5 Van Westendorp Price Sensitivity Meter (PSM)
+    Pricing curves are modeled by capturing four subjective price thresholds per agent:
+    P_{too\_cheap} \le P_{cheap} \le P_{expensive} \le P_{too\_expensive} Cumulative
+    empirical distribution function intersections rigorously determine: * **Point
+    of Marginal Cheapness (PMC):** Intersection of *Too Cheap* and *Expensive*. *
+    **Optimal Price Point (OPP):** Intersection of *Too Cheap* and *Too Expensive*.
     * **Indifference Price Point (IPP):** Intersection of *Cheap* and *Expensive*.
     * **Point of Marginal Expensiveness (PME):** Intersection of *Cheap* and *Too
-    Expensive*. * **Acceptable Price Range (APR):** $[PMC, PME]$. --- ## 3. Architecture
+    Expensive*. * **Acceptable Price Range (APR):** [PMC, PME]. --- ## 3. Architecture
     & Modular Subsystems ``` ┌──────────────────────────────────────────────────────────────────────────┐
     │ PERSONAUSAI ARCHITECTURE │ └──────────────────────────────────────────────────────────────────────────┘
     │ ┌─────────────────────────────┼─────────────────────────────┐ ▼ ▼ ▼ ┌──────────────┐
@@ -239816,19 +239813,19 @@ papers:
     Technology, Arts, Commerce, and Social Sciences. This empirical study investigates
     how student digital literacy levels directly impact the ethical adoption and critical
     utilization of AI technologies within a regional university setting. Based on
-    primary data collected from $N=380$ participants across various campus departments
+    primary data collected from N=380 participants across various campus departments
     and affiliated institutions under SGBAU, this paper evaluates student awareness
     of core ethical dimensions: algorithmic bias, data privacy, academic integrity,
     and therigorous verification of AI-generated content. The findings reveal a statistically
     significant gap between functional digital proficiency and ethical comprehension
-    ($Mean\ \text{difference} = 1.4\ \text{to}\ 1.7\ \text{across cohorts}$), highlighting
-    a persistent and widespread "convenience versus conscience" dilemma ($r = 0.22,
-    p < 0.05$). Additionally, the research highlights distinct departmental behavioral
-    variances, data hygiene blind spots, and the structural absence of standardized
-    institutional frameworks, supported by comprehensive visual metrics and dashboard
-    analytics. Finally, the paper proposes a multi-tiered structural roadmap designed
-    for regional universities to establish ethical AI guidelines without restricting
-    technological adoption or dampening student innovation.'
+    (Mean\ difference = 1.4\ to\ 1.7\ across cohorts), highlighting a persistent and
+    widespread "convenience versus conscience" dilemma (r = 0.22, p < 0.05). Additionally,
+    the research highlights distinct departmental behavioral variances, data hygiene
+    blind spots, and the structural absence of standardized institutional frameworks,
+    supported by comprehensive visual metrics and dashboard analytics. Finally, the
+    paper proposes a multi-tiered structural roadmap designed for regional universities
+    to establish ethical AI guidelines without restricting technological adoption
+    or dampening student innovation.'
   venue: Zenodo (CERN European Organization for Nuclear Research)
 - title: 'The Sustainability of AI Literacy: The Environmental Cost of Embracing Generative
     AI in Higher Education'
@@ -255683,7 +255680,7 @@ papers:
   - Meinhaj Hussain
   abstract: 'AI is now cheap for companies. Ramp''s AI Index, which tracks card and
     bill-pay spending at more than 70,000 US businesses, shows the median adopter
-    spends $11.95 per employee a month on AI, while the top 1% spend more than $7,400
+    spends 11.95 per employee a month on AI, while the top 1% spend more than 7,400
     (Ramp, 2025). Against an average fullyloaded employee cost of about $8,500 a month,
     AI pays for itself if it makes a worker 0.15% more productive—about three extra
     productive minutes a week (Palihapitiya, 2025). The production evidence is strong:
@@ -262269,9 +262266,9 @@ papers:
     knowledge required to draft meaningful legislation, or even to establish legal
     guardrails, far exceeds the competencies represented within the three branches
     of government. Indeed, the government''s concerns about AI appear to be limited
-    to economic impacts, and the promise of adding over $10T to America''s economy
+    to economic impacts, and the promise of adding over 10T to America''s economy
     with nearly 4% year-over-year GDP growth over the next four years., That translates
-    to a 30% jump in today’s GDP estimate ($32.3T) driven by a national economy with
+    to a 30% jump in today’s GDP estimate (32.3T) driven by a national economy with
     markets running about twice as hot as their current historic highs. Political
     leaders and economists view these projections as justifications for the risk that
     AI poses, despite dire warnings from industry stakeholders. Despite corporate
@@ -268300,30 +268297,30 @@ papers:
     roles and identity, raising the question of whether perceived usefulness and ease
     of use alone are sufficient to predict adoption intentions in this context. Following
     PRISMA guidelines, this study conducts a systematic review of 38 empirical studies
-    ( $$N = 15{,}919$$ teachers across 19 countries) on teachers’ AI adoption, together
+    ( N = 15{,}919 teachers across 19 countries) on teachers’ AI adoption, together
     with a meta-analysis of the subset reporting extractable bivariate correlations.
     A random-effects model (DerSimonian–Laird) is used to estimate the associations
-    among PEOU, PU, and BI across $$k = 24$$ studies ( $$N = 11{,}768$$ ), while the
-    full corpus is synthesised to identify contextual conditions shaping these relationships.
-    Pooled correlations are positive and moderate to strong (PEOU–PU: $$r = 0.532$$
-    , 95% CI [0.410, 0.636]; PEOU–BI: $$r = 0.536$$ , 95% CI [0.435, 0.623]; PU–BI:
-    $$r = 0.619$$ , 95% CI [0.511, 0.708]), and are robust to alternative variance
-    estimators and to the inclusion of UTAUT studies under a construct-equivalence
-    ruling. Heterogeneity is very high ( $$I^2 = 97.9\%$$ – $$98.6\%$$ ) and prediction
-    intervals span from negative to near-unity values, indicating that these associations
-    hold directionally but vary considerably across contexts in ways the core model
-    does not represent. Egger’s regression indicates funnel asymmetry on all three
-    associations; leave-one-out diagnostics attribute this asymmetry entirely to a
-    single large-sample, low-effect study, and the asymmetry is not interpretable
-    as evidence of publication bias under heterogeneity of this magnitude. The qualitative
-    synthesis identifies five dimensions associated with variation in these relationships:
-    AI literacy and trust as preconditions for usefulness judgments; a shift from
-    functional to identity-based acceptance shaped by pedagogical beliefs and institutional
-    norms; the role of sociocultural and institutional context; tool-specific adoption
-    logics; and ethical risk calibration as a values-based gate on adoption decisions.
-    These findings suggest that predicting teacher AI adoption intentions may require
-    variables beyond the TAM core, and motivate the development of extended frameworks
-    designed for the sociotechnical complexity of AI in education.'
+    among PEOU, PU, and BI across k = 24 studies ( N = 11{,}768 ), while the full
+    corpus is synthesised to identify contextual conditions shaping these relationships.
+    Pooled correlations are positive and moderate to strong (PEOU–PU: r = 0.532 ,
+    95% CI [0.410, 0.636]; PEOU–BI: r = 0.536 , 95% CI [0.435, 0.623]; PU–BI: r =
+    0.619 , 95% CI [0.511, 0.708]), and are robust to alternative variance estimators
+    and to the inclusion of UTAUT studies under a construct-equivalence ruling. Heterogeneity
+    is very high ( I^2 = 97.9\% – 98.6\% ) and prediction intervals span from negative
+    to near-unity values, indicating that these associations hold directionally but
+    vary considerably across contexts in ways the core model does not represent. Egger’s
+    regression indicates funnel asymmetry on all three associations; leave-one-out
+    diagnostics attribute this asymmetry entirely to a single large-sample, low-effect
+    study, and the asymmetry is not interpretable as evidence of publication bias
+    under heterogeneity of this magnitude. The qualitative synthesis identifies five
+    dimensions associated with variation in these relationships: AI literacy and trust
+    as preconditions for usefulness judgments; a shift from functional to identity-based
+    acceptance shaped by pedagogical beliefs and institutional norms; the role of
+    sociocultural and institutional context; tool-specific adoption logics; and ethical
+    risk calibration as a values-based gate on adoption decisions. These findings
+    suggest that predicting teacher AI adoption intentions may require variables beyond
+    the TAM core, and motivate the development of extended frameworks designed for
+    the sociotechnical complexity of AI in education.'
   venue: Artificial Intelligence Review
 - title: Determinants of artificial intelligence adoption in the Indian construction
     industry using the UTAUT model
@@ -290492,9 +290489,9 @@ papers:
     and workforce training. For aspiring web developers, this highlights the importance
     of learning core programming skills while remaining open to new tools and development
     methods. India''s technology industry NASSCOM''s Annual Strategic Review 2025
-    estimated that India''s technology industry generated more than US$282.6 billion
+    estimated that India''s technology industry generated more than US282.6 billion
     in revenue in FY2025, including hardware. It also projected that the industry
-    could reach US$300 billion in FY2026. Engineering research and development, digital
+    could reach US300 billion in FY2026. Engineering research and development, digital
     engineering, and global capability centres are among the areas contributing to
     India''s technology ecosystem. These organisations support software development,
     product engineering, cloud services, and business transformation. This industry
@@ -302898,8 +302895,8 @@ papers:
     implementation analysis, and resource indicators including comparison counts,
     data movements, peak memory usage, and scale-sensitive execution behavior. Sorting
     algorithms serve as a primary pedagogical laboratory for connecting formal complexity
-    models with observable computational behavior across quadratic and \(\Theta(n\log
-    n)\) regimes, while multi-language and multi-paradigm comparisons expose implementation-
+    models with observable computational behavior across quadratic and \Theta(n\log
+    n) regimes, while multi-language and multi-paradigm comparisons expose implementation-
     and abstraction-dependent costs. The framework is grounded in sustained university-level
     teaching practice and is complemented by exploratory, retrospective evidence from
     multiple instructional cohorts. Archived assessment artifacts were interpreted
@@ -309116,56 +309113,50 @@ papers:
   - Girish Hukkeri
   abstract: 'Since 2017, the dominant sequence modeling architecture in artificial
     intelligence has been the Euclidean Transformer, driven by scaled scalar dot-product
-    attention $\text{Softmax}(QK^T/\sqrt{d_k})V$. By late 2026, however, the unquotiented
-    Euclidean paradigm has collided with four fundamental walls across the AI value
-    chain: (1) \textbf{Scalar Projection Collapse}, where multi-dimensional relational
-    subspaces are crushed into ambiguous 1D inner products that fabricate ``superposition''''
-    shadows; (2) \textbf{Quadratic Softmax Dilution vs.\ Fixed-Lag Degradation}, where
-    dense $\mathcal{O}(L^2)$ attention washes out long-range dependencies across $10^6$-token
-    contexts, while first-generation $\mathcal{O}(L)$ Causal Grassmann Flows on $\text{Gr}(2,r)$
-    suffer a $22.6\%$ validation perplexity gap due to rigid positional offsets; (3)
-    \textbf{The $n = 16,384$ Riemannian Kernel Wall and the 20--50 MW Power Crisis},
-    where frontier training runs consume $\$100\text{M}+$ and 20--50 MW of electricity
-    because naive orthogonal optimization on $\text{Gr}(k,n)$ requires $\mathcal{O}(n^3)$
-    singular value decompositions that stall GPU tensor cores at hidden dimension
-    $n = 16,384$; and (4) \textbf{The 1--2\% Hallucination and 78\% Negative-ROI Ceiling},
-    where unconstrained coordinate updates overwrite safety alignment, suffer catastrophic
-    forgetting, lose $5\text{--}10\times$ per consumer user in inference costs, require
-    $10\text{--}30\text{s}$ of serial Chain-of-Thought (CoT), and leave $78\%$ of
-    enterprise deployments with negative or unclear return on investment. In this
-    unified three-part work, we propose a complete architectural replacement for the
-    Euclidean Transformer: the \textbf{Flag-Flow Transformer}, operating natively
-    on the \textbf{Partial Flag Variety} $\mathcal{F}(k_1, \dots, k_d; n) \cong O(n)
-    / \prod_{j=1}^{d+1} O(m_j)$ and its $\mathbb{Z}_2$-graded extension, the \textbf{Super-Grassmannian}
-    $\text{Gr}(r|s, m|n)$.\begin{itemize}[leftmargin=1.5em, topsep=2pt, itemsep=2pt]
-    \item \textbf{Part I (Sections 1--3):} We introduce \textbf{Schubert-Routed Pl\"{u}cker
-    Flag Attention}, replacing scalar dot products $\mathbf{q}_t^T \mathbf{k}_s$ with
-    exterior Pl\"{u}cker blades $\Lambda_{t,s} = \mathbf{z}_t \wedge \mathbf{z}_s
-    \in \mathbb{P}(\bigwedge^2 \mathbb{R}^r)$ routed dynamically across nested flag
-    increments $W_1 \oplus \dots \oplus W_d$ whenever the minimum principal angle
-    vanishes ($\sin\theta_1(U_t, U_s) \to 0$), closing the $22.6\%$ Grassmann flow
-    gap at $\mathcal{O}(L)$ complexity. We pair this with \textbf{Matrix-Free Cholesky-QR
-    and Newton--Schulz Stiefel Tangent Kernels} that execute in $\mathcal{O}(n k_d^2)$
-    SRAM FLOPs ($k_d \ll n$), eliminating $\mathcal{O}(n^3)$ SVDs at $n = 16,384$
-    and cutting training energy consumption by $\ge 50\%$. \item \textbf{Part II (Sections
-    4--5):} We introduce the \textbf{Truncated Super-Grassmannian MLP Layer}, evaluating
-    the \textbf{Berezinian Schur Complement} $A_{\bar{0}\bar{0}} - \Theta_{\bar{0}\bar{1}}
-    D_{\bar{1}\bar{1}}^{-1} \Psi_{\bar{1}\bar{0}}$ to cancel dense ($>30\%$) feature
-    collisions via \textbf{Parisi--Sourlas dimensional reduction} while conserving
-    the \textbf{Supertrace} ($\text{sdim} = r - s$). We derive \textbf{Orthogonal
-    Quotient-Block Flag LoRA} ($W_{d+1} \subset V_d^\perp \cap V_{\text{safe}}^\perp$)
-    and the \textbf{Oblique Transverse Projector} $P_{V_{\text{target}} \parallel
-    V_{\text{working}}}$ to guarantee zero catastrophic forgetting and zero safety
-    erosion, and introduce \textbf{Autopoietic Pl\"{u}cker-Residual Crucibles} to
-    break the 60--70\% synthetic pre-training Data Wall. \item \textbf{Part III (Sections
-    6--10):} We combine \textbf{Asymmetric Flag Routing ($8\text{B in}/16\text{B out}$)},
-    \textbf{Quotient Flag Truncation ($V_2$)}, and \textbf{Parallel Coarse-to-Fine
-    Flag Denoising} ($>1,000\text{ tok/s}$) to achieve $<500\text{ms}$ reasoning without
-    serial 1D CoT. Finally, we eradicate the 1--2\% hallucination floor and the 80\%
-    enterprise workflow failure rate via \textbf{Quadratic Grassmann--Pl\"{u}cker
-    Syzygy Certificates} ($\mathcal{S}_{I,J}(\Delta) = 0$), \textbf{Binet--Cauchy
-    Cross-Modal Verification}, the \textbf{$\mathcal{J}_{\text{risk}}$ Stop-and-Ask
-    Gate}, and leak-proof \textbf{Stratified Flag Distance ($d_{\mathcal{F}}$)}.'
+    attention Softmax(QK^T/\sqrt{d_k})V. By late 2026, however, the unquotiented Euclidean
+    paradigm has collided with four fundamental walls across the AI value chain: (1)
+    Scalar Projection Collapse, where multi-dimensional relational subspaces are crushed
+    into ambiguous 1D inner products that fabricate ``superposition'''' shadows; (2)
+    Quadratic Softmax Dilution vs.\ Fixed-Lag Degradation, where dense \mathcal{O}(L^2)
+    attention washes out long-range dependencies across 10^6-token contexts, while
+    first-generation \mathcal{O}(L) Causal Grassmann Flows on Gr(2,r) suffer a 22.6\%
+    validation perplexity gap due to rigid positional offsets; (3) The n = 16,384
+    Riemannian Kernel Wall and the 20--50 MW Power Crisis, where frontier training
+    runs consume \100M+ and 20--50 MW of electricity because naive orthogonal optimization
+    on Gr(k,n) requires \mathcal{O}(n^3) singular value decompositions that stall
+    GPU tensor cores at hidden dimension n = 16,384; and (4) The 1--2\% Hallucination
+    and 78\% Negative-ROI Ceiling, where unconstrained coordinate updates overwrite
+    safety alignment, suffer catastrophic forgetting, lose 5--10\times per consumer
+    user in inference costs, require 10--30s of serial Chain-of-Thought (CoT), and
+    leave 78\% of enterprise deployments with negative or unclear return on investment.
+    In this unified three-part work, we propose a complete architectural replacement
+    for the Euclidean Transformer: the Flag-Flow Transformer, operating natively on
+    the Partial Flag Variety \mathcal{F}(k_1, \dots, k_d; n) \cong O(n) / \prod_{j=1}^{d+1}
+    O(m_j) and its \mathbb{Z}_2-graded extension, the Super-Grassmannian Gr(r|s, m|n).\begin{itemize}[leftmargin=1.5em,
+    topsep=2pt, itemsep=2pt] \item Part I (Sections 1--3): We introduce Schubert-Routed
+    Pl\"{ucker Flag Attention}, replacing scalar dot products q_t^T k_s with exterior
+    Pl\"{u}cker blades \Lambda_{t,s} = z_t \wedge z_s \in \mathbb{P}(\bigwedge^2 \mathbb{R}^r)
+    routed dynamically across nested flag increments W_1 \oplus \dots \oplus W_d whenever
+    the minimum principal angle vanishes (\sin\theta_1(U_t, U_s) \to 0), closing the
+    22.6\% Grassmann flow gap at \mathcal{O}(L) complexity. We pair this with Matrix-Free
+    Cholesky-QR and Newton--Schulz Stiefel Tangent Kernels that execute in \mathcal{O}(n
+    k_d^2) SRAM FLOPs (k_d \ll n), eliminating \mathcal{O}(n^3) SVDs at n = 16,384
+    and cutting training energy consumption by \ge 50\%. \item Part II (Sections 4--5):
+    We introduce the Truncated Super-Grassmannian MLP Layer, evaluating the Berezinian
+    Schur Complement A_{\bar{0}\bar{0}} - \Theta_{\bar{0}\bar{1}} D_{\bar{1}\bar{1}}^{-1}
+    \Psi_{\bar{1}\bar{0}} to cancel dense (>30\%) feature collisions via Parisi--Sourlas
+    dimensional reduction while conserving the Supertrace (sdim = r - s). We derive
+    Orthogonal Quotient-Block Flag LoRA (W_{d+1} \subset V_d^\perp \cap V_{safe}^\perp)
+    and the Oblique Transverse Projector P_{V_{target} \parallel V_{working}} to guarantee
+    zero catastrophic forgetting and zero safety erosion, and introduce Autopoietic
+    Pl\"{ucker-Residual Crucibles} to break the 60--70\% synthetic pre-training Data
+    Wall. \item Part III (Sections 6--10): We combine Asymmetric Flag Routing (8B
+    in/16B out), Quotient Flag Truncation (V_2), and Parallel Coarse-to-Fine Flag
+    Denoising (>1,000 tok/s) to achieve <500ms reasoning without serial 1D CoT. Finally,
+    we eradicate the 1--2\% hallucination floor and the 80\% enterprise workflow failure
+    rate via Quadratic Grassmann--Pl\"{ucker Syzygy Certificates} (\mathcal{S}_{I,J}(\Delta)
+    = 0), Binet--Cauchy Cross-Modal Verification, the \mathcal{J_{risk} Stop-and-Ask
+    Gate}, and leak-proof Stratified Flag Distance (d_{\mathcal{F}$)}.'
   venue: Zenodo (CERN European Organization for Nuclear Research)
 - title: 'The Impact of Skill Mismatch on Unemployment in The Artificial Intelligence
     (AI) Era: A Systematic Literature Review from an Islamic Economic Perspective'
@@ -323320,9 +323311,9 @@ papers:
     Assessment (CP4), Academic Integrity (CP5), and Reflection and Critical Thinking
     (CP6). The framework was evaluated through three progressively larger sets of
     constructed submissions to examine feasibility, robustness, and scalability. Phase
-    1 (\(\:N=10\) submissions) established proof of concept; Phase 2 (\(\:N=20\) submissions)
+    1 (\:N=10 submissions) established proof of concept; Phase 2 (\:N=20 submissions)
     introduced more complex error scenarios and structured reporting; and Phase 3
-    (\(\:N=50\) submissions) provided the primary evaluation with comparative baseline
+    (\:N=50 submissions) provided the primary evaluation with comparative baseline
     systems, approval strategies, and inter-rater reliability analysis. Phase 3 achieved
     an end-to-end accuracy of 0.980, with precision of 0.964, recall of 1.000, F1-score
     of 0.982, and MCC of 0.960. Deterministic checkpoints (CP1–CP4) achieved strong
@@ -329024,12 +329015,12 @@ papers:
     across these historical substrates possess a complete Directed Acyclic Graph (DAG)
     representation of task decomposition. Within a Human-in-Command (HIC) architecture
     integrated with Real-Time Orchestration (RTO P2.0) and QFS-zkVM over the 64-bit
-    Goldilocks prime field ($\mathbb{F}_p, p = 2^{64} - 2^{32} + 1$), this structural
+    Goldilocks prime field (\mathbb{F}_p, p = 2^{64} - 2^{32} + 1), this structural
     literacy serves as a deterministic boundary condition, preventing stochastic hallucination
     while safeguarding intellectual property sovereignty against uncompensated data
     extraction. 【日本語要旨】現代の生成AIは複雑な文書構造化や表計算の統合を自動化するが、手作業および初期計算機ワークフローの基礎経験を持たないオペレーターは、これらのシステムを実効的に統治(ガバナンス)することができない。本モノグラフは、1988年(15歳時)からの実務・技術変遷――すなわち「馬車から自動車、そして自律オーケストレーションへ」の乗り換えにも比肩する、ソロバン(珠算)、機械式加算機、伝票会計、かなタイプライター、専用ワードプロセッサ、手続き型プログラミング(BASIC)、日本語構造化文書・図形統合環境(一太郎・花子)、およびリレーショナル表計算(Excel)の段階的習得を通じて身体化された構造的認知スキーマを「身体化されたアルゴリズム・リテラシー(Embodied
-    Algorithmic Literacy)」として数理的に定式化する。64ビットGoldilocks素体($\mathbb{F}_p, p = 2^{64}
-    - 2^{32} + 1$)上のQFS-zkVMおよびRTO P2.0と統合されたHuman-in-Command(HIC)アーキテクチャにおいて、この構造的リテラシーは決定論的境界条件として機能し、確率的ハルシネーションを阻止するとともに、Strict
+    Algorithmic Literacy)」として数理的に定式化する。64ビットGoldilocks素体(\mathbb{F}_p, p = 2^{64}
+    - 2^{32} + 1)上のQFS-zkVMおよびRTO P2.0と統合されたHuman-in-Command(HIC)アーキテクチャにおいて、この構造的リテラシーは決定論的境界条件として機能し、確率的ハルシネーションを阻止するとともに、Strict
     No-Learn Covenant(NLL-v1.0-2026)の下で無償データ収奪から知的財産主権を厳格に保護する。 ======================================================================
     STRICT NOTICE REGARDING INTELLECTUAL PROPERTY, COMMERCIAL LICENSING, AND PROHIBITION
     OF UNAUTHORIZED AI TRAINING AND UTILIZATION ======================================================================
@@ -353670,7 +353661,7 @@ papers:
     by physical high-bandwidth memory (HBM) bottlenecks, grid power deficits, data
     exhaustion, and negative return-on-investment (ROI) scaling walls. We construct
     a unified thermodynamic and algebraic model under RTO P2.0 and QFS-zkVM over the
-    64-bit Goldilocks prime field ($\mathbb{F}_p, p = 2^{64}-2^{32}+1$) that distinguishes
+    64-bit Goldilocks prime field (\mathbb{F}_p, p = 2^{64}-2^{32}+1) that distinguishes
     unbacked paper claims and illicit shadow liquidity from verifiable Proof-of-Work
     and physical infrastructure assets. Furthermore, we integrate Q-SAFA cryptographic
     sovereign asset forfeiture auditing, PHOENIX_BRIDGE / PHOENIX_ROUTER liquidity
@@ -365393,28 +365384,28 @@ papers:
     Reaction'' memo from May 18, 2015 (OFC-TP-15-12392 / EFTA00173953 — regarding
     illegal drug and prostitution transfers in New York and the Virgin Islands in
     relation to Epstein and 14 classified co-conspirators, plus 8 CTR reports for
-    $233,000) by DEA Director Terry Cole (ACT-085). The DOJ is also withholding over
+    233,000) by DEA Director Terry Cole (ACT-085). The DOJ is also withholding over
     3,000,000 pages and 90+ FBI FD-302 interrogation reports from approx. 325 serial
     numbers in US v. Maxwell, and top financial backer Leon Black (ACT-036, who paid
-    $170M) sabotaged congressional subpoenas and concealed non-disclosure agreements
+    170M) sabotaged congressional subpoenas and concealed non-disclosure agreements
     (NDAs), for which he was unanimously held in contempt of Congress by the House
     of Representatives on September 16, 2026 (1:26-cv-03084-CKK). Wall Street Fiscal
     Gateway -> Virgin Islands -> Defense Technology and Diplomacy (Chain ZA-EP-02):
-    Shows how over $416M+ from four key donors (Leslie Wexner $200M+, Leon Black $170M
-    via Bank of America, Edmond de Rothschild $25M, Mortimer Zuckerman $21M) moved
-    through Financial Trust Co. and Southern Trust Co. (>$800M in revenue from 1999–2018
-    at an effective tax rate of approx. 3.9% instead of 38.5%, resulting in approx.
-    $300M in tax savings under the 90% USVI EDC exemption under the cover of Governor
-    John and Cecile de Jongh) and were converted into stakes in defense startups (Peter
-    Thiel''s Valar Ventures $40M -> approx. $170M, Ehud Barak''s Israeli Carbyne $1.5M),
-    diplomatic influence (Terje Roed-Larsen''s IPI — $600K through Gratitude America
-    + $130K loan), and university chairs (Harvard — $9.18M direct and $9.5M indirect
+    Shows how over 416M+ from four key donors (Leslie Wexner 200M+, Leon Black 170M
+    via Bank of America, Edmond de Rothschild 25M, Mortimer Zuckerman 21M) moved through
+    Financial Trust Co. and Southern Trust Co. (>800M in revenue from 1999–2018 at
+    an effective tax rate of approx. 3.9% instead of 38.5%, resulting in approx. 300M
+    in tax savings under the 90% USVI EDC exemption under the cover of Governor John
+    and Cecile de Jongh) and were converted into stakes in defense startups (Peter
+    Thiel''s Valar Ventures 40M -> approx. 170M, Ehud Barak''s Israeli Carbyne 1.5M),
+    diplomatic influence (Terje Roed-Larsen''s IPI — 600K through Gratitude America
+    + 130K loan), and university chairs (Harvard — 9.18M direct and 9.5M indirect
     funds). Post-Conviction Joint Venture of Acting U.S. Secretary of Commerce (Chain
     ZA-EP-03): Reveals that 4 days after a family dinner on Little St. James Island
     (2012-12-24), Cantor Fitzgerald CEO Howard Lutnick (ACT-057, Epstein''s Manhattan
-    neighbor) and Epstein signed a joint venture agreement, AdFin (2012-12-28: $350K
-    from Lutnick''s CVAFH I LLC + $875K from Southern Trust Co.), refuting claims
-    they severed ties after the 2008 conviction. Transatlantic Secrets Leak and Intelligence
+    neighbor) and Epstein signed a joint venture agreement, AdFin (2012-12-28: 350K
+    from Lutnick''s CVAFH I LLC + 875K from Southern Trust Co.), refuting claims they
+    severed ties after the 2008 conviction. Transatlantic Secrets Leak and Intelligence
     Coverup Network (Chains ZA-EP-04, ZA-EP-05): Links the British leaks of secret
     Downing Street minutes and €500B eurozone bailout notices (Peter Mandelson ACT-078
     and Andrew Mountbatten-Windsor ACT-077, arrested in the UK in February 2026),
@@ -365428,15 +365419,15 @@ papers:
     Lajcak, Sultan bin Sulayem, Thomas Pritzker). The Fictitiousness of 501(c)(3)
     Charitable Foundations (Part XII): Based on IRS Form 990/990-PF tax returns, reveals
     the real mechanics of nonprofits — in particular, Ghislaine Maxwell''s foundation,
-    The TerraMar Project (EIN 45-5091884), paid out only $874 in grants from 2012
-    to 2017 while accumulating a debt of $549,093 to Maxwell herself, yet provided
-    her with official accreditation at the UN and the Clinton Global Initiative, while
-    C.O.U.Q. Foundation (EIN 13-3996471) made an emergency transfer of $14.2M in Bear
-    Stearns mortgage-backed securities (along with $34M in Apple shares from Financial
+    The TerraMar Project (EIN 45-5091884), paid out only 874 in grants from 2012 to
+    2017 while accumulating a debt of 549,093 to Maxwell herself, yet provided her
+    with official accreditation at the UN and the Clinton Global Initiative, while
+    C.O.U.Q. Foundation (EIN 13-3996471) made an emergency transfer of 14.2M in Bear
+    Stearns mortgage-backed securities (along with 34M in Apple shares from Financial
     Trust Co.) to Wexner''s YLK Charitable Fund (EIN 26-1605864) in January 2008.
     Child Trafficking, Visa/Academy Hijacking, and Pharmacological Suppression Pipeline
     (Parts XVI–XVII): Consists of 4 stages of exploitation: recruitment via MC2 Model
-    Management ($1M+), O-1 visas and at least 3 sham marriages via attorney Darren
+    Management (1M+), O-1 visas and at least 3 sham marriages via attorney Darren
     Indyke (ACT-002), placement of co-conspirator Nadia Marcinko (ACT-008) into DEKA
     under Dean Kamen (ACT-126), enrollment of Karyna Shuliak (ACT-010) into Columbia
     University Dental School via personal dentist Thomas Magnani (ACT-172), flights
@@ -365465,11 +365456,11 @@ papers:
     (Part XV, EFTA00099303): Restores named beneficiaries and specific provisions
     of the 32-page trust executed August 8, 2019 (including bequest amounts, real
     estate transfers, debt forgiveness under Sec. 45, Item 46, and Item 47, and statutory
-    priority of victim/creditor claims over heirs from the remaining $107.6M balance).
+    priority of victim/creditor claims over heirs from the remaining 107.6M balance).
     Five-Schedule Segregated Double-Entry Accounting (Part XI, Schedules A–E): Gross
-    Fee Inflows ($416M+ / >$800M), USVI EDC Tax Arbitrage (approx. $300M non-additive
-    savings), Direct Outflows ($70.33M+), Third-Party Bank Fines & Settlements ($590M),
-    and Estate Probate Waterfall ($577M -> $107.6M) separated into discrete schedules
+    Fee Inflows (416M+ / >800M), USVI EDC Tax Arbitrage (approx. 300M non-additive
+    savings), Direct Outflows (70.33M+), Third-Party Bank Fines & Settlements (590M),
+    and Estate Probate Waterfall (577M -> $107.6M) separated into discrete schedules
     with exact reconciliation. Formal Hypergraph & Cryptographic Attestation (Parts
     XIX–XX): Models the network as a directed typed hypergraph H = (V, E, L, tau,
     omega, sigma) across 7 ontological layers with minimum vertex cut-set computation,
@@ -368338,7 +368329,7 @@ papers:
 - title: 'Found in Translation: Five Entry Points to Translate AI Literacy Frameworks
     in the Design of Educational Materials'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.32377v1
+  url: https://arxiv.org/abs/2611.32377
   category: ai-literacy-construct
   subcategory: theory
   authors:
@@ -370531,11 +370522,11 @@ papers:
     of content the user sees is itself the reading to be analyzed. The chapter takes
     recommendation technology and related research since 1994 as its historical thread,
     set in contrast with large language models and other predictive AI. Core claims
-    include: Scaling directly increases parameter count ($N$), data, and compute,
-    and can improve task-specific fitting and some internal representations. These
-    gains do not amount to real-world calibration, nor do they prove improvement in
-    hidden dimensions. Parameter count is a scale indicator, not a sufficient measure
-    of mapping-function ($\pi$) quality. Benchmark improvement and deployment calibration
+    include: Scaling directly increases parameter count (N), data, and compute, and
+    can improve task-specific fitting and some internal representations. These gains
+    do not amount to real-world calibration, nor do they prove improvement in hidden
+    dimensions. Parameter count is a scale indicator, not a sufficient measure of
+    mapping-function (\pi) quality. Benchmark improvement and deployment calibration
     must be evaluated separately, and cross-task transfer must be tested rather than
     declared impossible. The alignment paradox of Reinforcement Learning from Human
     Feedback (RLHF) causes "degree of alignment" and "degree of sycophancy" to share
@@ -370939,21 +370930,21 @@ papers:
     expected to be fully opened); the four engineering directions of Chapter 9, §7
     are not about opening the black box, but about making the black box honestly annotate
     its own uncertainty. Second (§2), the civilizational skew of the second derivative
-    of narrative load ($\phi$) within the black box—the individual as the default
-    unit of analysis (with individualism as the default framework), Western-centrism
-    as the default calibration baseline, transmitted through infrastructure rather
-    than persuasion, bypassing the constraints formed within civilizations through
-    distributed moral judgment. Third (§3), the differences and shared limits of the
-    three governance clocks of China, the U.S., and the EU—the U.S. emphasizes projection-side
-    expansion, the EU procedural frameworks, and China targeted intervention; the
-    strengths and blind spots of these orientations differ but also overlap, and the
-    effects of combining them depend on review resources, implementation capacity,
-    and correction procedures, while the ownership of the global governance master
-    clock remains undetermined, which is itself a mapping self-reference. Fourth (§4),
-    two archetypal strategies in flood myths—the Ark (discretization + system reboot,
-    waiting for salvation) and water management (continuous channeling + thirteen
-    years of sustained work, not presupposing salvation). Final judgment (§5): **Civilization
-    exists for the sake of human beings; human beings do not exist to serve civilization.**
+    of narrative load (\phi) within the black box—the individual as the default unit
+    of analysis (with individualism as the default framework), Western-centrism as
+    the default calibration baseline, transmitted through infrastructure rather than
+    persuasion, bypassing the constraints formed within civilizations through distributed
+    moral judgment. Third (§3), the differences and shared limits of the three governance
+    clocks of China, the U.S., and the EU—the U.S. emphasizes projection-side expansion,
+    the EU procedural frameworks, and China targeted intervention; the strengths and
+    blind spots of these orientations differ but also overlap, and the effects of
+    combining them depend on review resources, implementation capacity, and correction
+    procedures, while the ownership of the global governance master clock remains
+    undetermined, which is itself a mapping self-reference. Fourth (§4), two archetypal
+    strategies in flood myths—the Ark (discretization + system reboot, waiting for
+    salvation) and water management (continuous channeling + thirteen years of sustained
+    work, not presupposing salvation). Final judgment (§5): **Civilization exists
+    for the sake of human beings; human beings do not exist to serve civilization.**
     Meta-audit is the minimal operationalization of agency under current technical
     conditions—it is about ensuring AI does not eliminate human agency. As for the
     attempt to equate ten quadrillion clocks with time, it is mathematical self-propagation.
@@ -382764,8 +382755,8 @@ papers:
   - Dave John
   abstract: AI is now at a point where the attackers are embracing it much more quickly
     than the defenders. The Nasdaq Verafin 2026 Global Financial Crime Report shows
-    the total volume of illicit financial activity at $4.4tn globally and that in
-    2025 fraud losses alone were well over $579.4bn. Of the crime professionals surveyed
+    the total volume of illicit financial activity at 4.4tn globally and that in 2025
+    fraud losses alone were well over 579.4bn. Of the crime professionals surveyed
     90% reported an increase in AI-enabled attacks (more than half of whom described
     this as a significant increase). In response, the financial institutions are also
     taking action with 89% saying they are either currently using AI or are in the
@@ -394833,45 +394824,45 @@ papers:
     and Resilience, even though Bangladesh matches India in Governance (63.93 versus
     64.03) and leads in Public Sector Adoption (82.78 versus 79.07) (Nabib, 2026a;
     Azad et al., 2026). Second, regional venture equity is extraordinarily concentrated:
-    India deployed approximately $16.0 billion in venture capital and growth equity
+    India deployed approximately 16.0 billion in venture capital and growth equity
     in 2025 (99.0 percent of combined disclosed equity across India, Bangladesh, and
-    Pakistan), whereas Bangladesh raised $124 million ($14 million excluding a single
-    $110 million cross-border merger, before falling to $6 million in H1 2026) and
-    Pakistan raised $36.6 million in disclosed equity (Bain & Company and IVCA, 2026;
-    LightCastle Partners, 2026a; LightCastle Partners, 2026b; CSIF Pakistan, 2026).
-    Third, firm-level microdata from India''s IT sector (651 firms, 1,928 divisions)
-    indicate productivity gains without mass layoffs (a 3.5:1 ratio of divisions expanding
-    output on smaller teams) alongside a pronounced entry-level hiring squeeze (55
-    percent of firms reducing entry-level hiring) and acute training deficits (only
-    4 percent having trained over half their workforce in AI) (Mishra et al., 2026;
-    Bagai, 2026). To convert AI''s promise into resilient growth and inclusive employment
-    under Permanent Systemic Instability, the paper maps six interlocking mechanisms:
-    (1) permeable City-AI urban knowledge lattices replacing enclave special economic
-    zones; (2) Base-of-the-Pyramid Minimum Viable Innovation Engines (MVIEs) converting
-    institutional voids into verifiable value chains; (3) six lightweight industry–academia
-    innovation engines and Trade Asset Digital Verification (TADV) embedded within
-    Export/Economic Performance Index versus Vulnerability Index (EPI/EVI) accounting;
-    (4) Fluid Institutionalism, applying spectral graph theory, cellular sheaves,
-    and multiscale obstruction attribution to domestic regulatory sandboxes and flexible
-    sub-regional cooperation via BIMSTEC and BBIN; (5) Constrained Algorithmic Developmental
-    States, encoding a non-optimizable Reserve of Humanity, contestable cohomology
-    kernels, bounded Fisher–Rao curvature, and the five KSCCN Protocol causal-control
-    principles to prevent welfare exclusion and cognitive surrender; and (6) Sovereign
-    AI operationalized via the Triple-Lock Doctrine, local runtime kill-switches,
-    South Asian open-weight models mitigating a 1.57×–13.72× multilingual "token tax,"
-    post-quantum crypto-agility, and Dual-Core financial engineering exemplified by
-    the Global South Compute Bank (GSCB) and the illustrative $300 million Bangladesh
-    Sovereign AI Factory (BSAIF) pro forma (Mamun, 2026g; Mamun, 2026e; Mamun, 2026k;
-    Mamun, 2026l; Mamun, 2026j; Mamun, 2026h; Johny and Ghosh, 2026). In strict adherence
-    to the KSCCN Protocol, the monograph concludes with an explicit Epistemic Verification
-    Ledger demarcating audited empirical baselines, formal mathematical constructs,
-    illustrative pro forma models, and falsifiable 2027–2030 hypotheses (Mamun, 2026k;
-    Mamun, 2026o). This KSCCN extended monograph edition retains the complete text,
-    all seven tables and all eight source charts, and adds twelve new figures, four
-    added tables (A1–A4), Harvard references with Zenodo DOIs for the author''s cited
-    works, and a verification register. Forward-looking statements are framed as hypotheses
-    as at 5 December 2026. Personal academic views only; not an official position
-    of any government or international institution.'
+    Pakistan), whereas Bangladesh raised 124 million (14 million excluding a single
+    110 million cross-border merger, before falling to 6 million in H1 2026) and Pakistan
+    raised 36.6 million in disclosed equity (Bain & Company and IVCA, 2026; LightCastle
+    Partners, 2026a; LightCastle Partners, 2026b; CSIF Pakistan, 2026). Third, firm-level
+    microdata from India''s IT sector (651 firms, 1,928 divisions) indicate productivity
+    gains without mass layoffs (a 3.5:1 ratio of divisions expanding output on smaller
+    teams) alongside a pronounced entry-level hiring squeeze (55 percent of firms
+    reducing entry-level hiring) and acute training deficits (only 4 percent having
+    trained over half their workforce in AI) (Mishra et al., 2026; Bagai, 2026). To
+    convert AI''s promise into resilient growth and inclusive employment under Permanent
+    Systemic Instability, the paper maps six interlocking mechanisms: (1) permeable
+    City-AI urban knowledge lattices replacing enclave special economic zones; (2)
+    Base-of-the-Pyramid Minimum Viable Innovation Engines (MVIEs) converting institutional
+    voids into verifiable value chains; (3) six lightweight industry–academia innovation
+    engines and Trade Asset Digital Verification (TADV) embedded within Export/Economic
+    Performance Index versus Vulnerability Index (EPI/EVI) accounting; (4) Fluid Institutionalism,
+    applying spectral graph theory, cellular sheaves, and multiscale obstruction attribution
+    to domestic regulatory sandboxes and flexible sub-regional cooperation via BIMSTEC
+    and BBIN; (5) Constrained Algorithmic Developmental States, encoding a non-optimizable
+    Reserve of Humanity, contestable cohomology kernels, bounded Fisher–Rao curvature,
+    and the five KSCCN Protocol causal-control principles to prevent welfare exclusion
+    and cognitive surrender; and (6) Sovereign AI operationalized via the Triple-Lock
+    Doctrine, local runtime kill-switches, South Asian open-weight models mitigating
+    a 1.57×–13.72× multilingual "token tax," post-quantum crypto-agility, and Dual-Core
+    financial engineering exemplified by the Global South Compute Bank (GSCB) and
+    the illustrative $300 million Bangladesh Sovereign AI Factory (BSAIF) pro forma
+    (Mamun, 2026g; Mamun, 2026e; Mamun, 2026k; Mamun, 2026l; Mamun, 2026j; Mamun,
+    2026h; Johny and Ghosh, 2026). In strict adherence to the KSCCN Protocol, the
+    monograph concludes with an explicit Epistemic Verification Ledger demarcating
+    audited empirical baselines, formal mathematical constructs, illustrative pro
+    forma models, and falsifiable 2027–2030 hypotheses (Mamun, 2026k; Mamun, 2026o).
+    This KSCCN extended monograph edition retains the complete text, all seven tables
+    and all eight source charts, and adds twelve new figures, four added tables (A1–A4),
+    Harvard references with Zenodo DOIs for the author''s cited works, and a verification
+    register. Forward-looking statements are framed as hypotheses as at 5 December
+    2026. Personal academic views only; not an official position of any government
+    or international institution.'
   venue: Zenodo (CERN European Organization for Nuclear Research)
 - title: AI-ENABLED DRIVING SALES GROWTH THROUGH SOCIAL MEDIA MARKETING IN UZBEKISTAN
   date: 2026-12

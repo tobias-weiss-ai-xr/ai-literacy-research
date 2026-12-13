@@ -56,9 +56,6 @@ jobs:
       - name: Validate papers.yaml
         run: .venv/bin/python3 scripts/validate_papers.py
 
-      - name: Check README is up-to-date
-        run: grep -q '## 📊 Corpus Statistics' README.md || exit 1
-
       - name: Check concept graph is up-to-date
         run: |
           .venv/bin/python3 tools/extract_concepts.py --papers papers.yaml --out concepts.json

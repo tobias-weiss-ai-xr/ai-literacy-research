@@ -29,3 +29,4 @@ Thumbs.db
 # Large data files (optional - uncomment if needed)
 # papers.yaml
 verify-sources-report.json
+.hypothesis/

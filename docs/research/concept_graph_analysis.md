@@ -1,21 +1,21 @@
 # Concept Graph Analysis
 
-**Generated:** 42 nodes, 404 edges, 1 components, 1 communities (modularity -1007.411). Edges = co-occurrence.
+**Generated:** 42 nodes, 404 edges, 1 components, 1 communities (modularity -992.667). Edges = co-occurrence.
 
 ## Top hubs (by PageRank)
 
-- **framework** — PR 0.1833, degree 38, df 3874
-- **qualitative** — PR 0.0788, degree 38, df 1193
-- **survey** — PR 0.0645, degree 37, df 1125
-- **quantitative** — PR 0.0608, degree 36, df 841
-- **Ai Literacy Construct** — PR 0.0498, degree 18, df 1804
-- **systematic review** — PR 0.0407, degree 35, df 715
-- **literature review** — PR 0.0398, degree 36, df 659
-- **Ai Literacy Pedagogy** — PR 0.0335, degree 18, df 1455
-- **Attitudes Trust** — PR 0.0274, degree 16, df 1216
-- **case study** — PR 0.0274, degree 33, df 444
-- **dataset** — PR 0.0267, degree 34, df 402
-- **Generative Ai Skills** — PR 0.0265, degree 18, df 1100
+- **framework** — PR 0.1835, degree 38, df 3858
+- **qualitative** — PR 0.0786, degree 38, df 1185
+- **survey** — PR 0.0641, degree 37, df 1114
+- **quantitative** — PR 0.0604, degree 36, df 831
+- **Ai Literacy Construct** — PR 0.0499, degree 18, df 1798
+- **systematic review** — PR 0.0409, degree 35, df 714
+- **literature review** — PR 0.0398, degree 36, df 655
+- **Ai Literacy Pedagogy** — PR 0.0334, degree 18, df 1445
+- **Attitudes Trust** — PR 0.0275, degree 16, df 1212
+- **case study** — PR 0.0271, degree 33, df 439
+- **dataset** — PR 0.0268, degree 34, df 402
+- **Generative Ai Skills** — PR 0.0266, degree 18, df 1098
 
 ## Bridge nodes (high betweenness — connect clusters)
 

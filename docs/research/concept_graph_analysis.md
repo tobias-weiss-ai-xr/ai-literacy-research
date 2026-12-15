@@ -1,47 +1,47 @@
 # Concept Graph Analysis
 
-**Generated:** 42 nodes, 404 edges, 1 components, 1 communities (modularity -992.667). Edges = co-occurrence.
+**Generated:** 42 nodes, 430 edges, 1 components, 1 communities (modularity -1423.601). Edges = co-occurrence.
 
 ## Top hubs (by PageRank)
 
-- **framework** — PR 0.1835, degree 38, df 3858
-- **qualitative** — PR 0.0786, degree 38, df 1185
-- **survey** — PR 0.0641, degree 37, df 1114
-- **quantitative** — PR 0.0604, degree 36, df 831
-- **Ai Literacy Construct** — PR 0.0499, degree 18, df 1798
-- **systematic review** — PR 0.0409, degree 35, df 714
-- **literature review** — PR 0.0398, degree 36, df 655
-- **Ai Literacy Pedagogy** — PR 0.0334, degree 18, df 1445
-- **Attitudes Trust** — PR 0.0275, degree 16, df 1212
-- **case study** — PR 0.0271, degree 33, df 439
-- **dataset** — PR 0.0268, degree 34, df 402
-- **Generative Ai Skills** — PR 0.0266, degree 18, df 1098
+- **framework** — PR 0.1790, degree 38, df 4671
+- **qualitative** — PR 0.0800, degree 38, df 1510
+- **survey** — PR 0.0669, degree 37, df 1465
+- **quantitative** — PR 0.0645, degree 36, df 1136
+- **Ai Literacy Construct** — PR 0.0471, degree 19, df 2010
+- **literature review** — PR 0.0431, degree 36, df 883
+- **systematic review** — PR 0.0416, degree 36, df 904
+- **Ai Literacy Pedagogy** — PR 0.0336, degree 18, df 1780
+- **case study** — PR 0.0274, degree 33, df 547
+- **Attitudes Trust** — PR 0.0272, degree 16, df 1428
+- **dataset** — PR 0.0242, degree 34, df 448
+- **Generative Ai Skills** — PR 0.0235, degree 18, df 1224
 
 ## Bridge nodes (high betweenness — connect clusters)
 
 - framework
 - qualitative
 - survey
-- literature review
 - systematic review
+- literature review
 - quantitative
 - dataset
-- case study
 - benchmark
-- taxonomy
+- case study
+- interview
 
 ## Bridge edges (high edge-betweenness)
 
-- framework ↔ grounded theory (weight 8, EB 9.7298)
-- qualitative ↔ grounded theory (weight 5, EB 9.7298)
-- framework ↔ open access (weight 7, EB 5.5456)
-- qualitative ↔ open access (weight 2, EB 5.5456)
-- framework ↔ K12 Education (weight 29, EB 5.3548)
-- qualitative ↔ K12 Education (weight 9, EB 5.3548)
-- survey ↔ open access (weight 2, EB 5.3456)
-- literature review ↔ open access (weight 2, EB 5.2206)
-- systematic review ↔ open access (weight 3, EB 5.0917)
-- survey ↔ K12 Education (weight 9, EB 4.8548)
+- framework ↔ grounded theory (weight 10, EB 7.9456)
+- qualitative ↔ grounded theory (weight 9, EB 7.9456)
+- framework ↔ open access (weight 7, EB 5.4901)
+- qualitative ↔ open access (weight 2, EB 5.4901)
+- survey ↔ open access (weight 2, EB 5.2901)
+- systematic review ↔ open access (weight 3, EB 5.179)
+- literature review ↔ open access (weight 3, EB 5.1651)
+- triangulation ↔ grounded theory (weight 3, EB 4.5687)
+- framework ↔ Adoption Behavior (weight 128, EB 3.9465)
+- qualitative ↔ Adoption Behavior (weight 21, EB 3.9465)
 
 ## Communities (clusters of related concepts)
 

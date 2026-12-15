@@ -40,14 +40,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Cache pip dependencies
-        uses: actions/cache@v4
-        with:
-          path: ~/.cache/pip
-          key: ${{ runner.os }}-pip-validate-${{ hashFiles('**/requirements*.txt') }}
-          restore-keys: |
-            ${{ runner.os }}-pip-
-
       # ponytail: no setup-python on self-hosted Arch (no prebuilt 3.11 toolchain);
       # system python3 + job-local venv. Revisit when a ci-host runner serves this repo.
       - name: Set up Python venv
@@ -87,7 +79,7 @@ jobs:
       - name: Discover new papers from arXiv
         env:
           GH_TOKEN: ${{ github.token }}
-        run: .venv/bin/python3 scripts/fetch/fetch_new_papers.py --months 1 --sleep 3 --create-pr
+        run: .venv/bin/python3 scripts/fetch/fetch_new_papers.py --months 1 --create-pr
 
   refresh:
     if: github.event_name == 'schedule'

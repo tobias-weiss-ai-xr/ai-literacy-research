@@ -7,54 +7,60 @@ Ranked by content opportunity = evidence (paper count + recent activity) + the c
 
 High-betweenness categories — cross-cutting content angles that connect separate strands:
 
-- **Assessment** — bridge 1.00 (629 papers)
+- **Ai Literacy Construct** — bridge 1.00 (1798 papers)
 
+- **Ai Literacy Pedagogy** — bridge 0.87 (1445 papers)
 
-## Compliance
+- **Learning Design** — bridge 0.87 (1181 papers)
 
-Evidence-based topic: 909 curated papers, 817 in the last 12 months. Bridge signal: 0.01; opportunity: 910.21.
+- **Generative Ai Skills** — bridge 0.82 (1098 papers)
 
 
 ## Ai Literacy Construct
 
-Evidence-based topic: 848 curated papers, 692 in the last 12 months. Bridge signal: 0.05; opportunity: 850.29.
+Evidence-based topic: 1798 curated papers, 1573 in the last 12 months. Bridge signal: 1.00; opportunity: 1829.05.
+
+
+## Ai Literacy Pedagogy
+
+Evidence-based topic: 1445 curated papers, 1238 in the last 12 months. Bridge signal: 0.87; opportunity: 1471.91.
+
+
+## Compliance
+
+Evidence-based topic: 1247 curated papers, 1156 in the last 12 months. Bridge signal: 0.32; opportunity: 1257.35.
 
 
 ## Attitudes Trust
 
-Evidence-based topic: 731 curated papers, 551 in the last 12 months. Bridge signal: 0.14; opportunity: 735.75.
-
-
-## Generative Ai Skills
-
-Evidence-based topic: 734 curated papers, 554 in the last 12 months. Bridge signal: 0.02; opportunity: 735.12.
-
-
-## Workforce Upskilling
-
-Evidence-based topic: 690 curated papers, 540 in the last 12 months. Bridge signal: 0.01; opportunity: 690.94.
-
-
-## Adoption Behavior
-
-Evidence-based topic: 680 curated papers, 574 in the last 12 months. Bridge signal: 0.09; opportunity: 683.37.
-
-
-## Assessment
-
-Evidence-based topic: 629 curated papers, 527 in the last 12 months. Bridge signal: 1.00; opportunity: 659.58.
+Evidence-based topic: 1212 curated papers, 1032 in the last 12 months. Bridge signal: 0.33; opportunity: 1222.51.
 
 
 ## Learning Design
 
-Evidence-based topic: 658 curated papers, 479 in the last 12 months. Bridge signal: 0.03; opportunity: 659.49.
+Evidence-based topic: 1181 curated papers, 962 in the last 12 months. Bridge signal: 0.87; opportunity: 1207.73.
 
 
-## Org Implementation
+## Generative Ai Skills
 
-Evidence-based topic: 629 curated papers, 546 in the last 12 months. Bridge signal: 0.10; opportunity: 632.67.
+Evidence-based topic: 1098 curated papers, 918 in the last 12 months. Bridge signal: 0.82; opportunity: 1123.31.
+
+
+## Assessment
+
+Evidence-based topic: 1060 curated papers, 958 in the last 12 months. Bridge signal: 0.24; opportunity: 1067.93.
 
 
 ## Program Evaluation
 
-Evidence-based topic: 625 curated papers, 456 in the last 12 months. Bridge signal: 0.00; opportunity: 625.54.
+Evidence-based topic: 1012 curated papers, 842 in the last 12 months. Bridge signal: 0.17; opportunity: 1017.66.
+
+
+## Workforce Upskilling
+
+Evidence-based topic: 894 curated papers, 744 in the last 12 months. Bridge signal: 0.14; opportunity: 898.67.
+
+
+## Teacher Ai Literacy
+
+Evidence-based topic: 872 curated papers, 784 in the last 12 months. Bridge signal: 0.38; opportunity: 884.01.

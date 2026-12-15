@@ -14,7 +14,7 @@ organizations and *how to measure* them.
 ## 🎯 Overview
 
 This repository is the evidence base for the AI-literacy research program:
-a corpus of 17,721 papers across 20 AI-literacy disciplines, analyzed with
+a corpus of 20,548 papers across 20 AI-literacy disciplines, analyzed with
 the same taxonomy → momentum → burst → gap pipeline as
 [business-development-research](https://github.com/tobias-weiss-ai-xr/business-development-research)
 and [graph-research](https://github.com/tobias-weiss-ai-xr/graph-research).
@@ -28,21 +28,21 @@ feeding the ALaaS offer, the content site and the learning platform.
 
 | Metric | Value |
 |--------|-------|
-| **Papers Analyzed** | 17,721 |
+| **Papers Analyzed** | 20,548 |
 | **AI-Literacy Disciplines** | 20 |
 | **Time Span** | 1984-2026 |
 | **Research Aspects** | 8 |
 | **Taxonomy Cells** | 200 |
-| **Saturation** | 91.0% (182/200 cells) |
+| **Saturation** | 94.0% (188/200 cells) |
 
 ### Top Evidence Areas
 
-1. **AI Literacy Constructs & Models** — 1798 papers
-2. **AI Literacy Pedagogy** — 1445 papers
-3. **Compliance & AI Act** — 1247 papers
-4. **Attitudes, Trust & Acceptance** — 1212 papers
-5. **Learning Design & Curriculum** — 1181 papers
-6. **Generative AI Skills** — 1098 papers
+1. **AI Literacy Constructs & Models** — 2011 papers
+2. **AI Literacy Pedagogy** — 1783 papers
+3. **Compliance & AI Act** — 1552 papers
+4. **Attitudes, Trust & Acceptance** — 1430 papers
+5. **Generative AI Skills** — 1226 papers
+6. **Program Evaluation & Outcomes** — 1226 papers
 
 ---
 
@@ -50,38 +50,38 @@ feeding the ALaaS offer, the content site and the learning platform.
 
 | Category | Papers |
 |----------|--------|
-| AI Literacy Constructs & Models | 1798 |
-| AI Literacy Pedagogy | 1445 |
-| Learning Design & Curriculum | 1181 |
-| Assessment & Measurement | 1060 |
-| Workforce Upskilling | 894 |
-| Org Implementation & Change | 875 |
-| SME Training & Adoption | 479 |
-| Compliance & AI Act | 1247 |
-| K-12 Education | 367 |
-| Higher Education | 695 |
-| Professional & Executive Ed | 576 |
-| Teacher AI Literacy | 872 |
-| Critical & Ethical AI Literacy | 607 |
-| Generative AI Skills | 1098 |
-| Attitudes, Trust & Acceptance | 1212 |
-| Adoption Behavior & Engagement | 756 |
-| Program Evaluation & Outcomes | 1012 |
-| ROI & Business Impact | 465 |
+| AI Literacy Constructs & Models | 2011 |
+| AI Literacy Pedagogy | 1783 |
+| Learning Design & Curriculum | 1207 |
+| Assessment & Measurement | 1215 |
+| Workforce Upskilling | 1128 |
+| Org Implementation & Change | 1069 |
+| SME Training & Adoption | 589 |
+| Compliance & AI Act | 1552 |
+| K-12 Education | 440 |
+| Higher Education | 756 |
+| Professional & Executive Ed | 721 |
+| Teacher AI Literacy | 924 |
+| Critical & Ethical AI Literacy | 679 |
+| Generative AI Skills | 1226 |
+| Attitudes, Trust & Acceptance | 1430 |
+| Adoption Behavior & Engagement | 808 |
+| Program Evaluation & Outcomes | 1226 |
+| ROI & Business Impact | 604 |
 | Tools, Platforms & AI Tutors | 580 |
-| Lifelong & Self-Directed Learning | 502 |
+| Lifelong & Self-Directed Learning | 600 |
 
 ### Research Aspects (Subcategories)
 
 | Aspect | Papers |
 |--------|--------|
-| Theory | 3246 |
+| Theory | 4212 |
 | Mechanism | 1083 |
-| Method | 5639 |
-| Application | 3178 |
-| Development | 501 |
-| Systems & Technology | 2528 |
-| Evaluation & Benchmarks | 434 |
+| Method | 7052 |
+| Application | 3331 |
+| Development | 557 |
+| Systems & Technology | 2649 |
+| Evaluation & Benchmarks | 479 |
 | Reviews & Surveys | 968 |
 
 ---
@@ -91,9 +91,9 @@ feeding the ALaaS offer, the content site and the learning platform.
 1. **ai literacy pedagogy** — 8 papers
 2. **ai literacy construct** — 2 papers
 3. **k12 education** — 1 papers
-4. **roi measurement** — 1 papers
-5. **executive** — 190 papers
-6. **measurement** — 361 papers
+4. **measurement** — 437 papers
+5. **adoption behavior** — 24 papers
+6. **instrument** — 668 papers
 
 ## 📈 Category Momentum (Last 12 Months)
 
@@ -101,12 +101,12 @@ Ranked by output density × year-over-year growth — the strongest leading indi
 
 | Category | Total | Last 12m | Growth | 12-m share |
 |----------|------:|---------:|-------:|-----------:|
-| Assessment | 1060 | 781 | +308.9% | 74% |
-| Program Evaluation | 1012 | 670 | +258.3% | 66% |
-| Ai Literacy Construct | 1798 | 1224 | +230.8% | 68% |
-| Compliance | 1247 | 902 | +224.5% | 72% |
-| Ai Literacy Pedagogy | 1445 | 966 | +224.2% | 67% |
-| Org Implementation | 875 | 606 | +207.6% | 69% |
+| Assessment | 1215 | 895 | +301.3% | 74% |
+| Ai Literacy Construct | 2011 | 1375 | +226.6% | 68% |
+| Compliance | 1552 | 1046 | +173.8% | 67% |
+| Ai Literacy Pedagogy | 1783 | 1131 | +175.9% | 63% |
+| Program Evaluation | 1226 | 738 | +178.5% | 60% |
+| Org Implementation | 1069 | 714 | +167.4% | 67% |
 
 ---
 
@@ -115,14 +115,14 @@ Ranked by output density × year-over-year growth — the strongest leading indi
 Cells with the fewest papers mark the white space this program targets
 (especially `*/development` and `*/evaluation`):
 
-- `program-evaluation/experiment` — 1 papers
 - `compliance/experiment` — 1 papers
 - `org-implementation/experiment` — 1 papers
-- `generative-ai-skills/experiment` — 1 papers
-- `sme-training/survey` — 1 papers
 - `generative-ai-skills/survey` — 1 papers
+- `k12-education/experiment` — 1 papers
+- `professional-education/experiment` — 1 papers
+- `adoption-behavior/experiment` — 1 papers
 - `sme-training/evaluation` — 2 papers
-- `higher-education/experiment` — 2 papers
+- `program-evaluation/experiment` — 2 papers
 
 ---
 
@@ -219,7 +219,7 @@ a weekly scheduled job opens a PR with newly discovered papers.
 
 ## 🙏 Acknowledgments
 
-This corpus synthesizes 17,721 papers across 1984-2026 to create the
+This corpus synthesizes 20,548 papers across 1984-2026 to create the
 evidence base for the AI-literacy implementation and evaluation research
 program — and ultimately for better AI-literacy programs everywhere.
 

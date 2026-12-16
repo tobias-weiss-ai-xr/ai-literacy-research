@@ -1,7 +1,7 @@
 # AI-Literacy Research — Literature Review
 
-**Generated:** 2026-12-15  
-**Corpus:** 20,530 papers across 20 categories
+**Generated:** 2026-12-16  
+**Corpus:** 20,592 papers across 20 categories
 
 > Synthesis of the AI-literacy research corpus. Category insights are drawn from title/abstract analysis of the papers themselves.
 
@@ -11,14 +11,14 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | AI Literacy Constructs & Models | 2010 |
-| 2 | AI Literacy Pedagogy | 1780 |
-| 3 | Compliance & AI Act | 1551 |
-| 4 | Attitudes, Trust & Acceptance | 1428 |
-| 5 | Generative AI Skills | 1224 |
+| 1 | AI Literacy Constructs & Models | 2014 |
+| 2 | AI Literacy Pedagogy | 1792 |
+| 3 | Compliance & AI Act | 1557 |
+| 4 | Attitudes, Trust & Acceptance | 1432 |
+| 5 | Generative AI Skills | 1230 |
 
 **Time span:** 1984–2026 (median year 2015)
-**Dominant aspects:** Method (7042), Theory (4206), Application (3330)
+**Dominant aspects:** Method (7066), Theory (4230), Application (3335)
 
 ---
 
@@ -28,24 +28,24 @@ Categories ranked by a momentum score combining recent output density with year-
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Assessment | 1214 | 894 | 223 | +300.9% | 74% | 74.5 |
-| Ai Literacy Construct | 2010 | 1374 | 421 | +226.4% | 68% | 114.5 |
-| Program Evaluation | 1223 | 738 | 262 | +181.7% | 60% | 61.5 |
-| Compliance | 1551 | 1045 | 382 | +173.6% | 67% | 87.1 |
-| Ai Literacy Pedagogy | 1780 | 1130 | 408 | +177.0% | 64% | 94.2 |
-| Org Implementation | 1069 | 714 | 267 | +167.4% | 67% | 59.5 |
-| Teacher Ai Literacy | 921 | 614 | 231 | +165.8% | 67% | 51.2 |
-| Generative Ai Skills | 1224 | 746 | 290 | +157.2% | 61% | 62.2 |
-| Attitudes Trust | 1428 | 885 | 359 | +146.5% | 62% | 73.8 |
-| Workforce Upskilling | 1127 | 691 | 282 | +145.0% | 61% | 57.6 |
-| Adoption Behavior | 808 | 494 | 215 | +129.8% | 61% | 41.2 |
-| Learning Design | 1207 | 708 | 308 | +129.9% | 59% | 59.0 |
+| Assessment | 1224 | 903 | 224 | +303.1% | 74% | 75.2 |
+| Ai Literacy Construct | 2014 | 1378 | 421 | +227.3% | 68% | 114.8 |
+| Compliance | 1557 | 1050 | 383 | +174.2% | 67% | 87.5 |
+| Ai Literacy Pedagogy | 1792 | 1137 | 412 | +176.0% | 63% | 94.8 |
+| Program Evaluation | 1227 | 739 | 265 | +178.9% | 60% | 61.6 |
+| Org Implementation | 1071 | 716 | 267 | +168.2% | 67% | 59.7 |
+| Teacher Ai Literacy | 924 | 615 | 233 | +163.9% | 67% | 51.2 |
+| Generative Ai Skills | 1230 | 748 | 292 | +156.2% | 61% | 62.3 |
+| Attitudes Trust | 1432 | 888 | 360 | +146.7% | 62% | 74.0 |
+| Workforce Upskilling | 1129 | 692 | 282 | +145.4% | 61% | 57.7 |
+| Adoption Behavior | 810 | 496 | 215 | +130.7% | 61% | 41.3 |
+| Learning Design | 1209 | 709 | 308 | +130.2% | 59% | 59.1 |
 | Higher Education | 756 | 453 | 234 | +93.6% | 60% | 37.8 |
-| Critical Ai Literacy | 678 | 382 | 224 | +70.5% | 56% | 31.8 |
-| Professional Education | 721 | 325 | 215 | +51.2% | 45% | 27.1 |
-| Sme Training | 589 | 292 | 208 | +40.4% | 50% | 24.3 |
+| Critical Ai Literacy | 679 | 382 | 225 | +69.8% | 56% | 31.8 |
+| Professional Education | 723 | 327 | 215 | +52.1% | 45% | 27.2 |
+| Sme Training | 590 | 293 | 208 | +40.9% | 50% | 24.4 |
 | Lifelong Learning | 600 | 277 | 221 | +25.3% | 46% | 23.1 |
-| Roi Measurement | 604 | 241 | 263 | -8.4% | 40% | 20.1 |
+| Roi Measurement | 605 | 242 | 263 | -8.0% | 40% | 20.2 |
 | K12 Education | 440 | 149 | 174 | -14.4% | 34% | 12.4 |
 | Tooling | 580 | 162 | 254 | -36.2% | 28% | 13.5 |
 
@@ -71,13 +71,13 @@ Categories ranked by a momentum score combining recent output density with year-
 | Cell | Total | Last-12m | 12-m share |
 |------|-------:|---------:|-----------:|
 | `higher-education/survey` | 17 | 17 | 100% |
-| `org-implementation/evaluation` | 9 | 9 | 100% |
+| `org-implementation/evaluation` | 10 | 10 | 100% |
 | `org-implementation/survey` | 5 | 5 | 100% |
 | `lifelong-learning/survey` | 5 | 5 | 100% |
 | `compliance/evaluation` | 12 | 11 | 92% |
 | `teacher-ai-literacy/survey` | 12 | 11 | 92% |
-| `assessment/survey` | 14 | 12 | 86% |
 | `program-evaluation/survey` | 6 | 5 | 83% |
+| `critical-ai-literacy/survey` | 6 | 5 | 83% |
 
 ---
 
@@ -87,12 +87,12 @@ Top venues by paper count (where present in the metadata):
 
 | Venue | Papers |
 |-------|--------|
-| Zenodo (CERN European Organization for Nuclear Research) | 1388 |
-| SSRN Electronic Journal | 319 |
+| Zenodo (CERN European Organization for Nuclear Research) | 1391 |
+| SSRN Electronic Journal | 320 |
 | Advances in computational intelligence and robotics book series | 221 |
 | Frontiers in Education | 195 |
-| Education Sciences | 137 |
-| Research Square | 136 |
+| Education Sciences | 138 |
+| Research Square | 137 |
 | Education and Information Technologies | 134 |
 | Open Science Framework | 130 |
 | Frontiers in Psychology | 128 |
@@ -107,7 +107,7 @@ Top venues by paper count (where present in the metadata):
 
 AI-literacy construct research is consolidating frameworks and taxonomies: definitions, dimensions and stage models (e.g. avoidance versus uncritical reliance as extremes) dominate recent output. A consensus definition is still missing — white space for synthesis.
 
-**Corpus size:** 2010 papers
+**Corpus size:** 2014 papers
 
 **Recent papers:**
 
@@ -121,7 +121,7 @@ AI-literacy construct research is consolidating frameworks and taxonomies: defin
 
 Pedagogy papers test teaching methods for AI literacy across settings; the evidence favors hands-on, task-based and critical-reflection approaches over tool-centric instruction.
 
-**Corpus size:** 1780 papers
+**Corpus size:** 1792 papers
 
 **Recent papers:**
 
@@ -135,7 +135,7 @@ Pedagogy papers test teaching methods for AI literacy across settings; the evide
 
 Compliance research is driven by the EU AI Act, including Article 4 literacy obligations. Papers document regulatory complexity and compliance cost for SMEs — ALaaS as 'practical interpreter' is well positioned against this evidence.
 
-**Corpus size:** 1551 papers
+**Corpus size:** 1557 papers
 
 **Recent papers:**
 
@@ -149,7 +149,7 @@ Compliance research is driven by the EU AI Act, including Article 4 literacy obl
 
 Attitudes and trust research (TAM, self-efficacy, AI anxiety) explains who engages with training and who resists. Expectation recalibration appears as a success factor across adoption studies.
 
-**Corpus size:** 1428 papers
+**Corpus size:** 1432 papers
 
 **Recent papers:**
 
@@ -163,7 +163,7 @@ Attitudes and trust research (TAM, self-efficacy, AI anxiety) explains who engag
 
 Generative-AI skills research covers prompting, LLM reliance and tool-task fit. Reliance patterns (over-trust vs avoidance) are the most actionable findings for curriculum design.
 
-**Corpus size:** 1224 papers
+**Corpus size:** 1230 papers
 
 **Recent papers:**
 
@@ -177,7 +177,7 @@ Generative-AI skills research covers prompting, LLM reliance and tool-task fit. 
 
 Program evaluation applies Kirkpatrick-style outcome models to AI training. Few studies reach levels 3–4 (behavior, business results) — the evaluation gap this research program targets.
 
-**Corpus size:** 1223 papers
+**Corpus size:** 1227 papers
 
 **Recent papers:**
 
@@ -191,7 +191,7 @@ Program evaluation applies Kirkpatrick-style outcome models to AI training. Few 
 
 Assessment research is fast-moving but fragmented: many self-report scales, few task-based or performance measures, limited psychometric validation. A validated, occupation-aligned assessment is a clear gap.
 
-**Corpus size:** 1214 papers
+**Corpus size:** 1224 papers
 
 **Recent papers:**
 
@@ -205,7 +205,7 @@ Assessment research is fast-moving but fragmented: many self-report scales, few 
 
 Learning-design research covers curriculum, workshops and courses. Adult-learning design principles (spacing, active learning, micro-learning) are imported from the learning sciences — cross-corpus evidence from learning-research applies directly.
 
-**Corpus size:** 1207 papers
+**Corpus size:** 1209 papers
 
 **Recent papers:**
 
@@ -219,7 +219,7 @@ Learning-design research covers curriculum, workshops and courses. Adult-learnin
 
 Workforce upskilling papers connect AI training to firm outcomes; panel studies (e.g. German establishment data) show training mediates adoption ROI — the empirical backbone of the ALaaS offer.
 
-**Corpus size:** 1127 papers
+**Corpus size:** 1129 papers
 
 **Recent papers:**
 
@@ -233,7 +233,7 @@ Workforce upskilling papers connect AI training to firm outcomes; panel studies 
 
 Org implementation research covers change management, readiness and capability building. The evidence stresses organizational factors (management support, processes) over tool access — adoption failures are mostly organizational.
 
-**Corpus size:** 1069 papers
+**Corpus size:** 1071 papers
 
 **Recent papers:**
 
@@ -247,7 +247,7 @@ Org implementation research covers change management, readiness and capability b
 
 Teacher AI literacy is a multiplier: teachers' own literacy and attitudes predict student outcomes. Teacher training studies offer transferable train-the-trainer evidence for ALaaS coaches.
 
-**Corpus size:** 921 papers
+**Corpus size:** 924 papers
 
 **Recent papers:**
 
@@ -261,13 +261,13 @@ Teacher AI literacy is a multiplier: teachers' own literacy and attitudes predic
 
 Adoption-behavior papers study usage patterns, personas and engagement after training. Persona migration and expectation recalibration are the emergent themes — inputs for onboarding design.
 
-**Corpus size:** 808 papers
+**Corpus size:** 810 papers
 
 **Recent papers:**
 
 - [2026-12] The influence of AI literacy on the cognitive determinants of generative AI adoption in the workplac — https://doi.org/10.5585/2026.31652
 - [2026-12] Employee behavioral responses to digital transformation in hospitality — https://doi.org/10.1108/ihr-06-2026-0056
-- [2026-11] A SYSTEMATIC LITERATURE REVIEW ON PRESCRIBED ARTIFICIAL INTELLIGENCE (AI) TECHNOLOGIES UTILIZATION A — https://doi.org/10.5281/zenodo.23912898
+- [2026-12] How generative AI adoption at work shapes employee quiet quitting: A dual-mechanism model. — https://doi.org/10.1037/apl0001451
 
 ---
 
@@ -289,7 +289,7 @@ Higher education is the most active application cell: generative-AI integration,
 
 Professional and executive education research covers corporate training, micro-credentials and certification — directly relevant to ALaaS tier and certificate design.
 
-**Corpus size:** 721 papers
+**Corpus size:** 723 papers
 
 **Recent papers:**
 
@@ -303,7 +303,7 @@ Professional and executive education research covers corporate training, micro-c
 
 Critical AI literacy covers ethics, bias, misinformation and deepfakes. It is the differentiated layer of literacy programs — and the weakest in most commercial offerings.
 
-**Corpus size:** 678 papers
+**Corpus size:** 679 papers
 
 **Recent papers:**
 
@@ -317,7 +317,7 @@ Critical AI literacy covers ethics, bias, misinformation and deepfakes. It is th
 
 ROI measurement connects training to productivity and firm performance. Econometric studies exist at firm level; training-specific ROI evidence is sparse — white space for the definitive measurement framework.
 
-**Corpus size:** 604 papers
+**Corpus size:** 605 papers
 
 **Recent papers:**
 
@@ -345,7 +345,7 @@ Lifelong-learning research frames AI literacy as continuous capability: self-dir
 
 SME training research is dominated by survey studies (TOE/DOI frameworks); barriers rank skills first. Large-scale panel evidence for SME training ROI is scarce — a genuine gap.
 
-**Corpus size:** 589 papers
+**Corpus size:** 590 papers
 
 **Recent papers:**
 

@@ -1,6 +1,6 @@
 # AI-Literacy Research Trends (12-Month View)
 
-**Generated:** 2026-12-16  
+**Generated:** 2026-12-17  
 **Window:** since 2025-12 — 12350 of 20574 papers
 
 ## 🔥 Keyword Bursts

@@ -1,6 +1,6 @@
 # AI-Literacy Research — Literature Review
 
-**Generated:** 2026-12-16  
+**Generated:** 2026-12-17  
 **Corpus:** 20,574 papers across 20 categories
 
 > Synthesis of the AI-literacy research corpus. Category insights are drawn from title/abstract analysis of the papers themselves.

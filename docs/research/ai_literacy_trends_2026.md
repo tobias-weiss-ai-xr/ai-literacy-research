@@ -1,27 +1,27 @@
 # AI-Literacy Research Trends (12-Month View)
 
-**Generated:** 2026-12-17  
-**Window:** since 2025-12 — 12350 of 20574 papers
+**Generated:** 2026-12-18  
+**Window:** since 2025-12 — 12403 of 20657 papers
 
 ## 🔥 Keyword Bursts
 
 | Keyword | Recent | Total | Burst |
 |---------|--------|-------|-------|
 | continuum | 46 | 47 | 1.6× |
-| measurement | 441 | 507 | 1.4× |
-| transfer | 374 | 448 | 1.4× |
-| agentic | 280 | 323 | 1.4× |
-| article 4 | 31 | 38 | 1.4× |
+| measurement | 446 | 512 | 1.5× |
+| transfer | 379 | 453 | 1.4× |
+| agentic | 282 | 325 | 1.4× |
+| article 4 | 32 | 39 | 1.4× |
 | micro-learning | 6 | 7 | 1.4× |
-| framework | 4360 | 5690 | 1.3× |
-| sme | 2744 | 3625 | 1.3× |
-| assessment | 2405 | 3053 | 1.3× |
-| evaluation | 2063 | 2668 | 1.3× |
-| outcome | 1600 | 2076 | 1.3× |
-| acceptance | 1088 | 1445 | 1.3× |
-| readiness | 1052 | 1300 | 1.3× |
-| agent | 853 | 1100 | 1.3× |
-| compliance | 581 | 768 | 1.3× |
+| framework | 4385 | 5723 | 1.3× |
+| sme | 2759 | 3643 | 1.3× |
+| assessment | 2420 | 3070 | 1.3× |
+| evaluation | 2075 | 2687 | 1.3× |
+| outcome | 1613 | 2093 | 1.3× |
+| acceptance | 1096 | 1455 | 1.3× |
+| readiness | 1059 | 1309 | 1.3× |
+| agent | 855 | 1102 | 1.3× |
+| compliance | 584 | 771 | 1.3× |
 
 ## 📈 Fastest-Growing Cells
 
@@ -40,7 +40,7 @@
 | `k12-education/experiment` | 1 | 1 | 100% |
 | `professional-education/experiment` | 1 | 1 | 100% |
 | `adoption-behavior/experiment` | 1 | 1 | 100% |
-| `attitudes-trust/survey` | 28 | 30 | 93% |
+| `attitudes-trust/survey` | 29 | 31 | 94% |
 | `compliance/evaluation` | 11 | 12 | 92% |
 
 ## What This Means for the ALaaS Research Program

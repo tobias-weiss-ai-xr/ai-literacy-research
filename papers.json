@@ -3982,32 +3982,6 @@
   "venue": "International Journal of Islamic Finance and Sustainable Development"
  },
  {
-  "title": "Artificial Intelligence Technologies in Manufacturing",
-  "date": "2026-12",
-  "url": "https://doi.org/10.21872/annual2026_17010",
-  "category": "roi-measurement",
-  "subcategory": "theory",
-  "authors": [
-   "Wolday Abrha",
-   "Mustafa Faleh"
-  ],
-  "abstract": "The ongoing digital transformation within the manufacturing industry, driven by Industry 4.0, presents a major opportunity to leverage Artificial Intelligence (AI) for operational excellence. This study focuses on two pivotal AI applications: predictive maintenance and computer vision\u2013based quality inspection, to enhance equipment reliability and product quality. Predictive maintenance utilizes internet of things, sensor data, and computerized maintenance management systems to forecast failures and reduce unplanned downtime, while computer vision automates defect detection through deep learning models. Despite promising academic progress, industrial adoption remains limited due to challenges such as poor data readiness, costly labeling processes, and difficulties in realizing return on investment. To address these issues, this research employs the DMAIC framework, to design a pragmatic, semester-bounded framework for AI implementation in manufacturing. It integrates Python, TensorFlow, and Scikit-learn to develop and validate models, aiming for measurable performance improvements such as achieving an F1-score of at least 0.80 in defect detection or reducing unplanned downtime by 10%. Key deliverables include baseline and pilot key performance indicators, lightweight machine learning operations protocols, standard operating procedures for operator training, and a cost-benefit analysis.",
-  "venue": "IISE Annual Conference & Expo"
- },
- {
-  "title": "AI as a Core Competency: A Practical Framework for Upskilling Industrial & Systems Engineers",
-  "date": "2026-12",
-  "url": "https://doi.org/10.21872/annual2026_17910",
-  "category": "workforce-upskilling",
-  "subcategory": "theory",
-  "authors": [
-   "Lowes",
-   "Prabhat Rao Pinnaka"
-  ],
-  "abstract": "Presentation Summary AI and Machine Learning have moved from experimental technologies to core \u201cIndustry Optimization Tools\u201d that influence forecasting, scheduling, quality, and operational decision-making. As these tools become embedded in daily workflows, Industrial and Systems Engineers must build new competencies that enable them to work effectively with advanced analytics and agentic AI\u2014AI systems capable of monitoring processes, identifying exceptions, and recommending or initiating actions within defined boundaries. This presentation outlines a practical framework for integrating AI and agentic skills into an ISE team\u2019s professional development strategy. The session begins with a structured approach for identifying the competencies most relevant to ISE roles, including predictive modeling, simulation, optimization, anomaly detection, and the supervision of agentic workflows that provide decision-ready insights. A streamlined learning model will be presented, emphasizing core AI literacy, applied problem-solving, and tool-specific proficiency. The focus is on building confidence in interpreting model outputs, understanding uncertainty, validating agent recommendations, and integrating AI insights into existing engineering routines. The session also provides guidance on designing workflows that support adoption\u2014establishing human-in-the-loop review steps, encouraging transparent decision-making, and creating feedback loops that strengthen both the engineer\u2019s skills and the performance of AI agents. Finally, attendees will learn practical methods for assessing capability growth and linking new skills to improvements in decision quality, operational efficiency, and team readiness. This presentation offers a concise, actionable roadmap for developing a future-ready ISE workforce equipped to collaborate with AI and agentic systems.",
-  "venue": "IISE Annual Conference & Expo"
- },
- {
   "title": "THE IMPACT OF ARTIFICIAL INTELLIGENCE ON LOGISTICS AND SUPPLY CHAIN MANAGEMENT: A CONCEPTUAL ANALYSIS AND PRACTICAL FRAMEWORK FOR MICRO, SMALL AND MEDIUM ENTERPRISES (MSMES) IN INDIA",
   "date": "2026-12",
   "url": "https://doi.org/10.5281/zenodo.25382011",
@@ -4110,18 +4084,6 @@
   "venue": "Frontiers in Education"
  },
  {
-  "title": "Construct Validity and Conceptual Model Testing of Artificial Intelligence (AI) Technology Acceptance Based on the Technology Acceptance Model (TAM) among Guidance and Counseling Students",
-  "date": "2026-12",
-  "url": "https://doi.org/10.2991/978-94-6239-887-0_7",
-  "category": "attitudes-trust",
-  "subcategory": "theory",
-  "authors": [
-   "Unhaluddin T. Kurniawan"
-  ],
-  "abstract": "",
-  "venue": "Advances in Social Science, Education and Humanities Research"
- },
- {
   "title": "Building Critical Literacies for Responsible Data and AI Practices",
   "date": "2026-12",
   "url": "https://doi.org/10.1093/9780197836293.003.0006",
@@ -4161,18 +4123,6 @@
   ],
   "abstract": "BACKGROUND: Competency-based surgical education emphasizes the need for objective, formative, and data-driven assessment to guide learner development and ensure clinical competence. Some assessment practices are vulnerable to bias, variability, and faculty burden, particularly as expectations for the number of assessments completed increase. AI has emerged as a potential solution to enhance objectivity, scalability, and feedback in surgical education assessment. However, there remains a lack of comprehensive and up-to-date synthesis specifically examining how AI is being applied to the assessment of surgical trainees' competencies within competency-based medical education (CBME) frameworks. OBJECTIVE: The aim of this review was to map how AI is being used to assess surgical trainees within graduate medical education (GME) and to identify evidence gaps that can inform evidence-based practice and research. METHODS: We conducted a scoping review following PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews) and the Arksey and O'Malley framework. We included empirical studies that used AI-enabled tools or algorithms to assess surgical trainees' skills or competence. We searched Web of Science, PubMed, Embase, PsycINFO, and ERIC, supplemented by backward and forward reference searching. Screening was conducted in Covidence, and data were charted using a calibrated protocol capturing study characteristics, assessment features, AI applications, input data, performance metrics, and ethical reporting. AI applications were categorized using a hybrid inductive-deductive approach, and coded information was summarized descriptively. RESULTS: A total of 283 studies met inclusion criteria. Most studies (n=222, 78%) applied AI for automated skill assessment, predominantly in simulation or robotic settings. Additional applications included generating real-time or post hoc feedback (n=35, 12%), predicting future performance (n=22, 8%), analyzing narrative assessments (n=23, 8%), and developing assessment items (n=16, 6%). Visual and sensor data were the most common inputs. Frequently used algorithms include deep learning models (n=143, 51%; eg, convolutional neural networks [CNNs]) and traditional machine learning techniques (n=111, 39%; eg, support vector machines [SVMs]). Although reported model performance was generally high, results were heterogeneous. Ethical considerations, including bias, were infrequently addressed (57/283, 20%). CONCLUSIONS: AI shows promise for enhancing surgical education assessment but remains narrowly applied. Evidence remains limited for complex clinical settings, nontechnical skills, and the responsible use of AI. Ethical guidelines and validation in real operative environments are urgently needed to support safe and equitable integration of AI-enabled assessment in surgical education. By specifically mapping AI-enabled assessment across surgical education, this review extends prior reviews of AI in surgical training by clarifying where AI is being applied, how these applications are being evaluated, and where important methodological and ethical gaps remain. However, the included studies were heterogeneous, limiting direct comparisons, and no formal critical appraisal was conducted.",
   "venue": "JMIR Medical Education"
- },
- {
-  "title": "Communication Competence, Perceived Conversational Quality, and User Frustration in Human\u2013AI Dialogue: A Systematic Literature Review",
-  "date": "2026-12",
-  "url": "https://doi.org/10.29303/iccsproceeding.v4i1.3920",
-  "category": "ai-literacy-construct",
-  "subcategory": "method",
-  "authors": [
-   "Muhammad Jamiluddin Nur"
-  ],
-  "abstract": "Chatbots, voice assistants, and virtual patients powered by large language models (LLMs) are now used in communication training, service encounters, and everyday social interaction. They make practice easier to scale and usually carry lower stakes than a real encounter. The experience, however, is uneven. Users may become more competent communicators, yet they can also become frustrated when the system loses pragmatic coherence or sounds emotionally artificial. This systematic literature review brings together empirical full-text evidence on communication and interactional competence, perceived conversational quality, and user frustration in human\u2013AI dialogue. The review followed the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA 2020) guidelines and used a locked Population\u2013Concept\u2013Context (PCC) eligibility framework. Searches of Scopus (n = 61) and OpenAlex (n = 119) produced 180 records. Sequential deduplication removed 43 records, leaving 137 for title and abstract screening. Of these, 36 reports were sought for retrieval; 6 could not be obtained as readable full texts, and 30 were assessed for eligibility. Eight reports were excluded (E2 = 2; E5 = 6), leaving 22 empirical studies published between 2020 and 2026. Each study was appraised with a design-appropriate tool: RoB 2, ROBINS-I, MMAT, CASP, or JBI. Across randomized trials, mixed-methods studies, and qualitative work, conversational AI helped users build structured communication skills and often reduced learner anxiety by providing a psychologically safe place to practise. Perceived quality fell when voices sounded robotic or the novelty of the system wore off. Speech-recognition errors, delayed responses, and inaccurate automated grading were common sources of frustration. Conversational AI is therefore useful as a scalable scaffold for communication training. It is not a substitute for human interaction when emotional attunement matters.",
-  "venue": "Proceedings Of International Conference On Communication Science"
  },
  {
   "title": "Faculty AI Anxiety in Higher Education: A Five-Dimensional Framework for Institutional Adaptation and Sustainable AI Integration",
@@ -68695,20 +68645,6 @@
   "venue": "SUPSI ARIS"
  },
  {
-  "title": "Prompt\u2019n\u2019Play: Improving Teachers\u2019 AI literacy through Secondary Learning Outcomes of a Serious Game",
-  "date": "2026-09",
-  "url": "https://doi.org/10.34190/ecgbl.20.1.4928",
-  "category": "teacher-ai-literacy",
-  "subcategory": "theory",
-  "authors": [
-   "Massimiliano Andreoletti",
-   "Andrea Tinterri",
-   "Maria Concetta Carruba"
-  ],
-  "abstract": "The increasing diffusion of generative artificial intelligence in educational contexts calls for strengthening teachers\u2019 AI literacy. AI literacy is increasingly understood as a multidimensional construct encompassing cognitive, operational, critical, and ethical competencies, including understanding AI systems, evaluating their outputs, and applying them responsibly in educational settings (Ranieri et al., 2024; Chiu et al., 2024; Tenberga & Daniela, 2024; Pei et al., 2026). In line with self-efficacy theory (Bandura, 1997), teachers\u2019 perceived competence and confidence are crucial for translating such knowledge into pedagogical practices. However, while many studies focus on students, research examining how interventions designed for pupils may also produce professional learning benefits for the teachers who implement them remains limited (Traga Philippakos & Rocconi, 2025). This study addresses this gap by analyzing the indirect effects of Prompt\u2019n\u2019Play, a serious board game designed to develop primary school students\u2019 skills in prompt engineering, understanding generative models, bias awareness, and responsible AI use. The intervention builds on evidence highlighting the significant impact of serious games and game-based learning on motivation, cognitive engagement, and deep learning (Schrader, 2023), as well as on situated teacher professional development (Pozzi & Persico, 2024). After a short introductory training session, teachers implemented the game in their classrooms as facilitators. A single-group pre\u2013post design with repeated measures was adopted with 15 primary school teachers. Data were collected through Likert-scale instruments measuring perceived understanding of AI, instructional use of AI tools, self-efficacy in AI integration, and intention for future use, in line with technology acceptance models (Davis, 1989; Venkatesh et al., 2012). Paired-sample analyses and regression analyses were conducted to examine pre\u2013post changes and the predictive role of perceived understanding and self-efficacy on teachers\u2019 intention to integrate AI into future practice. The results suggest that facilitating AI-focused game-based activities, although designed for students, can also constitute a form of situated professional learning for teachers, strengthening AI literacy and teaching agency.",
-  "venue": "European Conference on Games Based Learning"
- },
- {
   "title": "AI Literacy for Legal Translation: Developing Digital Resilience",
   "date": "2026-08",
   "url": "https://arxiv.org/abs/2608.04641",
@@ -121744,18 +121680,6 @@
   "venue": "Biological and Clinical Sciences Research Journal"
  },
  {
-  "title": "Ai literacy and academic integrity in a globalised educational system: A systematic review.",
-  "date": "2026-04",
-  "url": "https://doi.org/10.51168/x2x7q303",
-  "category": "ai-literacy-construct",
-  "subcategory": "method",
-  "authors": [
-   "Albert Byiringiro"
-  ],
-  "abstract": "The rapid integration of AI in higher education has revolutionized teaching, evaluation, and learning mechanisms, but at the same time, there are global concerns about the AI-related threats to academic integrity. Background: The increased usage of generative AI in higher education has further fueled the debate on the application of good AI practices and the need for AI literacy to ensure academic integrity in various educational settings. Objective: This systematic review was conducted to identify the definition of AI literacy and its association with AI-related integrity challenges in higher education settings. Methods: The qualitative thematic synthesis was conducted on 29 peer-reviewed articles (2015 to 2025) following the guidelines of the PRISMA 2020 protocol, utilizing literature from prominent scholarly databases. Results: The results of the systematic review indicate that there are various definitions of AI literacy in various settings, and there is no unified definition of AI literacy in learning settings. The results further indicate that there are various AI-related threats to academic integrity in various settings, and the usage of ChatGPT is on the rise, leading to plagiarism and authorship issues in various settings. Regional analysis: The results indicate that there are more studies in the Global North compared to the Global South. Conclusion: The results indicate that there is an association between AI literacy and AI-related integrity challenges in various settings. Implications for future research: The results of the systematic review indicate the need for further research to investigate the effect of AI literacy on good AI practices in various settings.",
-  "venue": "SJ Education Research Africa"
- },
- {
   "title": "Tracing Everyday AI Literacy Discussions at Scale: How Online Creative Communities Make Sense of Generative AI",
   "date": "2026-03",
   "url": "https://arxiv.org/abs/2603.09055",
@@ -133762,32 +133686,6 @@
   ],
   "abstract": "This study examines science teachers\u2019 attitudes and perspectives on Artificial Intelligence (AI) integration into teaching practices. Existing research has largely framed teacher engagement with AI through simplistic binaries of acceptance or resistance, limiting our understanding of how educators perceive both the opportunities and risks of AI. To address this gap, we surveyed 853 K-12 science teachers from Missouri and Texas, applying an alternative, six-dimensional framework grounded in empowerment and protectionism across teacher and student domains. We adapted and validated a 24-item instrument originally designed for literacy educators to the science education context. Confirmatory factor analysis of the 552 participants who completed at least 85% of the survey confirmed strong structural validity and reliability (CFI = 0.928; RMSEA = 0.078) across six factors. Our findings revealed that demographic factors such as teacher age, years of experience, and school location (rural or urban) were not significantly associated with AI-related attitudes. However, professional development (PD) and grade level taught were significant predictors. Teachers with no AI-related PD reported significantly lower empowerment levels compared to those with even minimal PD exposure. Additionally, P-2 science teachers consistently scored lower than their peers in grades 3\u201312 across multiple factors of empowerment and protectionism. This research contributes a validated instrument for assessing science teachers\u2019 perspectives on AI and underscores the need for equity-focused, developmentally appropriate PD. Supporting teachers\u2019 AI literacy is essential to prevent the reproduction of existing biases and inequalities as AI becomes more integrated into science education.",
   "venue": "Journal of Science Education and Technology"
- },
- {
-  "title": "AI-Driven Automated Writing Evaluation Feedback and Its Role in Developing EFL Writing Assessment Literacy : A Mixed-Methods Study",
-  "date": "2026-03",
-  "url": "https://doi.org/10.18823/asiatefl.2026.23.1.6.81",
-  "category": "assessment",
-  "subcategory": "method",
-  "authors": [
-   "Wei-Chi Pan Vicky"
-  ],
-  "abstract": "",
-  "venue": "The Journal of AsiaTEFL"
- },
- {
-  "title": "Technology Acceptance and Faculty Readiness for AI-Integrated Teaching in Higher Education",
-  "date": "2026-03",
-  "url": "https://doi.org/10.62345/jads.2026.15.2.11",
-  "category": "attitudes-trust",
-  "subcategory": "theory",
-  "authors": [
-   "Ijaz Hussain",
-   "Asifa Parveen",
-   "Shahana Parveen"
-  ],
-  "abstract": "The recent integration of artificial intelligence (AI) into higher education has altered educational processes, but faculty preparedness to teach with AI is uneven, especially in developing countries. Though previous studies have comprehensively examined students' technology acceptance, scant empirical research has examined faculty members' readiness to embrace AI tools and integrate the technology into their pedagogy. Based on the Technology Acceptance Model, this paper examines the association between technology acceptance variables and the faculty preparedness to AI-based embedded learning in Indian institutions of higher education in Punjab, Pakistan. The research used a quantitative correlational design. The data were collected from 350 faculty members via stratified random sampling across public and private universities. Perceived usefulness, perceived ease of use, attitude towards AI, AI self efficacy, and faculty preparation to teach using AI were measured using a structured questionnaire. The proposed hypotheses were tested using descriptive statistics, Pearson correlation analysis, and multiple regression. The results show that perceived usefulness, attitude to AI, and AI self-efficacy have a strong positive correlation, which predicts faculty readiness to use AI-integrated teaching, whilst perceived ease of use has a relatively weaker but positive relationship. The model shows a high proportion of variance in faculty readiness, with both psychological and cognitive variables playing crucial roles in AI adoption. The research has a role to play in generalizing technology acceptance theory to the realm of AI-based pedagogy, as well as in effectively implementing institutional policy, faculty development curricula, and strategic digital transformation programs in higher education.",
-  "venue": "Journal of Asian Development Studies"
  },
  {
   "title": "Human-AI Collaboration in Large Language Model-Integrated Building Energy Management Systems: The Role of User Domain Knowledge and AI Literacy",
@@ -155591,18 +155489,6 @@
   "venue": "Joint Research Centre (European Commission)"
  },
  {
-  "title": "Implementing the EU AI ACT at the national level: models and perspectives",
-  "date": "2026-01",
-  "url": "https://www.dpceonline.it/index.php/dpceonline/article/view/2791",
-  "category": "compliance",
-  "subcategory": "development",
-  "authors": [
-   "Luca Mezzetti"
-  ],
-  "abstract": "The essay analyzes the various models adopted by European Union Member States for the implementation of the EU AI Act, highlighting how the regulation is deeply impacting national systems at the regulatory, organizational, and institutional levels. Through a comparative review of national experiences, the author distinguishes between those states that have already adopted a comprehensive implementing law, those that rely on sector-specific legislation or regulatory acts, those still in the legislative development phase, and those without specific implementing measures. Particular attention is paid to defining the governance structures required by the European regulation, with regard to market surveillance authorities, notification authorities, and bodies responsible for the protection of fundamental rights. The analysis highlights national models characterized by a strong role of independent authorities and specialized agencies. The implementation of the AI Act represents not only a process of regulatory compliance, but also a deep transformation of forms of public governance, destined to redefine the relationship between technological innovation, the protection of fundamental rights, and public powers in European legal systems.",
-  "venue": "DPCE Online"
- },
- {
   "title": "Comprehensive AI Literacy: The Case for Centering Human Agency",
   "date": "2025-12",
   "url": "https://arxiv.org/abs/2512.16656",
@@ -163383,18 +163269,6 @@
   "venue": "Edward Elgar Publishing eBooks"
  },
  {
-  "title": "Issues and Trends in Educational Leadership: From Hybrid Pedagogy to AI Literacy",
-  "date": "2025-12",
-  "url": "https://ijedict.dec.uwi.edu/viewarticle.php?id=3513",
-  "category": "ai-literacy-pedagogy",
-  "subcategory": "method",
-  "authors": [
-   "Pablo A; Liberty University; phdartero@gmail.com Artero Abellan"
-  ],
-  "abstract": "The accelerating pace of technological change is transforming the role of educational leaders worldwide. In the aftermath of the COVID-19 pandemic, hybrid pedagogy has evolved from an emergency solution into a sustainable instructional model that requires strategic planning, pedagogical innovation, and institutional support. At the same time, the rapid integration of artificial intelligence (AI) into educational settings presents new opportunities and challenges, requiring leaders to develop both technical knowledge and ethical awareness. This article explores two major trends reshaping educational leadership: the institutionalization of hybrid pedagogy and the increasing importance of AI literacy for educators and students. Drawing on recent research, policy frameworks, and international case studies, the article examines how these trends demand a shift in leadership practices toward flexibility, equity, and digital competence. Key themes include data-informed decision-making, inclusive access to technology, and professional development for AI integration. The article concludes by outlining strategic priorities for educational leaders who seek to build responsive and future-ready learning environments. These include fostering innovation, ensuring digital equity, and creating institutional cultures that balance technological change with human-centered values.",
-  "venue": "The International Journal of Education and Development using Information and Communication Technology (The University of the West Indies)"
- },
- {
   "title": "Impact of Artificial Intelligence (AI) on Teacher Self-Efficacy: A Systematic Literature Review",
   "date": "2025-12",
   "url": "https://doi.org/10.70670/sra.v3i4.626",
@@ -170189,20 +170063,6 @@
   ],
   "abstract": "REVIEW OF \u201cEXPLORING AI IN EDUCATION THROUGH INTERDISCIPLINARY COLLABORATION\u201d",
   "venue": ""
- },
- {
-  "title": "An Exploration of Theoretical and Practical Teaching Reform in GNSS Courses Education Empowered by Generative AI",
-  "date": "2025-11",
-  "url": "https://doi.org/10.62177/jetp.v2i4.767",
-  "category": "ai-literacy-pedagogy",
-  "subcategory": "theory",
-  "authors": [
-   "Hongyang Ma",
-   "Ge Shi",
-   "Nan Shen"
-  ],
-  "abstract": "With the rapid advancement of artificial intelligence, particularly the increasing sophistication of Generative AI and Large Language Models (LLMs), the field of education is encountering unprecedented opportunities and challenges. This manuscript, taking the course Principles and Applications of Global Navigation Satellite System as a case study, presents an in-depth exploration of integrating Generative AI into both the theoretical and practical components of the curriculum. The objective is to enhance classroom instructional effectiveness, stimulate student engagement, and cultivate innovative capabilities. This manuscript encompasses several key areas: the auxiliary role of Generative AI in theoretical knowledge instruction, including concept elucidation, case-study generation, and automated question-and-answer support; the innovation of practical teaching models facilitated by AI, such as the design of virtual simulation experiments, provision of personalized project guidance, and assistance in data analysis and report composition; and the reform of the course assessment framework based on AI-driven methodologies. Through a critical analysis and reflection on these pedagogical reforms, this study aims to construct a new and effective educational paradigm for GNSS course that is adapted for both highly efficient and intellectually stimulating.",
-  "venue": "Journal of Educational Theory and Practice"
  },
  {
   "title": "AI &amp; Data Competencies: Scaffolding holistic AI literacy in Higher Education",
@@ -200137,45 +199997,6 @@
   "venue": "Journal of Computer Education"
  },
  {
-  "title": "Deep Learning Pedagogies Enhance AI Literacy in Elementary Students: A Five-Cycle Implementation Study",
-  "date": "2025-06",
-  "url": "https://doi.org/10.58524/oler.v5i1.720",
-  "category": "ai-literacy-pedagogy",
-  "subcategory": "method",
-  "authors": [
-   "Stefanus Christian Relmasira",
-   "Jonan Phillip Donaldson"
-  ],
-  "abstract": "The urgency to integrate Artificial Intelligence (AI) literacy into primary education in Indonesia is driven by the increasing presence of AI technologies in everyday life and the nation\u2019s strategic vision to prepare a future-ready workforce. However, current teaching practices remain largely behavioristic and content-driven, lacking the pedagogical depth needed to foster conceptual understanding and ethical engagement with AI. This study addresses this gap by investigating how deep-learning pedagogies\u2014approaches that pursue deep learning as a goal through active, reflective, and collaborative experiences\u2014 can be used to improve AI literacy among fifth-grade students. Grounded in design-based research (DBR), the study implemented and refined the Associative Model of AI Literacy (AMAIL), a framework integrating cognitive constructivism, social constructivism, constructionism, and transformative learning theories. The intervention spanned five cycles in three public schools in Salatiga, involving 118 students. Learning outcomes were assessed using pre- and post-tests and student reflections, with analysis conducted through bootstrap methods and Exact McNemar\u2019s tests. Findings showed statistically significant improvements in students\u2019 ability to recognize AI, explain its logic, and reflect on its ethical implications. The study demonstrates how deep-learning approaches, when applied iteratively and contextually, can foster not only technical understanding but also critical and ethical AI literacy in primary education. These findings can inform educators and government stakeholders in designing and implementing pedagogical strategies that support comprehensive AI literacy development at the primary level",
-  "venue": "Online Learning In Educational Research (OLER)"
- },
- {
-  "title": "Adoption of Artificial Intelligence in services: an extended Technology Acceptance Model (TAM) applied to high and low involvement contexts",
-  "date": "2025-06",
-  "url": "https://hdl.handle.net/10810/76688",
-  "category": "attitudes-trust",
-  "subcategory": "method",
-  "authors": [
-   "I\u00f1igo Fern\u00e1ndez S\u00e1nchez"
-  ],
-  "abstract": "This study examines the adoption of Artificial Intelligence (AI) in service contexts using an extended Technology Acceptance Model (TAM). The research aims to understand how different factors (such as perceived usefulness, perceived ease of use, trust, knowledge or innovativeness) affect users' intention to adopt AI across three stages of the service process: pre-service arrangements, service interaction, and direct service provision. A comparative approach is applied by analyzing two service scenarios with different levels of user involvement: healthcare (high-involvement) and restoration (low-involvement). Based on a survey of 212 participants and a structural equation model (PLS-SEM), results show that trust is the most consistent predictor of AI adoption across all service stages. Perceived usefulness and knowledge also play a significant role, whereas perceived ease of use only has an indirect effect through trust. Additionally, users in high-involvement contexts (healthcare) show more reluctance toward AI, especially in direct service delivery. These findings offer practical insights for organizations aiming to implement AI-based solutions and contribute to the academic discussion on digital innovation in services.",
-  "venue": "Communities in ADDI (University of the Basque Country)"
- },
- {
-  "title": "AI Literacy Meets Ethics: Critical Appraisal's Mediating Role in Shaping Ethical Awareness in Higher Education",
-  "date": "2025-06",
-  "url": "https://doi.org/10.58524/oler.v5i1.508",
-  "category": "critical-ai-literacy",
-  "subcategory": "method",
-  "authors": [
-   "Pramudya Asoka Syukur",
-   "M. Miftach Fakhri",
-   "Firdaus Firdaus"
-  ],
-  "abstract": "As artificial intelligence increasingly permeates higher education systems worldwide, developing students' ethical awareness has become essential for responsible AI implementation. This study seeks to examine the connections between technical understanding, applied knowledge, and critical appraisal in shaping ethical awareness within the context of AI literacy. The study utilizes a quantitative method, applying Partial Least Squares Structural Equation Modeling (PLS-SEM) to data gathered from 322 university students. The findings indicate that technical understanding has a direct favorable influence of 0.180 on ethical awareness, while applied knowledge demonstrates a stronger impact of 0.467. Critical appraisal serves as a significant complementary partial mediator, with indirect path coefficients of 0.083 for technical understanding and 0.155 for applied knowledge, strengthening their relationships with ethical awareness. This study concludes that AI literacy educational programs should not only emphasize technical and applied knowledge but also foster critical appraisal skills to promote ethical AI usage.",
-  "venue": "Online Learning In Educational Research (OLER)"
- },
- {
   "title": "Feeling Guilty Being a c(ai)borg: Navigating the Tensions Between Guilt and Empowerment in AI Use",
   "date": "2025-05",
   "url": "https://arxiv.org/abs/2506.00094",
@@ -204724,20 +204545,6 @@
   ],
   "abstract": "Since the 1980s, automation has transformed clinical laboratory operations, enabling laboratories to keep pace with growth despite workforce shortages. Automation has become a mainstream application in laboratories of all sizes. While traditional robotic automation technologies have allowed laboratories to streamline manual tasks such as sample processing, loading, and retrieval, automation lags for electronic work flows involving the interface between humans and computers. Robotic process automation (RPA) leverages software \u201crobots\u201d to automate repetitive, rule-based tasks traditionally requiring human input. This technology, based on machine learning and artificial intelligence, is often referred to as software robotics. RPA solutions can now handle tasks such as data entry, form filling, and file movement with speed and accuracy; these reduce human error, improve quality, and boost productivity. In healthcare settings, RPA can provide significant time savings and improved efficiencies by automating tasks such as patient onboarding, medical billing, claims processing, and report generation. This not only enhances operational efficiency but also enhances patient experiences by reducing wait times and error. In this Q&A, we explore how RPA can be utilized in pathology and the potential it holds to digitally transform work flows in clinical laboratories. Our experts will answer key questions about what RPA is, how it can be applied in laboratory medicine, and what improvements are necessary for widespread implementation. What is robotic process automation and what types of tasks are best suited for RPA? Simone Arvisais-Anhalt: Robotic process automation (RPA) is software that enables the automation of repetitive, rule-based tasks by programming software robots or \u201cbots\u201d to mimic human-computer interactions. These bots execute predefined actions with the goal of reducing manual effort, improving efficiency, and minimizing human error. The tasks best suited for RPA: Involve high-volume, repetitive processes Follow well-defined, rule-based work flows Require minimal human judgment Have structured data inputs and outputs Are low risk from a patient safety perspective. Daniel Holmes: Prototypically, RPA software can send keyboard input and move/click the mouse, but modern RPA tools can read and interact with screen contents\u2014images, text boxes, buttons, dropdown menus, and conditionally input and respond to other software applications. Additionally, they can leverage interaction with any software tool such as spreadsheets, databases, scripts, batchfiles, email clients, and application programming interfaces. In essence, if a human can do it, RPA can mimic it if appropriately programmed or configured. The tasks best suited to RPA are those that are repetitive, mundane, and error-prone because they are the easiest to mimic using programmatic work flows of RPA software and most likely to realize quality, morale improvement, and financial benefit. From a risk and regulatory standpoint, the task should attend to purely work flow-related administrative tasks and not have potential impact on patient care. Nicholas Spies: Classic use cases of RPA include repetitive data extraction, routine report generation, and bridging across non-interfaced legacy systems. In theory, any task a human can perform with a mouse and keyboard can be subjected to RPA. Therefore, it behooves us to highlight features of tasks that are poorly suited for RPA. Because most common RPA tools lack the ability to reason or adapt, they are limited to stable tasks that must be performed in the exact same way (with identical inputs and outputs) every single time. If a simple process map cannot be made for a given task, or if that process map contains too many exceptions or edge cases, the task is likely a poor RPA candidate. Additionally, if the task is rarely or easily performed, it may not be worth the effort to build and test the RPA solution. RPA failure modes can also be silent or opaque, making their use in \u201cmission critical\u201d tasks a decision that should not be taken lightly. If the target data is sufficiently structured and interfaced, a scheduled programming script (e.g., python, bash) may provide a more robust solution than RPA. Altogether, RPA can be conceptualized as a set of tools for interacting between disconnected systems in a well-defined, reproducible manner that can free skilled laboratory staff to apply their efforts to more valuable and complex problems. Dustin Bunch: The robots in RPA are not physical, but software \u201crobots\u201d that automate a tedious, repetitive process. You can think of RPAs as a recording of multistep human processes. Macros, used in MS Office products, are an early limited RPA able to record an individual\u2019s process of layout and data manipulation, which is activated at the touch of a button henceforth. The macros code may need cleanup to optimize it, but it is functional if the data input doesn\u2019t change. RPAs expand on this concept with increased flexibility and are not limited to a specific software or data input. Yet, the RPAs are great for repetitive tasks that require no human level interpretations of the results to continue. There are different levels where RPA can be applied. It can be programming assistance using large language models (LLMS) or full data stack applications that require data sources, data integration, data storage, data transformation, data versioning, data governance, and user interfaces. How is RPA being used at your institution or how can it be used in laboratory medicine? Daniel Holmes: In the past we have used RPA to perform isolated, time-consuming and repetitive tasks. For example, we once had to register 2500 anonymized research samples into the laboratory information system, all of which had the same blanket orders. Eighty hours of data entry time had been budgeted for this task, but recognizing that this could be achieved using RPA, we prepared an RPA tool in approximately 3 h that automated the entire login process. We also use RPA to digitize outpatient and out-of-network laboratory requisitions where the RPA software orchestrates interactions with the high-speed scanner, image processing tools (deskewing [correcting the skew], contrast/brightness, and resolution), barcode interpretation, optical character recognition, identification of health record numbers, conversion to PDF, making PDF text searchable, and saving requisitions in a manner that they can be rapidly retrieved by staff as needed. Another department in my institution uses RPA to extract registration information from requisitions to prepare it for data entry. The RPA reads fields from an image of a requisition, validates the contents against existing records, and prepares it for rapid cutting and pasting into registration software. This is an example of an \u201cattended\u201d RPA process where the repetitive work is performed by the RPA, but a human takes responsibility for vetting the final output. Nicholas Spies: Our lab has established a comprehensive enterprise data warehouse that aggregates and archives the most valuable data elements from our routine clinical and business operations into a series of structured databases that serve as the basis for most reporting and analytical tasks. However, RPA is still being used to extract, transform, and load data from sources that cannot or have not yet been interfaced into the data warehouse. So much so, in fact, that we have multiple staff focused on RPA efforts full-time. This team develops, validates, and implements nonclinical RPA solutions that extract courier information from scanned forms, move files between legacy systems, and other simple, rules-based tasks. These investments in RPA have led to noticeable increases in productivity, better data quality, and most notably, improved quality of life for our staff by off-loading these tedious and unengaging tasks. Simone Arvisais-Anhalt: Currently, RPA is being piloted in test environments by individual users to explore its capabilities and potential applications. After the implementation and stabilization of our new laboratory information system, we plan to scope out the deployment of RPA in live operational work flows. Our primary focus will be on using RPA to bridge gaps between disparate software systems and processes that do not seamlessly communicate, such as downloading reports from non-interfaced reference laboratories. Currently, human intervention is required to manually transfer information across these systems. By implementing RPA, we aim to reduce reliance on manual workarounds and improve efficiency in critical work flows. Dustin Bunch: Laboratory RPAs are currently being used to create reports and to reoptimize a machine learning model for staffing. For some reports, data is a combination of structured databases and unstructured data, often text. These reports can be either timed, where they use a scheduler software that executes code at predefined intervals, or action created. An action-created report requires a monitor software that triggers when a predefined action occurs. The action can be a specific result entry or the scanning of a document. Additionally, our machine learning model for anatomic pathology work flow gets updated monthly for changes in ordering patterns and surgeon changes. My team is in planning for improved RPA processes for infectious disease surveillance, cataloging reports from reference labs, and searchability of standard operating procedures. At the institutional level, RPA is being developed to aggregate and transform data, which will be cataloged and searchable in an attempt to prevent redundant aggregation that is occurring independently within the system. What are the resources and tools needed for implementation of RPA in a health system or clinical laboratory? Nicholas Spies: At the highest level, the first step in implementing an RPA solution is deciding which service to use. There are several options with a variety of feature sets and price points. Free, open-source options or trials of commercial products are often worth exploring first. Some institutions may even already have licenses for a particular commercial product in place, making the product selection step much simpler. Commercial solutions have made notable progress in recent years that have allowed them to push back on historical limitations to RPA, particularly as it pertains to flexibility features such as natural language processing or optical character recognition, or the incorporation of artificial intelligence in the forms of LLMs Before getting started, there is often a steep learning curve. There is no shortage of online support tools, forums, or instructional videos available to facilitate user engagement, and commercial products will likely have dedicated staff and training modules worth exploring. Once you\u2019re ready to start building, it behooves you to engage a wide variety of potential stakeholders whose work may be impacted by the solution. This allows you to avoid redundancy in efforts and better understand the task at hand, reducing the risk of unintended consequences downstream. Representation from IT groups is a must at these planning meetings, as often these RPA solutions will require standalone hardware and new software integrations and permissions to perform their desired task. Developed solutions must be extensively tested and validated before implementation. Having a predetermined analysis plan, success criteria, and governance structure will improve the likelihood that your RPA efforts achieve their goals. Simone Arvisais-Anhalt: Successful RPA implementation in clinical laboratories requires the following: Enterprise-supported RPA software: Due to strict cybersecurity standards in healthcare, it is essential to use RPA solutions that meet institutional security policies and have undergone formal IT review. Integration with existing IT infrastructure: The best approach is to leverage RPA tools already approved within the organization, such as those available through enterprise software subscriptions (e.g., Microsoft 365 Power Automate). Governance and oversight: Establishing guidelines for RPA deployment, monitoring, and ongoing evaluation helps ensure compliance and safety. Daniel Holmes: While there are some RPA tools that are open-source, the most feature-rich tools are commercial and so the institution would need to select and purchase access to a tool to be made available. In most contexts, this would involve departments outside of the laboratory per se and end users from many clinical and administrative departments along with information technology would participate in a selection process. Once RPA tools are selected and purchased there needs to be a process for requesting installation, receiving training, establishment of rules for appropriate application, validation, deployment, and downstream support\u2014the robustness of which is obviously related to the scale and impact of the tool. While a thorough exploration of this process is beyond the scope of this short article, the reader should consider that making \u201crobots\u201d with RPA amounts to low-code, no-code software development and so applications in a healthcare environment have privacy, data protection, and regulatory considerations along with the need for attendant sustainability, downtime, and support processes. It is noteworthy that RPA has become sufficiently mainstream that Microsoft Power Automate Desktop version is bundled with installations of Microsoft Windows 11. Dustin Bunch: People are the number one resource and the informatics stack is second. There is standalone commerical RPA software, but invariably when the limits of the software are identified then troubleshooting becomes a valuable skill. In the last 6 years of leading the laboratory informatics and data science groups, project rollouts have continued to improve as we identify new metrics to monitor. Our most useful team addition has been a dedicated project manager. As with any transformational project, truly understanding the project including deliverables and actual on-bench work flows are critical. This requires engaging with hospital informatics and all of the end users. Nothing is more frustrating than spending time and effort working on a useful project to find out nobody is using it due to fixable issues that should have been identified before go-live. From a nuts-and-bolts perspective, I treat my informatics projects the same as I would if I was validating a laboratory-developed test. RPA pipelines are no different. After development, I make a written validation plan with predefined metrics. If it fails a metric, then a new iteration is started. I also work hard on having test systems that can be thoroughly tested without going live and crossing my fingers. It is not always possible to have test systems in place. For those cases, I have extensive day-of validations that need to be performed before go-live. The plan should also include how to cleanly reverse changes to a live system quickly in case the validation fails. At the end of the day, the hardware, software, and work flows are important, but critical evaluation of the process is vital to prevent many problems later. I spend more time planning the validation than I do the development. How can introducing natural language processing and AI broaden the types of tasks that can be automated in the clinical lab? Simone Arvisais-Anhalt: The integration of natural language processing (NLP) and artificial intelligence (AI) can expand RPA applications in the clinical laboratory by enabling automation of more complex, unstructured tasks. While traditional RPA excels at rule-based, structured processes, AI-driven automation can handle tasks requiring language comprehension, contextual understanding, and adaptive decision-making. Nicholas Spies: The most significant barrier to widespread adoption of classical RPA tools was the relatively limited scope of problems they could solve: simple, rigid, explicitly definable processes on relatively well-structured data inputs. Expanding this scope will require tools for reliably extracting information from unstructured input data and combining it with a reasoning logic for flexible exception-handling. Image analysis tools such as optical character recognition (OCR) can aid in extracting unstructured information, while LLMs can allow for a greater degree of flexibility in what can be done with that now-extracted information through more effective NLP. To this end, the more modern commercial offerings focus on expanding beyond typical RPA tasks and into a suite of tools that include more flexibility in a of input data and more As these of business intelligence tools it will likely become more and more for laboratories to on them to perform the nonclinical tasks that are currently performed likely include quality from quality and patient regulatory compliance and or Dustin Bunch: and AI can expand the use of RPA in at the of that downstream processes without human include improved and data recent that LLMs can and code for This can also be applied to the laboratory for improved code times for data and code Daniel Holmes: While to RPA and LLMs some automation where the task we to avoid large of text to find data for some other simple application for which we developed a to standard operating By training a on our using our healthcare we able to make a tool that can be questions do I do if my is this and can respond with a answer with from the appropriate and to the primary PDF document. also reports from pathology where the of the text is of the either or can be to extract features of reports for (e.g., report from many reports, or feature for training or AI the same of process can be applied to from medicine, or and in to What improvements in technology are needed for and implementation of RPA? Dustin Bunch: Currently, RPAs some programming and that are often requiring Due to they are limited in the speed at which they can be It also the RPA is often to be by the end understanding of the RPA between the development and end which development and the is in the of their while the is often to the same language due to being in a different In the RPA in with LLMs will be that end users can RPA data without an understanding of the This will allow the to quickly and engage the hospital laboratory informatics groups with a At that the adoption will become the process required for implementation. Simone Arvisais-Anhalt: in the of use of RPA for end users will laboratory to and automation work flows without extensive IT Additionally, deployment of such as validation and will ensure that RPA is and and as Nicholas Spies: I think we are already a in the of these tools with their incorporation of and likely that as the scope of what can be automated so too will the on for clinical laboratories. the more the most to a need for institutional in working with these tools, and data more the most about the of automation tools is that there is a significant learning that must be before one can start to improvements in and would likely as much adoption as would any feature Altogether, I think a key focus of the modern laboratory should be a in our medical and in laboratory of which RPA and automation will be but not of the Daniel Holmes: I think that the of and implementation is related to ongoing limitations of the my that healthcare are often of that already The healthcare environment is by and in some to respond to are patient and and The is that in healthcare are by for technology applications may not be a It is on laboratory to identify appropriate in their development, information technology, or to applications in their environments and human resource for complex tasks to automation and software. RPA, robotic process large language natural language artificial The takes full responsibility that all on this have the required of for significant to the and of data, or analysis and of or the for final of the and to be for all of the that questions related to the or of any of the are appropriately and for has been from the all the is an for has from and the and from and is on the and for the of and is a of the of has from support to and from in the to is on the for of and in the and of Laboratory has or support from and",
   "venue": "Clinical Chemistry"
- },
- {
-  "title": "Empowerment of Micro, Small, and Medium Enterprises in Villages Based on Technology Through Community Service Programs",
-  "date": "2025-05",
-  "url": "https://doi.org/10.58988/jam.v4i1.426",
-  "category": "program-evaluation",
-  "subcategory": "method",
-  "authors": [
-   "Imam Sopingi",
-   "Ahmad Zeffa",
-   "Hanin Yumna"
-  ],
-  "abstract": "The community service program titled \"Technology-Based Village MSME Empowerment\" aims to enhance the competitiveness of rural MSMEs through digital technology adoption and financial management training. The program employed various methods, including lectures, hands-on training, group discussions, Q&A sessions, simulations, and post-training evaluations. A total of 102 MSME entrepreneurs from diverse sectors\u2014culinary, handicrafts, fashion, and services\u2014participated in the training held in Jombang. The training covered topics such as digital technology introduction, digital marketing strategies, the utilization of digital applications for business operations, and business collaboration techniques. Evaluation results indicated that 78% of participants found the training highly beneficial for business development in digital marketing, 70% successfully enhanced their digital marketing effectiveness, and 65% improved their financial management capabilities. The findings demonstrate that an integrated, technology-driven approach can help MSMEs adapt to the digital era, boost revenue, and strengthen business sustainability. The program concludes by emphasizing the importance of continuous training through multi-stakeholder collaboration, mentorship, and digital infrastructure development. This initiative presents an effective MSME empowerment model that can be adapted and implemented on a broader scale, considering local needs and conditions.",
-  "venue": "Jurnal Al Maesarah"
  },
  {
   "title": "Generative AI Literacy: A Comprehensive Framework for Literacy and Responsible Use",
@@ -209442,19 +209249,6 @@
   ],
   "abstract": "This Work-in-Progress (WIP) study systematically reviews the integration of Artificial Intelligence (AI) and virtual simulation tools in engineering education, focusing on their applications in both theoretical and laboratory settings. By examining how these technologies reshape traditional teaching methods, this study identifies effective practices for enhancing student engagement, performance, and skill development. These tools present transformative opportunities to enhance instructional delivery, personalize learning pathways, and bridge the gap between theoretical knowledge and practical application (Chen & Huang, 2020; Jungwoo & Winke, 2021). For example, virtual simulation tools like the Mars Exploration Control lab (Wang et al., 2024) enable students to engage in real-world engineering challenges, such as simulating autonomous rover navigation in complex terrains. This virtual lab has demonstrated a 30% increase in student engagement and a 20% boost in conceptual understanding, while improving team-based problem-solving dynamics by 25%. Similarly, AI-driven intelligent tutoring systems, applied in circuit analysis courses, provide real-time feedback on errors during problem-solving. These systems have reduced debugging times by 15% and led to over 85% of participants reporting improved confidence in their technical skills (Chen & Huang, 2020). This review centers on two primary research questions: (1) What AI and simulation tools are currently implemented in engineering education, and how are they applied? (2) What measurable impacts do these tools have on student outcomes, such as problem-solving accuracy, engagement levels, and the application of theoretical knowledge to real-world challenges? To address these questions, this study synthesizes findings from 25 quantitative empirical research studies published between 2012 and 2024, sourced from IEEE Xplore, ERIC, and Web of Science. Duplicates across databases were removed, and all studies underwent thematic coding to uncover patterns in how these technologies improve critical thinking, foster conceptual understanding, and enhance professional skill development. Despite these benefits, significant challenges hinder broader adoption. High implementation costs, limited institutional support, and gaps in faculty preparedness remain critical barriers (Zhao & Chen, 2022). For instance, while virtual labs like the Mars Exploration Control platform offer cost-effective solutions for resource-constrained environments, educators often feel unprepared to integrate these tools into their teaching. Targeted faculty workshops have been shown to increase confidence in integrating AI tools by 40%, highlighting the importance of strategic professional development (Zhao & Chen, 2022). Additionally, pilot programs at resource-limited institutions demonstrate that even simplified versions of AI tools can yield success: a deployment of the Mars Exploration Control lab in a remote learning setting improved course retention rates by 12% compared to traditional classrooms, underscoring the scalability of these technologies. This review uniquely synthesizes findings across diverse AI applications, bridging the gap between virtual simulations and intelligent tutoring systems to provide a holistic framework for engineering education. By focusing on tools that directly link theoretical learning to hands-on engineering challenges, this study addresses a critical need for preparing students for an AI-enhanced workplace. Additionally, it prioritizes equitable adoption by proposing strategies that ensure these tools are accessible to resource-limited institutions. With AI becoming a cornerstone of global engineering innovation, programs integrating these tools not only improve student outcomes but also position graduates for success in a competitive job market. For instance, 70% of students exposed to AI-enhanced labs reported a stronger ability to apply theoretical concepts during internships compared to 50% of their peers in traditional settings (De Silva et al., 2024). Institutions that lead in AI adoption will not only better prepare students but also secure their place as global leaders in STEM innovation, setting benchmarks for excellence in engineering education. Future work will expand the scope of this systematic review to include a larger set of articles and diverse institutional contexts. Next steps involve refining the thematic coding framework to account for emerging tools and conducting detailed analyses to inform faculty training, curriculum design, and institutional policies. The urgency of adopting these tools cannot be overstated\u2014engineering programs that fail to embrace AI risk falling behind in producing graduates equipped for a rapidly advancing global workforce. By addressing equity challenges and creating scalable strategies, this study aims to empower educators and administrators with actionable insights that transform engineering education for an AI-driven future. REFERENCES Chen, L., & Huang, W. (2020). Intelligent tutoring systems in engineering education: A systematic review and analysis. Journal of Engineering Education Research, 29(3), 205\u2013224. De Silva, D., Kaynak, O., El-Ayoubi, M., Mills, N., Alahakoon, D., & Manic, M. (2024). Opportunities and challenges of generative artificial intelligence: Research, education, industry engagement, and social impact. IEEE Industrial Electronics Magazine, 18(1), 20\u201334. https://doi.org/10.1109/MIE.2024.3382962 Jungwoo, R., & Winke, K. (2021). Innovative learning environments in STEM higher education: Opportunities and challenges of AI-assisted education. STEAM Education Journal, 15(2), 45\u201361. Wang, Z., Liu, Y., Wang, L., & Fu, L. (2024). A Mars exploration control virtual simulation experiment platform for engineering practice in control engineering education. IEEE Transactions on Education, 67(4), 610\u2013619. https://doi.org/10.1109/TE.2024.3392332 Zhao, Y., & Chen, F. (2022). Educator preparedness for AI integration: Addressing the training gap in engineering fields. Journal of Educational Technology & Society, 25(3), 33\u201344.",
   "venue": "ASEE Gulf Southwest Section Conference"
- },
- {
-  "title": "Teacher Training for Emerging Educational Technologies",
-  "date": "2025-04",
-  "url": "https://researchcorridor.org/article/view/421",
-  "category": "program-evaluation",
-  "subcategory": "theory",
-  "authors": [
-   "Lubna Ahmed Soomro",
-   "Muniza Malik"
-  ],
-  "abstract": "Background: With the rapid advancement of educational technologies, teacher training programs have become essential in preparing educators for the effective integration of these technologies into the classroom. However, the effectiveness of such training programs in enhancing teacher confidence and teaching effectiveness remains unclear. Objective: This study aims to assess the effectiveness of teacher training programs for emerging educational technologies by evaluating the relationship between training variables (e.g., duration, type of technology, prior experience) and teacher outcomes such as confidence in using technology and its impact on teaching effectiveness. Methods: A quantitative, descriptive, and correlational research design was employed. Data were collected using a self-administered questionnaire with 273 teachers who had recently participated in a teacher training program. The questionnaire used Likert scale items to measure independent variables such as training duration, type of technology, prior experience, and mode of delivery. Dependent variables included teacher confidence and teaching effectiveness. The data were analyzed using descriptive statistics, Shapiro-Wilk tests for normality, Cronbach\u2019s Alpha for reliability, Pearson\u2019s correlation for relationships between variables, and regression analysis to identify predictors of teaching effectiveness. Results: The normality test revealed that the data did not follow a normal distribution. The Cronbach\u2019s Alpha was found to be low (-0.125), indicating poor internal consistency of the survey items. Correlation analysis showed weak relationships between variables, while regression analysis revealed that most predictors had minimal impact on teacher confidence and teaching effectiveness. Only one variable, Q15, approached statistical significance. Conclusion: The findings suggest that while the teacher training programs have some effect on the outcomes, the survey instrument used in this study requires refinement to improve reliability and validity. Future research should explore additional factors such as institutional support and peer collaboration to better understand the determinants of effective teacher training for educational technologies.",
-  "venue": "Multidisciplinary Journal of Emerging Needs of Curriculum"
  },
  {
   "title": "Adaptation of the educational process in Ukraine to artificial intelligence technologies: A systematic review",
@@ -214426,32 +214220,6 @@
   ],
   "abstract": "Nowadays, artificial intelligence is increasingly used in different sectors of industry. Its positive influence changes the operation process and forces these industries to implement artificial intelligence. Education is one of these industries that implement artificial intelligence. Despite this positive impact, in Yemen, up to our knowledge, AI has not been experienced in any education system. This paper aims to overview the AI in higher education institutions with special focus on Yemeni situation. A questionnaire was distributed among public and private Yemeni universities to measure the degree of AI implementation in their environment. Results show that only 30% of the responded public universities have AI programs and only 10% from private universities. These percentages are not promising and still in the traditional area. So, we recommend increasing the awareness of the importance of AI and its role on enhancing the quality of education in Yemen. Furthermore, we hope YCIT-HE and Higher Education Institutes will work on education technology.",
   "venue": "Journal of Engineering and Technological Sciences - JOEATS"
- },
- {
-  "title": "The Role of AI in Teacher Professional Development: Implications for AI Literacy and Training",
-  "date": "2025-03",
-  "url": "https://researchcorridor.org/article/view/246",
-  "category": "teacher-ai-literacy",
-  "subcategory": "method",
-  "authors": [
-   "Kiran Fatima"
-  ],
-  "abstract": "Artificial Intelligence (AI) is transforming various aspects of education, including teacher professional development (TPD). As AI-driven tools become more integrated into educational settings, teachers must develop AI literacy and acquire necessary training to effectively utilize AI in classrooms. This study explores the role of AI in TPD, focusing on how AI-powered platforms support teacher learning, instructional design, and personalized professional growth. AI-driven analytics, intelligent tutoring systems, and adaptive learning platforms provide educators with real-time feedback, lesson planning support, and automated assessment tools, thereby enhancing their pedagogical effectiveness (Chen & Zhang, 2023). Additionally, AI-based chatbots and virtual assistants serve as professional learning companions, offering on-demand guidance for teachers (Smith & Johnson, 2021). However, despite its benefits, AI integration in TPD presents challenges, including ethical concerns, biases in AI algorithms, and resistance to technological adoption among educators (Garcia & Thomas, 2021). This research emphasizes the importance of AI literacy programs that equip teachers with the knowledge to critically assess AI-driven recommendations and ethically apply AI in teaching practices (Robinson & Clarke, 2023). The study also highlights the need for continuous professional development initiatives that ensure educators remain updated with emerging AI advancements in education (Davis & Wilson, 2020). Findings suggest that AI-supported TPD enhances teacher engagement, facilitates differentiated instruction, and reduces administrative burdens, allowing teachers to focus on student-centered learning (Kim & Park, 2023). The study concludes that for AI to be effectively utilized in teacher training, structured AI literacy programs and ongoing professional development initiatives must be implemented. These findings provide valuable insights for policymakers, educational institutions, and technology developers aiming to integrate AI into teacher training programs.",
-  "venue": "AI EDIFY Journal"
- },
- {
-  "title": "AI in Teacher Training and Professional Development: A Tool for Continuous Learning and Skill Enhancement",
-  "date": "2025-03",
-  "url": "https://doi.org/10.47067/real.v8i1.416",
-  "category": "teacher-ai-literacy",
-  "subcategory": "method",
-  "authors": [
-   "Fahim Shezad",
-   "Rajesh Goswami",
-   "Anna Shaheen"
-  ],
-  "abstract": "This study examines the effectiveness of artificial intelligence in teacher professional development and training, with specific emphasis on how it influences individualized learning, continuous skill improvement, and ethics. A quantitative approach was utilized to collect information from 244 Pakistani university teachers through a standardized questionnaire. The correlation test (r = 0.336, p < 0.01) indicated a positive moderate relationship between AI-based learning tools and teacher training success, which implies that teachers find AI to be useful. Regression analysis (R\u00b2 = 0.006, p = 0.219) indicated a weak predictive relationship between AI and the effectiveness of teaching, which implies that AI is not fully responsible for improving the effectiveness of teaching. The findings indicate the need for blended models of learning, AI literacy education, and ethical application of AI to achieve the full potential benefits of AI. The present study contributes to increasing research studies on artificial intelligence in education and indicates additional research studies on long-term adoption and impacts of AI in different learning environments.",
-  "venue": "Review of Education Administration and Law"
  },
  {
   "title": "AI Literacy in K-12 and Higher Education in the Wake of Generative AI: An Integrative Review",
@@ -236249,18 +236017,6 @@
   "venue": "International Journal of Education and Humanities"
  },
  {
-  "title": "Evaluating Chinese Language Training Programs at Vietnamese Universities amid Educational Innovation: A Literary Analysis",
-  "date": "2024-12",
-  "url": "https://doi.org/10.63954/wajss.3.2.2.2024",
-  "category": "program-evaluation",
-  "subcategory": "method",
-  "authors": [
-   "Anh Quang Nguyen"
-  ],
-  "abstract": "This article examines the efficacy of Chinese language training programs at Vietnamese universities against the backdrop of educational innovation. It introduces a comprehensive evaluation framework comprising 11 distinct criteria to review leading Vietnamese universities' Chinese language training programs thoroughly. These universities include the University of Languages and International Studies (ULIS), Foreign Trade University (FTU), Hanoi Open University (HOU), Hanoi University (HANU), and Hanoi Pedagogical University 2, among others, known for their Chinese language programs aimed at developing proficiency and essential 21st-century skills within an innovative educational framework. The article evaluates these training programs' goals, results, and challenges and proposes recommendations to improve their effectiveness in alignment with Vietnamese educational innovation strategies. It also discusses the necessity of continuous curriculum development, the integration of technology in teaching, and the adoption of learner-centered approaches to enhance student engagement and outcomes in the context of educational reforms. The article underscores the potential contributions of these Chinese language training programs to regional and global educational improvements. By aligning with international standards and fostering cross-cultural competencies, these programs can serve as models for educational reform, promoting best practices and innovation beyond Vietnam.",
-  "venue": "Wah Academia Journal of Social Sciences"
- },
- {
   "title": "Generative AI Literacy: Twelve Defining Competencies",
   "date": "2024-11",
   "url": "https://arxiv.org/abs/2412.12107",
@@ -250227,18 +249983,6 @@
   "venue": "SSRN Electronic Journal"
  },
  {
-  "title": "The Role of Artificial Intelligence in Modern Marketing: A Review of Current Technologies, Applications, and Challenges",
-  "date": "2024-08",
-  "url": "https://doi.org/10.58445/rars.1417",
-  "category": "workforce-upskilling",
-  "subcategory": "application",
-  "authors": [
-   "Shardul Marathe"
-  ],
-  "abstract": "This research paper examines the transformative role of artificial intelligence (AI) in marketing, emphasizing its capabilities in prediction, analysis, and generative AI. It reviews current AI technologies and their marketing applications through a comprehensive literature review and case studies from various industries. Research papers from Google Scholar were analyzed to illustrate AI\u2019s effectiveness in marketing. AI enhances SEO by identifying optimal keywords, evaluating competitor strategies, and dynamically adjusting prices based on consumer behavior and market trends. Active targeting uses AI to predict consumer interests and personalize marketing efforts, as demonstrated by Kellogg\u2019s and ASOS, leading to increased sales and customer engagement. Generative AI is revolutionizing marketing by creating engaging content, from slogans to videos. AI-generated advertisements are as effective or more creative than human-made ones. Companies like Heinz and Coca-Cola have successfully utilized AI for branding, while MTV's use of AI-powered video content has enhanced viewer engagement. AI-generated emails and chatbots also significantly improve customer interaction and retention. In the broader context, the research highlights challenges such as biases in AI systems, data privacy concerns, and integration issues. It also addresses the need for a shift in workforce skills towards AI management. The findings underscore AI's potential to revolutionize marketing strategies, making them more efficient and effective while emphasizing the necessity for transparency and ethical considerations to ensure sustainable growth.",
-  "venue": ""
- },
- {
   "title": "Promoting AI Competencies for Medical Students: A Scoping Review on Frameworks, Programs, and Tools",
   "date": "2024-07",
   "url": "https://arxiv.org/abs/2407.18939",
@@ -253400,20 +253144,6 @@
   ],
   "abstract": "",
   "venue": "Lecture notes in computer science"
- },
- {
-  "title": "Assistance in Preparing Engineering Prompts for Muhammadiyah School Teachers to Optimize the Use of ChatGPT in the World of Education",
-  "date": "2024-06",
-  "url": "https://doi.org/10.31849/dinamisia.v8i3.19522",
-  "category": "generative-ai-skills",
-  "subcategory": "theory",
-  "authors": [
-   "Setio Basuki",
-   "Mahar Faiqurrahman",
-   "Gita Indah Marthasari"
-  ],
-  "abstract": "ChatGPT, a widely used Large Language Model (LLM), enhances productivity in various sectors, including education. However, its extensive usage often lacks proficiency in writing effective prompts, resulting in less optimal, biased, and hallucinated outputs. This community service initiative by Universitas Muhammadiyah Malang (UMM) aims to educate teachers on prompt engineering, enabling them to (i) write effective prompts to utilize ChatGPT's potential, (ii) educate about potential biases and hallucinations of ChatGPT, and (iii) integrate ChatGPT into educational practices with integrity. Partnering with three Muhammadiyah Schools, the program trains 7-8 teachers from each institution. The training covers five key areas: (a) prompt engineering introduction, (b) building optimal prompts, (c) leveraging ChatGPT in teaching and learning, (d) prompt engineering for educational material creation, and (e) ethics of LLM usage in professional and academic settings. The effectiveness of this program is evaluated through pre-test and post-test questionnaires. Results indicate a significant improvement in prompt engineering proficiency, rising from 35.3% (pre-test) to 87.5% (post-test), and in the utilization of ChatGPT for learning support, increasing from 23.5% (pre-test) to 81.3% (post-test).",
-  "venue": "Dinamisia: Jurnal Pengabdian Kepada Masyarakat"
  },
  {
   "title": "Artificial intelligence and the changing demand for skills in Canada",

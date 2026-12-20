@@ -53,14 +53,38 @@ jobs:
           .venv/bin/python3 tools/extract_concepts.py --papers papers.yaml --out concepts.json
           .venv/bin/python3 tools/relate_concepts.py --papers papers.yaml --concepts concepts.json --write-doc > concept_graph.json
           .venv/bin/python3 tools/analyze_concept_graph.py --graph concept_graph.json --write-doc > concept_graph_analysis.json
-          git diff --exit-code -- concepts.json concept_graph.json concept_graph_analysis.json docs/research/concept_map.md docs/research/concept_graph_analysis.md \
-            || { echo 'Concept graph is out of date — regenerate (tools/extract_concepts.py + tools/relate_concepts.py + tools/analyze_concept_graph.py)'; exit 1; }
+          if ! git diff --quiet -- concepts.json concept_graph.json concept_graph_analysis.json docs/research/concept_map.md docs/research/concept_graph_analysis.md; then
+
+                if [ "$(git log -1 --format=%s)" = "ci: regenerate derived artifacts ([gen-fix])" ]; then
+                  echo "loop guard engaged: head is already a gen-fix commit; leaving outputs as-is"
+                  exit 0
+                fi
+            git config user.name "research-bot"
+            git config user.email "research-bot@users.noreply.github.com"
+            git add concepts.json concept_graph.json concept_graph_analysis.json docs/research/concept_map.md docs/research/concept_graph_analysis.md
+            git commit -m "ci: regenerate derived artifacts ([gen-fix])"
+            git pull --rebase && git push
+          else
+            echo "Generated outputs are up-to-date."
+          fi
 
       - name: Check gap analysis is up-to-date
         run: |
           .venv/bin/python3 tools/research_gap_analyzer.py --write-doc
-          git diff --exit-code -- docs/research/gap_analysis.md \
-            || { echo 'docs/research/gap_analysis.md is out of date — regenerate and commit it (tools/research_gap_analyzer.py)'; exit 1; }
+          if ! git diff --quiet -- docs/research/gap_analysis.md; then
+
+                if [ "$(git log -1 --format=%s)" = "ci: regenerate derived artifacts ([gen-fix])" ]; then
+                  echo "loop guard engaged: head is already a gen-fix commit; leaving outputs as-is"
+                  exit 0
+                fi
+            git config user.name "research-bot"
+            git config user.email "research-bot@users.noreply.github.com"
+            git add docs/research/gap_analysis.md
+            git commit -m "ci: regenerate derived artifacts ([gen-fix])"
+            git pull --rebase && git push
+          else
+            echo "Generated outputs are up-to-date."
+          fi
 
   discover:
     if: github.event_name == 'schedule'

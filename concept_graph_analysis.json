@@ -1,129 +1,129 @@
 {
   "stats": {
     "nodes": 42,
-    "edges": 430,
+    "edges": 432,
     "components": 1,
     "communities": 1,
-    "modularity": -1423.6009
+    "modularity": -1453.0828
   },
   "nodes": [
     {
       "id": 0,
       "term": "framework",
       "kind": "curated",
-      "df": 4671,
+      "df": 4730,
       "degree": 38,
-      "weighted_degree": 7334,
+      "weighted_degree": 7446,
       "degree_centrality": 0.9268,
-      "pagerank": 0.178956,
-      "betweenness": 31.1735,
-      "clustering": 0.5576
+      "pagerank": 0.178973,
+      "betweenness": 30.246,
+      "clustering": 0.5605
     },
     {
       "id": 4,
       "term": "qualitative",
       "kind": "curated",
-      "df": 1510,
+      "df": 1530,
       "degree": 38,
-      "weighted_degree": 3227,
+      "weighted_degree": 3276,
       "degree_centrality": 0.9268,
-      "pagerank": 0.079977,
-      "betweenness": 31.1735,
-      "clustering": 0.5576
+      "pagerank": 0.079948,
+      "betweenness": 30.246,
+      "clustering": 0.5605
     },
     {
       "id": 5,
       "term": "survey",
       "kind": "curated",
-      "df": 1465,
+      "df": 1484,
       "degree": 37,
-      "weighted_degree": 2693,
+      "weighted_degree": 2731,
       "degree_centrality": 0.9024,
-      "pagerank": 0.066935,
-      "betweenness": 24.2279,
-      "clustering": 0.5751
+      "pagerank": 0.066899,
+      "betweenness": 23.3004,
+      "clustering": 0.5781
     },
     {
       "id": 11,
       "term": "quantitative",
       "kind": "curated",
-      "df": 1136,
+      "df": 1150,
       "degree": 36,
-      "weighted_degree": 2629,
+      "weighted_degree": 2668,
       "degree_centrality": 0.878,
-      "pagerank": 0.064507,
-      "betweenness": 19.9378,
+      "pagerank": 0.0645,
+      "betweenness": 19.9193,
       "clustering": 0.5937
     },
     {
       "id": 1,
       "term": "Ai Literacy Construct",
       "kind": "taxonomy",
-      "df": 2010,
+      "df": 2022,
       "degree": 19,
-      "weighted_degree": 1946,
+      "weighted_degree": 1965,
       "degree_centrality": 0.4634,
-      "pagerank": 0.04707,
-      "betweenness": 4.6087,
-      "clustering": 0.6725
+      "pagerank": 0.046782,
+      "betweenness": 4.333,
+      "clustering": 0.6784
     },
     {
       "id": 16,
       "term": "literature review",
       "kind": "curated",
-      "df": 883,
+      "df": 900,
       "degree": 36,
-      "weighted_degree": 1699,
+      "weighted_degree": 1742,
       "degree_centrality": 0.878,
-      "pagerank": 0.04308,
-      "betweenness": 22.8643,
-      "clustering": 0.5746
+      "pagerank": 0.043409,
+      "betweenness": 21.9619,
+      "clustering": 0.5778
     },
     {
       "id": 15,
       "term": "systematic review",
       "kind": "curated",
-      "df": 904,
+      "df": 919,
       "degree": 36,
-      "weighted_degree": 1621,
+      "weighted_degree": 1654,
       "degree_centrality": 0.878,
-      "pagerank": 0.04157,
-      "betweenness": 23.924,
-      "clustering": 0.5587
+      "pagerank": 0.041706,
+      "betweenness": 23.0168,
+      "clustering": 0.5619
     },
     {
       "id": 2,
       "term": "Ai Literacy Pedagogy",
       "kind": "taxonomy",
-      "df": 1780,
+      "df": 1805,
       "degree": 18,
-      "weighted_degree": 1322,
+      "weighted_degree": 1349,
       "degree_centrality": 0.439,
-      "pagerank": 0.033596,
-      "betweenness": 3.693,
-      "clustering": 0.7124
+      "pagerank": 0.033696,
+      "betweenness": 3.4351,
+      "clustering": 0.719
     },
     {
       "id": 25,
       "term": "case study",
       "kind": "curated",
-      "df": 547,
+      "df": 551,
       "degree": 33,
-      "weighted_degree": 999,
+      "weighted_degree": 1009,
       "degree_centrality": 0.8049,
-      "pagerank": 0.027424,
-      "betweenness": 15.5601,
+      "pagerank": 0.02731,
+      "betweenness": 15.5416,
       "clustering": 0.6004
     },
     {
       "id": 6,
       "term": "Attitudes Trust",
       "kind": "taxonomy",
-      "df": 1428,
+      "df": 1433,
       "degree": 16,
-      "weighted_degree": 1057,
+      "weighted_degree": 1063,
       "degree_centrality": 0.3902,
-      "pagerank": 0.027185,
+      "pagerank": 0.02698,
       "betweenness": 1.1464,
       "clustering": 0.8167
     },
@@ -131,23 +131,23 @@
       "id": 26,
       "term": "dataset",
       "kind": "curated",
-      "df": 448,
+      "df": 450,
       "degree": 34,
-      "weighted_degree": 836,
+      "weighted_degree": 839,
       "degree_centrality": 0.8293,
-      "pagerank": 0.024184,
-      "betweenness": 17.2054,
+      "pagerank": 0.02399,
+      "betweenness": 17.187,
       "clustering": 0.5936
     },
     {
       "id": 7,
       "term": "Generative Ai Skills",
       "kind": "taxonomy",
-      "df": 1224,
+      "df": 1233,
       "degree": 18,
-      "weighted_degree": 847,
+      "weighted_degree": 856,
       "degree_centrality": 0.439,
-      "pagerank": 0.023528,
+      "pagerank": 0.023489,
       "betweenness": 3.1186,
       "clustering": 0.719
     },
@@ -155,11 +155,11 @@
       "id": 3,
       "term": "Compliance",
       "kind": "taxonomy",
-      "df": 1551,
+      "df": 1568,
       "degree": 17,
-      "weighted_degree": 872,
+      "weighted_degree": 887,
       "degree_centrality": 0.4146,
-      "pagerank": 0.023302,
+      "pagerank": 0.023341,
       "betweenness": 2.7982,
       "clustering": 0.7279
     },
@@ -167,23 +167,23 @@
       "id": 10,
       "term": "Learning Design",
       "kind": "taxonomy",
-      "df": 1207,
+      "df": 1211,
       "degree": 18,
-      "weighted_degree": 777,
+      "weighted_degree": 784,
       "degree_centrality": 0.439,
-      "pagerank": 0.021491,
-      "betweenness": 3.693,
-      "clustering": 0.7124
+      "pagerank": 0.021369,
+      "betweenness": 3.4351,
+      "clustering": 0.719
     },
     {
       "id": 9,
       "term": "Assessment",
       "kind": "taxonomy",
-      "df": 1214,
+      "df": 1229,
       "degree": 17,
-      "weighted_degree": 714,
+      "weighted_degree": 725,
       "degree_centrality": 0.4146,
-      "pagerank": 0.019583,
+      "pagerank": 0.019581,
       "betweenness": 1.5397,
       "clustering": 0.7868
     },
@@ -191,11 +191,11 @@
       "id": 8,
       "term": "Program Evaluation",
       "kind": "taxonomy",
-      "df": 1223,
+      "df": 1230,
       "degree": 16,
-      "weighted_degree": 695,
+      "weighted_degree": 700,
       "degree_centrality": 0.3902,
-      "pagerank": 0.019455,
+      "pagerank": 0.019344,
       "betweenness": 1.1464,
       "clustering": 0.8167
     },
@@ -203,9 +203,9 @@
       "id": 13,
       "term": "Org Implementation",
       "kind": "taxonomy",
-      "df": 1069,
+      "df": 1075,
       "degree": 16,
-      "weighted_degree": 645,
+      "weighted_degree": 654,
       "degree_centrality": 0.3902,
       "pagerank": 0.018027,
       "betweenness": 2.2251,
@@ -215,23 +215,23 @@
       "id": 28,
       "term": "benchmark",
       "kind": "curated",
-      "df": 299,
+      "df": 302,
       "degree": 33,
-      "weighted_degree": 567,
+      "weighted_degree": 571,
       "degree_centrality": 0.8049,
-      "pagerank": 0.017642,
-      "betweenness": 16.3233,
+      "pagerank": 0.017578,
+      "betweenness": 16.3048,
       "clustering": 0.589
     },
     {
       "id": 12,
       "term": "Workforce Upskilling",
       "kind": "taxonomy",
-      "df": 1127,
+      "df": 1137,
       "degree": 17,
-      "weighted_degree": 598,
+      "weighted_degree": 620,
       "degree_centrality": 0.4146,
-      "pagerank": 0.016914,
+      "pagerank": 0.01719,
       "betweenness": 1.5397,
       "clustering": 0.7868
     },
@@ -239,23 +239,23 @@
       "id": 18,
       "term": "Higher Education",
       "kind": "taxonomy",
-      "df": 756,
+      "df": 757,
       "degree": 17,
       "weighted_degree": 535,
       "degree_centrality": 0.4146,
-      "pagerank": 0.01599,
-      "betweenness": 2.3982,
-      "clustering": 0.75
+      "pagerank": 0.015796,
+      "betweenness": 2.1337,
+      "clustering": 0.7574
     },
     {
       "id": 14,
       "term": "Teacher Ai Literacy",
       "kind": "taxonomy",
-      "df": 921,
+      "df": 925,
       "degree": 15,
-      "weighted_degree": 538,
+      "weighted_degree": 541,
       "degree_centrality": 0.3659,
-      "pagerank": 0.015812,
+      "pagerank": 0.0157,
       "betweenness": 1.4314,
       "clustering": 0.8286
     },
@@ -263,71 +263,71 @@
       "id": 29,
       "term": "taxonomy",
       "kind": "curated",
-      "df": 221,
+      "df": 224,
       "degree": 30,
-      "weighted_degree": 463,
+      "weighted_degree": 469,
       "degree_centrality": 0.7317,
-      "pagerank": 0.014586,
-      "betweenness": 11.2596,
+      "pagerank": 0.014584,
+      "betweenness": 11.2411,
       "clustering": 0.6299
     },
     {
       "id": 20,
       "term": "Critical Ai Literacy",
       "kind": "taxonomy",
-      "df": 678,
+      "df": 682,
       "degree": 16,
-      "weighted_degree": 472,
+      "weighted_degree": 473,
       "degree_centrality": 0.3902,
-      "pagerank": 0.014439,
-      "betweenness": 1.6358,
-      "clustering": 0.8083
+      "pagerank": 0.014274,
+      "betweenness": 1.403,
+      "clustering": 0.8167
     },
     {
       "id": 31,
       "term": "interview",
       "kind": "curated",
-      "df": 178,
+      "df": 179,
       "degree": 32,
-      "weighted_degree": 416,
+      "weighted_degree": 419,
       "degree_centrality": 0.7805,
-      "pagerank": 0.013441,
-      "betweenness": 15.5288,
+      "pagerank": 0.013383,
+      "betweenness": 15.5104,
       "clustering": 0.5766
-    },
-    {
-      "id": 30,
-      "term": "experiment",
-      "kind": "curated",
-      "df": 211,
-      "degree": 31,
-      "weighted_degree": 378,
-      "degree_centrality": 0.7561,
-      "pagerank": 0.01268,
-      "betweenness": 13.2295,
-      "clustering": 0.6065
     },
     {
       "id": 19,
       "term": "Professional Education",
       "kind": "taxonomy",
-      "df": 721,
-      "degree": 17,
-      "weighted_degree": 390,
-      "degree_centrality": 0.4146,
-      "pagerank": 0.012666,
-      "betweenness": 1.5397,
-      "clustering": 0.7868
+      "df": 727,
+      "degree": 18,
+      "weighted_degree": 399,
+      "degree_centrality": 0.439,
+      "pagerank": 0.012948,
+      "betweenness": 2.5541,
+      "clustering": 0.7386
+    },
+    {
+      "id": 30,
+      "term": "experiment",
+      "kind": "curated",
+      "df": 213,
+      "degree": 32,
+      "weighted_degree": 384,
+      "degree_centrality": 0.7805,
+      "pagerank": 0.0129,
+      "betweenness": 15.9852,
+      "clustering": 0.5907
     },
     {
       "id": 17,
       "term": "Adoption Behavior",
       "kind": "taxonomy",
-      "df": 808,
+      "df": 811,
       "degree": 12,
-      "weighted_degree": 347,
+      "weighted_degree": 353,
       "degree_centrality": 0.2927,
-      "pagerank": 0.011463,
+      "pagerank": 0.011489,
       "betweenness": 0.0312,
       "clustering": 0.9848
     },
@@ -335,23 +335,23 @@
       "id": 32,
       "term": "mixed methods",
       "kind": "curated",
-      "df": 128,
+      "df": 132,
       "degree": 25,
-      "weighted_degree": 325,
+      "weighted_degree": 339,
       "degree_centrality": 0.6098,
-      "pagerank": 0.011109,
-      "betweenness": 7.4812,
+      "pagerank": 0.011298,
+      "betweenness": 7.4627,
       "clustering": 0.63
     },
     {
       "id": 23,
       "term": "Sme Training",
       "kind": "taxonomy",
-      "df": 589,
+      "df": 597,
       "degree": 13,
-      "weighted_degree": 268,
+      "weighted_degree": 279,
       "degree_centrality": 0.3171,
-      "pagerank": 0.009789,
+      "pagerank": 0.009931,
       "betweenness": 0.5908,
       "clustering": 0.859
     },
@@ -359,11 +359,11 @@
       "id": 21,
       "term": "Roi Measurement",
       "kind": "taxonomy",
-      "df": 604,
+      "df": 608,
       "degree": 13,
       "weighted_degree": 247,
       "degree_centrality": 0.3171,
-      "pagerank": 0.009378,
+      "pagerank": 0.009301,
       "betweenness": 0.2219,
       "clustering": 0.9359
     },
@@ -375,7 +375,7 @@
       "degree": 13,
       "weighted_degree": 219,
       "degree_centrality": 0.3171,
-      "pagerank": 0.008899,
+      "pagerank": 0.008832,
       "betweenness": 0.2219,
       "clustering": 0.9359
     },
@@ -383,11 +383,11 @@
       "id": 22,
       "term": "Lifelong Learning",
       "kind": "taxonomy",
-      "df": 600,
+      "df": 603,
       "degree": 15,
-      "weighted_degree": 217,
+      "weighted_degree": 219,
       "degree_centrality": 0.3659,
-      "pagerank": 0.008673,
+      "pagerank": 0.008648,
       "betweenness": 0.7551,
       "clustering": 0.8571
     },
@@ -395,12 +395,12 @@
       "id": 35,
       "term": "triangulation",
       "kind": "curated",
-      "df": 67,
+      "df": 68,
       "degree": 25,
-      "weighted_degree": 195,
+      "weighted_degree": 198,
       "degree_centrality": 0.6098,
-      "pagerank": 0.008452,
-      "betweenness": 9.8712,
+      "pagerank": 0.008458,
+      "betweenness": 9.8564,
       "clustering": 0.63
     },
     {
@@ -411,44 +411,44 @@
       "degree": 21,
       "weighted_degree": 172,
       "degree_centrality": 0.5122,
-      "pagerank": 0.007761,
-      "betweenness": 4.7018,
+      "pagerank": 0.007703,
+      "betweenness": 4.6833,
       "clustering": 0.6667
-    },
-    {
-      "id": 34,
-      "term": "reproducibility",
-      "kind": "curated",
-      "df": 71,
-      "degree": 22,
-      "weighted_degree": 162,
-      "degree_centrality": 0.5366,
-      "pagerank": 0.007608,
-      "betweenness": 5.6553,
-      "clustering": 0.6407
     },
     {
       "id": 27,
       "term": "K12 Education",
       "kind": "taxonomy",
-      "df": 440,
+      "df": 445,
       "degree": 12,
-      "weighted_degree": 170,
+      "weighted_degree": 176,
       "degree_centrality": 0.2927,
-      "pagerank": 0.007575,
+      "pagerank": 0.007646,
       "betweenness": 0.1546,
       "clustering": 0.9394
+    },
+    {
+      "id": 34,
+      "term": "reproducibility",
+      "kind": "curated",
+      "df": 72,
+      "degree": 22,
+      "weighted_degree": 164,
+      "degree_centrality": 0.5366,
+      "pagerank": 0.007615,
+      "betweenness": 5.641,
+      "clustering": 0.6407
     },
     {
       "id": 36,
       "term": "research gap",
       "kind": "curated",
-      "df": 44,
+      "df": 45,
       "degree": 18,
-      "weighted_degree": 92,
+      "weighted_degree": 95,
       "degree_centrality": 0.439,
-      "pagerank": 0.005899,
-      "betweenness": 4.3807,
+      "pagerank": 0.005934,
+      "betweenness": 4.3738,
       "clustering": 0.5686
     },
     {
@@ -459,7 +459,7 @@
       "degree": 10,
       "weighted_degree": 43,
       "degree_centrality": 0.2439,
-      "pagerank": 0.004829,
+      "pagerank": 0.004814,
       "betweenness": 1.4079,
       "clustering": 0.5111
     },
@@ -467,13 +467,13 @@
       "id": 38,
       "term": "open access",
       "kind": "curated",
-      "df": 17,
-      "degree": 10,
-      "weighted_degree": 31,
-      "degree_centrality": 0.2439,
-      "pagerank": 0.004529,
-      "betweenness": 0.6047,
-      "clustering": 0.7778
+      "df": 18,
+      "degree": 12,
+      "weighted_degree": 35,
+      "degree_centrality": 0.2927,
+      "pagerank": 0.004631,
+      "betweenness": 0.8992,
+      "clustering": 0.7727
     },
     {
       "id": 39,
@@ -579,8 +579,8 @@
     "quantitative",
     "dataset",
     "benchmark",
-    "case study",
-    "interview"
+    "experiment",
+    "case study"
   ],
   "bridge_edges": [
     {
@@ -599,31 +599,13 @@
       "source": "framework",
       "target": "open access",
       "weight": 7,
-      "edge_betweenness": 5.4901
+      "edge_betweenness": 4.5811
     },
     {
       "source": "qualitative",
       "target": "open access",
       "weight": 2,
-      "edge_betweenness": 5.4901
-    },
-    {
-      "source": "survey",
-      "target": "open access",
-      "weight": 2,
-      "edge_betweenness": 5.2901
-    },
-    {
-      "source": "systematic review",
-      "target": "open access",
-      "weight": 3,
-      "edge_betweenness": 5.179
-    },
-    {
-      "source": "literature review",
-      "target": "open access",
-      "weight": 3,
-      "edge_betweenness": 5.1651
+      "edge_betweenness": 4.5811
     },
     {
       "source": "triangulation",
@@ -632,46 +614,64 @@
       "edge_betweenness": 4.5687
     },
     {
+      "source": "survey",
+      "target": "open access",
+      "weight": 2,
+      "edge_betweenness": 4.3811
+    },
+    {
+      "source": "systematic review",
+      "target": "open access",
+      "weight": 3,
+      "edge_betweenness": 4.2902
+    },
+    {
+      "source": "literature review",
+      "target": "open access",
+      "weight": 3,
+      "edge_betweenness": 4.2811
+    },
+    {
       "source": "framework",
       "target": "Adoption Behavior",
-      "weight": 128,
-      "edge_betweenness": 3.9465
+      "weight": 129,
+      "edge_betweenness": 3.9131
     },
     {
       "source": "qualitative",
       "target": "Adoption Behavior",
-      "weight": 21,
-      "edge_betweenness": 3.9465
+      "weight": 22,
+      "edge_betweenness": 3.9131
     },
     {
       "source": "framework",
       "target": "K12 Education",
-      "weight": 55,
-      "edge_betweenness": 3.9303
+      "weight": 58,
+      "edge_betweenness": 3.897
     },
     {
       "source": "qualitative",
       "target": "K12 Education",
       "weight": 17,
-      "edge_betweenness": 3.9303
+      "edge_betweenness": 3.897
+    },
+    {
+      "source": "experiment",
+      "target": "open access",
+      "weight": 2,
+      "edge_betweenness": 3.7742
     },
     {
       "source": "framework",
       "target": "Tooling",
       "weight": 71,
-      "edge_betweenness": 3.7307
+      "edge_betweenness": 3.6973
     },
     {
       "source": "qualitative",
       "target": "Tooling",
       "weight": 13,
-      "edge_betweenness": 3.7307
-    },
-    {
-      "source": "framework",
-      "target": "Roi Measurement",
-      "weight": 90,
-      "edge_betweenness": 3.7307
+      "edge_betweenness": 3.6973
     }
   ]
 }

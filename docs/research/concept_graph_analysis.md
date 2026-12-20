@@ -1,21 +1,21 @@
 # Concept Graph Analysis
 
-**Generated:** 42 nodes, 430 edges, 1 components, 1 communities (modularity -1423.601). Edges = co-occurrence.
+**Generated:** 42 nodes, 432 edges, 1 components, 1 communities (modularity -1453.083). Edges = co-occurrence.
 
 ## Top hubs (by PageRank)
 
-- **framework** — PR 0.1790, degree 38, df 4671
-- **qualitative** — PR 0.0800, degree 38, df 1510
-- **survey** — PR 0.0669, degree 37, df 1465
-- **quantitative** — PR 0.0645, degree 36, df 1136
-- **Ai Literacy Construct** — PR 0.0471, degree 19, df 2010
-- **literature review** — PR 0.0431, degree 36, df 883
-- **systematic review** — PR 0.0416, degree 36, df 904
-- **Ai Literacy Pedagogy** — PR 0.0336, degree 18, df 1780
-- **case study** — PR 0.0274, degree 33, df 547
-- **Attitudes Trust** — PR 0.0272, degree 16, df 1428
-- **dataset** — PR 0.0242, degree 34, df 448
-- **Generative Ai Skills** — PR 0.0235, degree 18, df 1224
+- **framework** — PR 0.1790, degree 38, df 4730
+- **qualitative** — PR 0.0799, degree 38, df 1530
+- **survey** — PR 0.0669, degree 37, df 1484
+- **quantitative** — PR 0.0645, degree 36, df 1150
+- **Ai Literacy Construct** — PR 0.0468, degree 19, df 2022
+- **literature review** — PR 0.0434, degree 36, df 900
+- **systematic review** — PR 0.0417, degree 36, df 919
+- **Ai Literacy Pedagogy** — PR 0.0337, degree 18, df 1805
+- **case study** — PR 0.0273, degree 33, df 551
+- **Attitudes Trust** — PR 0.0270, degree 16, df 1433
+- **dataset** — PR 0.0240, degree 34, df 450
+- **Generative Ai Skills** — PR 0.0235, degree 18, df 1233
 
 ## Bridge nodes (high betweenness — connect clusters)
 
@@ -27,21 +27,21 @@
 - quantitative
 - dataset
 - benchmark
+- experiment
 - case study
-- interview
 
 ## Bridge edges (high edge-betweenness)
 
 - framework ↔ grounded theory (weight 10, EB 7.9456)
 - qualitative ↔ grounded theory (weight 9, EB 7.9456)
-- framework ↔ open access (weight 7, EB 5.4901)
-- qualitative ↔ open access (weight 2, EB 5.4901)
-- survey ↔ open access (weight 2, EB 5.2901)
-- systematic review ↔ open access (weight 3, EB 5.179)
-- literature review ↔ open access (weight 3, EB 5.1651)
+- framework ↔ open access (weight 7, EB 4.5811)
+- qualitative ↔ open access (weight 2, EB 4.5811)
 - triangulation ↔ grounded theory (weight 3, EB 4.5687)
-- framework ↔ Adoption Behavior (weight 128, EB 3.9465)
-- qualitative ↔ Adoption Behavior (weight 21, EB 3.9465)
+- survey ↔ open access (weight 2, EB 4.3811)
+- systematic review ↔ open access (weight 3, EB 4.2902)
+- literature review ↔ open access (weight 3, EB 4.2811)
+- framework ↔ Adoption Behavior (weight 129, EB 3.9131)
+- qualitative ↔ Adoption Behavior (weight 22, EB 3.9131)
 
 ## Communities (clusters of related concepts)
 

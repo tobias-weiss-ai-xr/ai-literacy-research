@@ -6,115 +6,121 @@ Ranked under-saturated taxonomy cells by opportunity score = thinness × 0.6 + 1
 
 | Rank | Cell | Papers | Cat Avg | 12m New | 12m Growth | Bridge | Score |
 |-----:|------|-------:|--------:|--------:|-----------:|-------:|------:|
-| 1 | `adoption-behavior/experiment` | 1 | 80.8 | 1 | +100% | 0.01 | 100.0 |
-| 2 | `compliance/experiment` | 1 | 155.1 | 1 | +100% | 0.61 | 100.0 |
-| 3 | `generative-ai-skills/survey` | 1 | 122.4 | 1 | +100% | 0.68 | 100.0 |
-| 4 | `k12-education/experiment` | 1 | 44.0 | 1 | +100% | 0.03 | 100.0 |
-| 5 | `org-implementation/experiment` | 1 | 106.9 | 1 | +100% | 0.48 | 100.0 |
-| 6 | `professional-education/experiment` | 1 | 72.1 | 1 | +100% | 0.33 | 100.0 |
-| 7 | `higher-education/experiment` | 2 | 75.6 | 2 | +100% | 0.52 | 100.0 |
-| 8 | `k12-education/survey` | 2 | 44.0 | 2 | +100% | 0.03 | 100.0 |
-| 9 | `program-evaluation/experiment` | 2 | 122.3 | 1 | +0% | 0.25 | 100.0 |
-| 10 | `sme-training/survey` | 2 | 65.4 | 2 | +100% | 0.13 | 100.0 |
-| 11 | `ai-literacy-construct/survey` | 3 | 223.3 | 2 | +100% | 1.00 | 100.0 |
-| 12 | `adoption-behavior/survey` | 4 | 80.8 | 3 | +200% | 0.01 | 100.0 |
-| 13 | `generative-ai-skills/experiment` | 4 | 122.4 | 3 | +200% | 0.68 | 100.0 |
-| 14 | `lifelong-learning/survey` | 5 | 66.7 | 5 | +100% | 0.16 | 100.0 |
-| 15 | `org-implementation/survey` | 5 | 106.9 | 5 | +100% | 0.48 | 100.0 |
-| 16 | `compliance/survey` | 6 | 155.1 | 4 | +100% | 0.61 | 100.0 |
-| 17 | `critical-ai-literacy/survey` | 6 | 75.3 | 5 | +400% | 0.35 | 100.0 |
-| 18 | `program-evaluation/survey` | 6 | 122.3 | 5 | +400% | 0.25 | 100.0 |
-| 19 | `workforce-upskilling/survey` | 8 | 125.2 | 4 | +0% | 0.33 | 100.0 |
-| 20 | `org-implementation/evaluation` | 9 | 106.9 | 9 | +100% | 0.48 | 100.0 |
+| 1 | `adoption-behavior/experiment` | 1 | 81.1 | 1 | +100% | 0.01 | 100.0 |
+| 2 | `compliance/experiment` | 1 | 156.8 | 1 | +100% | 0.65 | 100.0 |
+| 3 | `generative-ai-skills/survey` | 1 | 123.3 | 1 | +100% | 0.72 | 100.0 |
+| 4 | `k12-education/experiment` | 1 | 44.5 | 1 | +100% | 0.04 | 100.0 |
+| 5 | `org-implementation/experiment` | 1 | 107.5 | 1 | +100% | 0.51 | 100.0 |
+| 6 | `professional-education/experiment` | 1 | 72.7 | 1 | +100% | 0.59 | 100.0 |
+| 7 | `higher-education/experiment` | 2 | 75.7 | 2 | +100% | 0.49 | 100.0 |
+| 8 | `k12-education/survey` | 2 | 44.5 | 2 | +100% | 0.04 | 100.0 |
+| 9 | `program-evaluation/experiment` | 2 | 123.0 | 1 | +0% | 0.27 | 100.0 |
+| 10 | `ai-literacy-construct/survey` | 3 | 224.7 | 2 | +100% | 1.00 | 100.0 |
+| 11 | `sme-training/survey` | 3 | 66.3 | 3 | +100% | 0.14 | 100.0 |
+| 12 | `adoption-behavior/survey` | 4 | 81.1 | 3 | +200% | 0.01 | 100.0 |
+| 13 | `generative-ai-skills/experiment` | 4 | 123.3 | 3 | +200% | 0.72 | 100.0 |
+| 14 | `lifelong-learning/survey` | 5 | 67.0 | 5 | +100% | 0.17 | 100.0 |
+| 15 | `org-implementation/survey` | 5 | 107.5 | 5 | +100% | 0.51 | 100.0 |
+| 16 | `compliance/survey` | 6 | 156.8 | 4 | +100% | 0.65 | 100.0 |
+| 17 | `critical-ai-literacy/survey` | 6 | 75.8 | 5 | +400% | 0.32 | 100.0 |
+| 18 | `program-evaluation/survey` | 6 | 123.0 | 5 | +400% | 0.27 | 100.0 |
+| 19 | `workforce-upskilling/survey` | 8 | 126.3 | 4 | +0% | 0.35 | 100.0 |
+| 20 | `learning-design/survey` | 10 | 134.6 | 6 | +50% | 0.79 | 100.0 |
 
 ## Bridge Gap Cells (thin cells on cross-cutting categories)
 
 Under-saturated cells whose category is a high-betweenness bridge in the concept graph — the integrative white spaces where separate research strands connect. Prioritised by the bridge term.
 
-- `compliance/experiment` — bridge 0.61, 1 papers (category cell avg 155.1)
-- `generative-ai-skills/survey` — bridge 0.68, 1 papers (category cell avg 122.4)
-- `higher-education/experiment` — bridge 0.52, 2 papers (category cell avg 75.6)
-- `ai-literacy-construct/survey` — bridge 1.00, 3 papers (category cell avg 223.3)
-- `generative-ai-skills/experiment` — bridge 0.68, 4 papers (category cell avg 122.4)
-- `compliance/survey` — bridge 0.61, 6 papers (category cell avg 155.1)
-- `learning-design/survey` — bridge 0.80, 10 papers (category cell avg 134.1)
-- `compliance/evaluation` — bridge 0.61, 12 papers (category cell avg 155.1)
-- `ai-literacy-construct/evaluation` — bridge 1.00, 20 papers (category cell avg 223.3)
-- `learning-design/evaluation` — bridge 0.80, 21 papers (category cell avg 134.1)
-- `ai-literacy-construct/development` — bridge 1.00, 34 papers (category cell avg 223.3)
-- `ai-literacy-pedagogy/evaluation` — bridge 0.80, 39 papers (category cell avg 178.0)
-- `compliance/development` — bridge 0.61, 34 papers (category cell avg 155.1)
-- `higher-education/survey` — bridge 0.52, 17 papers (category cell avg 75.6)
-- `learning-design/development` — bridge 0.80, 42 papers (category cell avg 134.1)
-- `ai-literacy-pedagogy/development` — bridge 0.80, 41 papers (category cell avg 178.0)
-- `ai-literacy-pedagogy/survey` — bridge 0.80, 62 papers (category cell avg 178.0)
-- `higher-education/development` — bridge 0.52, 15 papers (category cell avg 75.6)
-- `ai-literacy-construct/mechanism` — bridge 1.00, 90 papers (category cell avg 223.3)
-- `generative-ai-skills/development` — bridge 0.68, 40 papers (category cell avg 122.4)
-- `ai-literacy-pedagogy/experiment` — bridge 0.80, 6 papers (category cell avg 178.0)
-- `learning-design/mechanism` — bridge 0.80, 59 papers (category cell avg 134.1)
-- `generative-ai-skills/evaluation` — bridge 0.68, 51 papers (category cell avg 122.4)
-- `ai-literacy-construct/review` — bridge 1.00, 97 papers (category cell avg 223.3)
-- `learning-design/review` — bridge 0.80, 53 papers (category cell avg 134.1)
-- `generative-ai-skills/review` — bridge 0.68, 33 papers (category cell avg 122.4)
-- `higher-education/evaluation` — bridge 0.52, 31 papers (category cell avg 75.6)
-- `compliance/review` — bridge 0.61, 72 papers (category cell avg 155.1)
-- `ai-literacy-pedagogy/review` — bridge 0.80, 49 papers (category cell avg 178.0)
-- `ai-literacy-pedagogy/mechanism` — bridge 0.80, 44 papers (category cell avg 178.0)
-- `higher-education/review` — bridge 0.52, 17 papers (category cell avg 75.6)
-- `generative-ai-skills/mechanism` — bridge 0.68, 70 papers (category cell avg 122.4)
-- `compliance/mechanism` — bridge 0.61, 96 papers (category cell avg 155.1)
-- `ai-literacy-construct/application` — bridge 1.00, 164 papers (category cell avg 223.3)
-- `ai-literacy-construct/systems` — bridge 1.00, 176 papers (category cell avg 223.3)
-- `higher-education/mechanism` — bridge 0.52, 49 papers (category cell avg 75.6)
+- `compliance/experiment` — bridge 0.65, 1 papers (category cell avg 156.8)
+- `generative-ai-skills/survey` — bridge 0.72, 1 papers (category cell avg 123.3)
+- `org-implementation/experiment` — bridge 0.51, 1 papers (category cell avg 107.5)
+- `professional-education/experiment` — bridge 0.59, 1 papers (category cell avg 72.7)
+- `ai-literacy-construct/survey` — bridge 1.00, 3 papers (category cell avg 224.7)
+- `generative-ai-skills/experiment` — bridge 0.72, 4 papers (category cell avg 123.3)
+- `org-implementation/survey` — bridge 0.51, 5 papers (category cell avg 107.5)
+- `compliance/survey` — bridge 0.65, 6 papers (category cell avg 156.8)
+- `learning-design/survey` — bridge 0.79, 10 papers (category cell avg 134.6)
+- `org-implementation/evaluation` — bridge 0.51, 10 papers (category cell avg 107.5)
+- `professional-education/evaluation` — bridge 0.59, 10 papers (category cell avg 72.7)
+- `compliance/evaluation` — bridge 0.65, 12 papers (category cell avg 156.8)
+- `ai-literacy-construct/evaluation` — bridge 1.00, 20 papers (category cell avg 224.7)
+- `learning-design/evaluation` — bridge 0.79, 21 papers (category cell avg 134.6)
+- `ai-literacy-construct/development` — bridge 1.00, 34 papers (category cell avg 224.7)
+- `ai-literacy-pedagogy/evaluation` — bridge 0.79, 39 papers (category cell avg 180.5)
+- `compliance/development` — bridge 0.65, 34 papers (category cell avg 156.8)
+- `learning-design/development` — bridge 0.79, 42 papers (category cell avg 134.6)
+- `generative-ai-skills/development` — bridge 0.72, 40 papers (category cell avg 123.3)
+- `ai-literacy-pedagogy/development` — bridge 0.79, 42 papers (category cell avg 180.5)
+- `ai-literacy-construct/mechanism` — bridge 1.00, 90 papers (category cell avg 224.7)
+- `ai-literacy-pedagogy/survey` — bridge 0.79, 65 papers (category cell avg 180.5)
+- `ai-literacy-pedagogy/experiment` — bridge 0.79, 6 papers (category cell avg 180.5)
+- `learning-design/mechanism` — bridge 0.79, 59 papers (category cell avg 134.6)
+- `generative-ai-skills/evaluation` — bridge 0.72, 52 papers (category cell avg 123.3)
+- `ai-literacy-construct/review` — bridge 1.00, 97 papers (category cell avg 224.7)
+- `generative-ai-skills/review` — bridge 0.72, 33 papers (category cell avg 123.3)
+- `learning-design/review` — bridge 0.79, 53 papers (category cell avg 134.6)
+- `org-implementation/mechanism` — bridge 0.51, 44 papers (category cell avg 107.5)
+- `compliance/review` — bridge 0.65, 72 papers (category cell avg 156.8)
+- `professional-education/survey` — bridge 0.59, 3 papers (category cell avg 72.7)
+- `ai-literacy-pedagogy/review` — bridge 0.79, 49 papers (category cell avg 180.5)
+- `professional-education/development` — bridge 0.59, 34 papers (category cell avg 72.7)
+- `ai-literacy-pedagogy/mechanism` — bridge 0.79, 44 papers (category cell avg 180.5)
+- `org-implementation/development` — bridge 0.51, 53 papers (category cell avg 107.5)
+- `generative-ai-skills/mechanism` — bridge 0.72, 70 papers (category cell avg 123.3)
+- `compliance/mechanism` — bridge 0.65, 96 papers (category cell avg 156.8)
+- `ai-literacy-construct/application` — bridge 1.00, 165 papers (category cell avg 224.7)
+- `professional-education/mechanism` — bridge 0.59, 45 papers (category cell avg 72.7)
+- `org-implementation/review` — bridge 0.51, 67 papers (category cell avg 107.5)
+- `ai-literacy-construct/systems` — bridge 1.00, 176 papers (category cell avg 224.7)
+- `professional-education/review` — bridge 0.59, 26 papers (category cell avg 72.7)
 
 ## Detailed Cells (top 20)
 
 ### Adoption Behavior / Experiment (`adoption-behavior/experiment`)
 
-- **Papers:** 1 (category cell avg 80.8) — 1 published in the last 12 months (+100%).
+- **Papers:** 1 (category cell avg 81.1) — 1 published in the last 12 months (+100%).
 - **Why a gap:** Thin for its category yet surging in the last 12 months.
 - **Representative papers (newest first):**
   - **The Impact of AI Service Agents on Consumer Behavior [abstract]** (2026-09) — <https://hdl.handle.net/10362/208115>
 
 ### Compliance / Experiment (`compliance/experiment`)
 
-- **Papers:** 1 (category cell avg 155.1) — 1 published in the last 12 months (+100%).
+- **Papers:** 1 (category cell avg 156.8) — 1 published in the last 12 months (+100%).
 - **Why a gap:** Thin for its category yet surging in the last 12 months.
 - **Representative papers (newest first):**
   - **Artificial Intelligence and the Risk of Deskilling in Conformity Assessment** (2026-09) — <https://doi.org/10.5281/zenodo.23051440>
 
 ### Generative Ai Skills / Survey (`generative-ai-skills/survey`)
 
-- **Papers:** 1 (category cell avg 122.4) — 1 published in the last 12 months (+100%).
+- **Papers:** 1 (category cell avg 123.3) — 1 published in the last 12 months (+100%).
 - **Why a gap:** Thin for its category yet surging in the last 12 months.
 - **Representative papers (newest first):**
   - **CLEER-ACCURATE: Assessing AI-Supported Curation of Engineering Education Resources** (2026-11) — <https://doi.org/10.5281/zenodo.24674110>
 
 ### K12 Education / Experiment (`k12-education/experiment`)
 
-- **Papers:** 1 (category cell avg 44.0) — 1 published in the last 12 months (+100%).
+- **Papers:** 1 (category cell avg 44.5) — 1 published in the last 12 months (+100%).
 - **Why a gap:** Thin for its category yet surging in the last 12 months.
 - **Representative papers (newest first):**
   - **Building AI Literacy with Experiential Learning—Insights from a Field Experiment in K-12 Education** (2026-05) — <https://doi.org/10.1007/978-3-032-08486-6_19>
 
 ### Org Implementation / Experiment (`org-implementation/experiment`)
 
-- **Papers:** 1 (category cell avg 106.9) — 1 published in the last 12 months (+100%).
+- **Papers:** 1 (category cell avg 107.5) — 1 published in the last 12 months (+100%).
 - **Why a gap:** Thin for its category yet surging in the last 12 months.
 - **Representative papers (newest first):**
   - **Artificial Intelligence Adoption and Corporate Financial Performance: Evidence from Indian Firms** (2026-11) — <https://doi.org/10.1922/comdem.v3i6s.18902>
 
 ### Professional Education / Experiment (`professional-education/experiment`)
 
-- **Papers:** 1 (category cell avg 72.1) — 1 published in the last 12 months (+100%).
+- **Papers:** 1 (category cell avg 72.7) — 1 published in the last 12 months (+100%).
 - **Why a gap:** Thin for its category yet surging in the last 12 months.
 - **Representative papers (newest first):**
   - **Impacto de la inteligencia artificial adaptativa en el desarrollo de funciones ejecutivas en niños de Educación Inicial en Ecuador.** (2026-02) — <https://doi.org/10.70577/vxjm4j39>
 
 ### Higher Education / Experiment (`higher-education/experiment`)
 
-- **Papers:** 2 (category cell avg 75.6) — 2 published in the last 12 months (+100%).
+- **Papers:** 2 (category cell avg 75.7) — 2 published in the last 12 months (+100%).
 - **Why a gap:** Thin for its category yet surging in the last 12 months.
 - **Representative papers (newest first):**
   - **Generative AI-supported peace pedagogy in higher education: A two-wave quasi-experimental study of AI literacy, intercultural sensitivity, and empathy** (2026-10) — <https://doi.org/10.1016/j.ijer.2026.103139>
@@ -122,7 +128,7 @@ Under-saturated cells whose category is a high-betweenness bridge in the concept
 
 ### K12 Education / Survey (`k12-education/survey`)
 
-- **Papers:** 2 (category cell avg 44.0) — 2 published in the last 12 months (+100%).
+- **Papers:** 2 (category cell avg 44.5) — 2 published in the last 12 months (+100%).
 - **Why a gap:** Thin for its category yet surging in the last 12 months.
 - **Representative papers (newest first):**
   - **Impact of Computing Education by School Type and County on K-12 Students' AI Literacy** (2026-02) — <https://doi.org/10.1145/3770761.3777154>
@@ -130,32 +136,33 @@ Under-saturated cells whose category is a high-betweenness bridge in the concept
 
 ### Program Evaluation / Experiment (`program-evaluation/experiment`)
 
-- **Papers:** 2 (category cell avg 122.3) — 1 published in the last 12 months (+0%).
+- **Papers:** 2 (category cell avg 123.0) — 1 published in the last 12 months (+0%).
 - **Why a gap:** Thin for its category (below the category cell average).
 - **Representative papers (newest first):**
   - **The Effect of Implementing Clinical Alarm Nursing Intervention Program on Nurses' Knowledge and Practice in the Intensive Care Units at A Tertiary Hospital- A quasi-experimental study** (2026-09) — <https://doi.org/10.21203/rs.3.rs-10476735/v1>
   - **Enhancing middle school science education: Evaluating a competency-based STEM training program for teachers** (2025-01) — <https://doi.org/10.1016/j.ssaho.2025.101457>
 
-### Sme Training / Survey (`sme-training/survey`)
-
-- **Papers:** 2 (category cell avg 65.4) — 2 published in the last 12 months (+100%).
-- **Why a gap:** Thin for its category yet surging in the last 12 months.
-- **Representative papers (newest first):**
-  - **ARTIFICIAL INTELLIGENCE AND DIGITAL TRANSFORMATION: ECONOMIC OPPORTUNITIES FOR UZBEKISTAN IN THE GLOBAL ECONOMY** (2026-11) — <https://doi.org/10.5281/zenodo.24644041>
-  - **Creating an Artificial Intelligence (AI) Readiness Model to assist South African SMME’s to Adopt AI effectively** (2026-05) — <https://doi.org/10.46254/af07.20260221>
-
 ### Ai Literacy Construct / Survey (`ai-literacy-construct/survey`)
 
-- **Papers:** 3 (category cell avg 223.3) — 2 published in the last 12 months (+100%).
+- **Papers:** 3 (category cell avg 224.7) — 2 published in the last 12 months (+100%).
 - **Why a gap:** Thin for its category yet surging in the last 12 months.
 - **Representative papers (newest first):**
   - **Current status and influencing factors of AI literacy among nursing students: A scoping review** (2026-09) — <https://doi.org/10.1016/j.nedt.2026.107434>
   - **Pragmatic, cautious, reflective: An interpretive typology of students’ uses of generative AI in Political Science higher education** (2025-12) — <https://doi.org/10.58909/ad2580761>
   - **A Scoping Review of AI Literacy for Teachers** (2025-01) — <https://doi.org/10.1007/978-981-96-8931-6_26>
 
+### Sme Training / Survey (`sme-training/survey`)
+
+- **Papers:** 3 (category cell avg 66.3) — 3 published in the last 12 months (+100%).
+- **Why a gap:** Thin for its category yet surging in the last 12 months.
+- **Representative papers (newest first):**
+  - **Firm-size panel of AI adoption and ICT skills in 34 European economies, 2021–2025 (Eurostat ICT usage survey)** (2026-12) — <https://doi.org/10.5281/zenodo.25376563>
+  - **ARTIFICIAL INTELLIGENCE AND DIGITAL TRANSFORMATION: ECONOMIC OPPORTUNITIES FOR UZBEKISTAN IN THE GLOBAL ECONOMY** (2026-11) — <https://doi.org/10.5281/zenodo.24644041>
+  - **Creating an Artificial Intelligence (AI) Readiness Model to assist South African SMME’s to Adopt AI effectively** (2026-05) — <https://doi.org/10.46254/af07.20260221>
+
 ### Adoption Behavior / Survey (`adoption-behavior/survey`)
 
-- **Papers:** 4 (category cell avg 80.8) — 3 published in the last 12 months (+200%).
+- **Papers:** 4 (category cell avg 81.1) — 3 published in the last 12 months (+200%).
 - **Why a gap:** Thin for its category yet surging in the last 12 months.
 - **Representative papers (newest first):**
   - **The Displacement Shadow: How Fear of AI Replacement Erodes Workplace Conduct, and How Leaders Can Rebuild Security and Commitment** (2026-11) — <https://doi.org/10.70175/hclreview.2020.40.3.6>
@@ -165,7 +172,7 @@ Under-saturated cells whose category is a high-betweenness bridge in the concept
 
 ### Generative Ai Skills / Experiment (`generative-ai-skills/experiment`)
 
-- **Papers:** 4 (category cell avg 122.4) — 3 published in the last 12 months (+200%).
+- **Papers:** 4 (category cell avg 123.3) — 3 published in the last 12 months (+200%).
 - **Why a gap:** Thin for its category yet surging in the last 12 months.
 - **Representative papers (newest first):**
   - **AI-Mediated Feedback in Computer-Aided Drafting Education: Exploratory Evidence on Student Performance and Perceptions** (2026-11) — <https://doi.org/10.3991/ijep.v16i6.61849>
@@ -175,7 +182,7 @@ Under-saturated cells whose category is a high-betweenness bridge in the concept
 
 ### Lifelong Learning / Survey (`lifelong-learning/survey`)
 
-- **Papers:** 5 (category cell avg 66.7) — 5 published in the last 12 months (+100%).
+- **Papers:** 5 (category cell avg 67.0) — 5 published in the last 12 months (+100%).
 - **Why a gap:** Thin for its category yet surging in the last 12 months.
 - **Representative papers (newest first):**
   - **A Study on the Adoption and Responsible Use of Generative AI Tools for Sustainable Learning among Undergraduate Students** (2026-10) — <https://doi.org/10.5281/zenodo.23474433>
@@ -186,7 +193,7 @@ Under-saturated cells whose category is a high-betweenness bridge in the concept
 
 ### Org Implementation / Survey (`org-implementation/survey`)
 
-- **Papers:** 5 (category cell avg 106.9) — 5 published in the last 12 months (+100%).
+- **Papers:** 5 (category cell avg 107.5) — 5 published in the last 12 months (+100%).
 - **Why a gap:** Thin for its category yet surging in the last 12 months.
 - **Representative papers (newest first):**
   - **Investment, R&D, skills, technology and growth in the UK's creative industries: Findings from the Creative Business Panel pilot survey** (2026-12) — <https://doi.org/10.5281/zenodo.24341270>
@@ -197,7 +204,7 @@ Under-saturated cells whose category is a high-betweenness bridge in the concept
 
 ### Compliance / Survey (`compliance/survey`)
 
-- **Papers:** 6 (category cell avg 155.1) — 4 published in the last 12 months (+100%).
+- **Papers:** 6 (category cell avg 156.8) — 4 published in the last 12 months (+100%).
 - **Why a gap:** Thin for its category yet surging in the last 12 months.
 - **Representative papers (newest first):**
   - **Understanding self-regulated learning in asynchronous online discussions: Patterns, gaps, and implications for practice** (2026-12) — <https://doi.org/10.24059/olj.v30i4.6259>
@@ -208,7 +215,7 @@ Under-saturated cells whose category is a high-betweenness bridge in the concept
 
 ### Critical Ai Literacy / Survey (`critical-ai-literacy/survey`)
 
-- **Papers:** 6 (category cell avg 75.3) — 5 published in the last 12 months (+400%).
+- **Papers:** 6 (category cell avg 75.8) — 5 published in the last 12 months (+400%).
 - **Why a gap:** Thin for its category yet surging in the last 12 months.
 - **Representative papers (newest first):**
   - **ChatGPT in Pakistani Higher Education: Transforming Teaching, Learning, Assessment, Research, and Academic Ethics** (2026-11) — <https://doi.org/10.30971/pje.v42i2.3651>
@@ -219,7 +226,7 @@ Under-saturated cells whose category is a high-betweenness bridge in the concept
 
 ### Program Evaluation / Survey (`program-evaluation/survey`)
 
-- **Papers:** 6 (category cell avg 122.3) — 5 published in the last 12 months (+400%).
+- **Papers:** 6 (category cell avg 123.0) — 5 published in the last 12 months (+400%).
 - **Why a gap:** Thin for its category yet surging in the last 12 months.
 - **Representative papers (newest first):**
   - **Training Confident Witnesses: Evaluating a Practical Evangelism Seminar for the Twenty-First Century** (2026-11) — <https://place.asburyseminary.edu/witness_aete/vol40/iss1/1>
@@ -230,7 +237,7 @@ Under-saturated cells whose category is a high-betweenness bridge in the concept
 
 ### Workforce Upskilling / Survey (`workforce-upskilling/survey`)
 
-- **Papers:** 8 (category cell avg 125.2) — 4 published in the last 12 months (+0%).
+- **Papers:** 8 (category cell avg 126.3) — 4 published in the last 12 months (+0%).
 - **Why a gap:** Thin for its category (below the category cell average).
 - **Representative papers (newest first):**
   - **The Transformation of Work in the Age of AI: Organizational Transformation, Skills, and the Future of Vocational Education** (2026-11) — <https://doi.org/10.4018/979-8-2600-1503-2.ch010>
@@ -239,16 +246,16 @@ Under-saturated cells whose category is a high-betweenness bridge in the concept
   - **The Impact of AI on Game Development: A Scoping Review of Transformations, Career Implications, and Emerging Challenges** (2026-10) — <https://doi.org/10.3390/computers15100693>
   - **AI-Driven Talent Management: Shaping the Workforce of Tomorrow** (2025-08) — <https://doi.org/10.31305/rrijm.2025.v10.n8.010>
 
-### Org Implementation / Evaluation (`org-implementation/evaluation`)
+### Learning Design / Survey (`learning-design/survey`)
 
-- **Papers:** 9 (category cell avg 106.9) — 9 published in the last 12 months (+100%).
-- **Why a gap:** Evaluation evidence — a core target of this program's research plan.
+- **Papers:** 10 (category cell avg 134.6) — 6 published in the last 12 months (+50%).
+- **Why a gap:** Thin for its category (below the category cell average).
 - **Representative papers (newest first):**
-  - **Impact of Artificial Intelligence Tools on Operating Cost Management in the Digitalisation of Marketing Processes in Small and Medium-Sized Enterprises** (2026-10) — <https://doi.org/10.31150/ajebm.v9i10.5641>
-  - **Whose AI problem? Critical narratives and practitioner problematizations** (2026-09) — <https://doi.org/10.1016/j.techsoc.2026.103552>
-  - **Improving Paragraph Writing Skills of Grade VI Pupils: A Proposed Intervention Program** (2026-09) — <https://doi.org/10.65339/ijsis.v1.i2.70>
-  - **Leading Through the AI Shift: Libraries as Strategic Partners** (2026-09) — <https://doi.org/10.48448/g431-ce92>
-  - **The AIconomics Maturity Model: A Sector-Agnostic Diagnostic Framework for Enterprise AI Transformation** (2026-08) — <https://doi.org/10.17605/osf.io/d2a3j>
+  - **STEAM Literacy and Computational Thinking in the Digital Era** (2026-12) — <https://doi.org/10.3390/books978-3-7258-9478-9>
+  - **Artificial Intelligence in Nursing Education: A Bibliometric and Visualized Analysis of Screened Literature (2022–2026)** (2026-11) — <https://doi.org/10.1016/j.nepr.2026.105028>
+  - **Influence of Ai-Powered Writing Tools on the Writing Proficiency of Secondary School Students in Ado Ekiti, Ekiti State** (2026-10) — <https://doi.org/10.64388/irev10i4-1724013>
+  - **Exploring the Feasibility of Developing AI-Generated CBM Passages for Elementary School Students at Risk for Reading Difficulties** (2026-09) — <https://doi.org/10.15861/kjse.2026.61.2.115>
+  - **Sustainable Career Readiness in the GenAI Era: Student Perceptions of Automation, Entry-Level Employment, and Pedagogical Support** (2026-09) — <https://doi.org/10.3390/su18189379>
 
 ---
 

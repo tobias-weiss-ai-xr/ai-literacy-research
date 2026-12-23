@@ -1,7 +1,7 @@
 # AI-Literacy Research Trends (12-Month View)
 
 **Generated:** 2026-12-23  
-**Window:** since 2025-12 — 12476 of 20737 papers
+**Window:** since 2025-12 — 12469 of 20722 papers
 
 ## 🔥 Keyword Bursts
 
@@ -10,17 +10,17 @@
 | continuum | 46 | 47 | 1.6× |
 | measurement | 450 | 516 | 1.4× |
 | transfer | 382 | 456 | 1.4× |
-| agentic | 284 | 327 | 1.4× |
+| agentic | 283 | 326 | 1.4× |
 | article 4 | 33 | 40 | 1.4× |
 | micro-learning | 6 | 7 | 1.4× |
-| framework | 4417 | 5758 | 1.3× |
-| sme | 2789 | 3673 | 1.3× |
-| assessment | 2441 | 3091 | 1.3× |
-| evaluation | 2087 | 2700 | 1.3× |
-| outcome | 1627 | 2107 | 1.3× |
-| acceptance | 1105 | 1464 | 1.3× |
-| readiness | 1065 | 1315 | 1.3× |
-| agent | 859 | 1106 | 1.3× |
+| framework | 4413 | 5753 | 1.3× |
+| sme | 2789 | 3670 | 1.3× |
+| assessment | 2441 | 3089 | 1.3× |
+| evaluation | 2086 | 2698 | 1.3× |
+| outcome | 1626 | 2105 | 1.3× |
+| acceptance | 1103 | 1461 | 1.3× |
+| readiness | 1062 | 1312 | 1.3× |
+| agent | 858 | 1105 | 1.3× |
 | compliance | 589 | 776 | 1.3× |
 
 ## 📈 Fastest-Growing Cells

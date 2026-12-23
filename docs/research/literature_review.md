@@ -1,7 +1,7 @@
 # AI-Literacy Research — Literature Review
 
 **Generated:** 2026-12-23  
-**Corpus:** 20,737 papers across 20 categories
+**Corpus:** 20,722 papers across 20 categories
 
 > Synthesis of the AI-literacy research corpus. Category insights are drawn from title/abstract analysis of the papers themselves.
 
@@ -11,14 +11,14 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | AI Literacy Constructs & Models | 2025 |
-| 2 | AI Literacy Pedagogy | 1811 |
+| 1 | AI Literacy Constructs & Models | 2023 |
+| 2 | AI Literacy Pedagogy | 1809 |
 | 3 | Compliance & AI Act | 1571 |
-| 4 | Attitudes, Trust & Acceptance | 1439 |
-| 5 | Program Evaluation & Outcomes | 1238 |
+| 4 | Attitudes, Trust & Acceptance | 1437 |
+| 5 | Program Evaluation & Outcomes | 1236 |
 
 **Time span:** 1984–2026 (median year 2015)
-**Dominant aspects:** Method (7149), Theory (4267), Application (3345)
+**Dominant aspects:** Method (7142), Theory (4260), Application (3344)
 
 ---
 
@@ -29,15 +29,15 @@ Categories ranked by a momentum score combining recent output density with year-
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Assessment | 1231 | 910 | 224 | +306.2% | 74% | 75.8 |
-| Ai Literacy Construct | 2025 | 1389 | 421 | +229.9% | 69% | 115.8 |
-| Ai Literacy Pedagogy | 1811 | 1152 | 416 | +176.9% | 64% | 96.0 |
+| Ai Literacy Construct | 2023 | 1387 | 421 | +229.5% | 69% | 115.6 |
+| Ai Literacy Pedagogy | 1809 | 1151 | 415 | +177.3% | 64% | 95.9 |
 | Compliance | 1571 | 1059 | 388 | +172.9% | 67% | 88.2 |
+| Program Evaluation | 1236 | 745 | 268 | +178.0% | 60% | 62.1 |
 | Org Implementation | 1076 | 721 | 267 | +170.0% | 67% | 60.1 |
-| Program Evaluation | 1238 | 745 | 270 | +175.9% | 60% | 62.1 |
-| Teacher Ai Literacy | 931 | 622 | 233 | +167.0% | 67% | 51.8 |
-| Generative Ai Skills | 1234 | 752 | 293 | +156.7% | 61% | 62.7 |
-| Attitudes Trust | 1439 | 895 | 360 | +148.6% | 62% | 74.6 |
-| Workforce Upskilling | 1142 | 700 | 287 | +143.9% | 61% | 58.3 |
+| Teacher Ai Literacy | 928 | 621 | 231 | +168.8% | 67% | 51.8 |
+| Generative Ai Skills | 1233 | 752 | 293 | +156.7% | 61% | 62.7 |
+| Attitudes Trust | 1437 | 894 | 359 | +149.0% | 62% | 74.5 |
+| Workforce Upskilling | 1140 | 699 | 287 | +143.6% | 61% | 58.2 |
 | Adoption Behavior | 813 | 499 | 215 | +132.1% | 61% | 41.6 |
 | Learning Design | 1211 | 711 | 308 | +130.8% | 59% | 59.2 |
 | Higher Education | 758 | 455 | 234 | +94.4% | 60% | 37.9 |
@@ -45,7 +45,7 @@ Categories ranked by a momentum score combining recent output density with year-
 | Professional Education | 728 | 331 | 215 | +54.0% | 46% | 27.6 |
 | Sme Training | 600 | 302 | 209 | +44.5% | 50% | 25.2 |
 | Lifelong Learning | 608 | 283 | 223 | +26.9% | 46% | 23.6 |
-| Roi Measurement | 610 | 246 | 264 | -6.8% | 40% | 20.5 |
+| Roi Measurement | 609 | 245 | 264 | -7.2% | 40% | 20.4 |
 | K12 Education | 447 | 155 | 175 | -11.4% | 35% | 12.9 |
 | Tooling | 580 | 162 | 254 | -36.2% | 28% | 13.5 |
 
@@ -107,7 +107,7 @@ Top venues by paper count (where present in the metadata):
 
 AI-literacy construct research is consolidating frameworks and taxonomies: definitions, dimensions and stage models (e.g. avoidance versus uncritical reliance as extremes) dominate recent output. A consensus definition is still missing — white space for synthesis.
 
-**Corpus size:** 2025 papers
+**Corpus size:** 2023 papers
 
 **Recent papers:**
 
@@ -121,7 +121,7 @@ AI-literacy construct research is consolidating frameworks and taxonomies: defin
 
 Pedagogy papers test teaching methods for AI literacy across settings; the evidence favors hands-on, task-based and critical-reflection approaches over tool-centric instruction.
 
-**Corpus size:** 1811 papers
+**Corpus size:** 1809 papers
 
 **Recent papers:**
 
@@ -149,7 +149,7 @@ Compliance research is driven by the EU AI Act, including Article 4 literacy obl
 
 Attitudes and trust research (TAM, self-efficacy, AI anxiety) explains who engages with training and who resists. Expectation recalibration appears as a success factor across adoption studies.
 
-**Corpus size:** 1439 papers
+**Corpus size:** 1437 papers
 
 **Recent papers:**
 
@@ -163,7 +163,7 @@ Attitudes and trust research (TAM, self-efficacy, AI anxiety) explains who engag
 
 Program evaluation applies Kirkpatrick-style outcome models to AI training. Few studies reach levels 3–4 (behavior, business results) — the evaluation gap this research program targets.
 
-**Corpus size:** 1238 papers
+**Corpus size:** 1236 papers
 
 **Recent papers:**
 
@@ -177,7 +177,7 @@ Program evaluation applies Kirkpatrick-style outcome models to AI training. Few 
 
 Generative-AI skills research covers prompting, LLM reliance and tool-task fit. Reliance patterns (over-trust vs avoidance) are the most actionable findings for curriculum design.
 
-**Corpus size:** 1234 papers
+**Corpus size:** 1233 papers
 
 **Recent papers:**
 
@@ -219,7 +219,7 @@ Learning-design research covers curriculum, workshops and courses. Adult-learnin
 
 Workforce upskilling papers connect AI training to firm outcomes; panel studies (e.g. German establishment data) show training mediates adoption ROI — the empirical backbone of the ALaaS offer.
 
-**Corpus size:** 1142 papers
+**Corpus size:** 1140 papers
 
 **Recent papers:**
 
@@ -247,7 +247,7 @@ Org implementation research covers change management, readiness and capability b
 
 Teacher AI literacy is a multiplier: teachers' own literacy and attitudes predict student outcomes. Teacher training studies offer transferable train-the-trainer evidence for ALaaS coaches.
 
-**Corpus size:** 931 papers
+**Corpus size:** 928 papers
 
 **Recent papers:**
 
@@ -317,7 +317,7 @@ Critical AI literacy covers ethics, bias, misinformation and deepfakes. It is th
 
 ROI measurement connects training to productivity and firm performance. Econometric studies exist at firm level; training-specific ROI evidence is sparse — white space for the definitive measurement framework.
 
-**Corpus size:** 610 papers
+**Corpus size:** 609 papers
 
 **Recent papers:**
 

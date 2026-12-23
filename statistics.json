@@ -1,50 +1,52 @@
 {
   "metadata": {
-    "total_papers": 20678,
+    "total_papers": 20737,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 20,
-      "subcategories": 8,
-      "total_cells": 160,
+      "subcategories": 10,
+      "total_cells": 200,
       "filled_cells": 188,
-      "saturation": 117.5,
-      "empty_cells": -28
+      "saturation": 94.0,
+      "empty_cells": 12
     },
     "analysis_window": {
       "last_12m_start": "2025-12"
     }
   },
   "by_category": {
-    "ai-literacy-construct": 2022,
-    "ai-literacy-pedagogy": 1805,
+    "adoption-behavior": 813,
+    "ai-literacy-construct": 2025,
+    "ai-literacy-pedagogy": 1811,
+    "assessment": 1231,
+    "attitudes-trust": 1439,
+    "compliance": 1571,
+    "critical-ai-literacy": 684,
+    "generative-ai-skills": 1234,
+    "higher-education": 758,
+    "k12-education": 447,
     "learning-design": 1211,
-    "assessment": 1229,
-    "workforce-upskilling": 1137,
-    "org-implementation": 1075,
-    "sme-training": 597,
-    "compliance": 1568,
-    "k12-education": 445,
-    "higher-education": 757,
-    "professional-education": 727,
-    "teacher-ai-literacy": 925,
-    "critical-ai-literacy": 682,
-    "generative-ai-skills": 1233,
-    "attitudes-trust": 1433,
-    "adoption-behavior": 811,
-    "program-evaluation": 1230,
-    "roi-measurement": 608,
+    "lifelong-learning": 608,
+    "org-implementation": 1076,
+    "professional-education": 728,
+    "program-evaluation": 1238,
+    "roi-measurement": 610,
+    "sme-training": 600,
+    "teacher-ai-literacy": 931,
     "tooling": 580,
-    "lifelong-learning": 603
+    "workforce-upskilling": 1142
   },
   "by_subcategory": {
-    "theory": 4248,
+    "application": 3345,
+    "development": 560,
+    "evaluation": 486,
+    "experiment": 19,
     "mechanism": 1083,
-    "method": 7118,
-    "application": 3340,
-    "development": 559,
+    "method": 7149,
+    "review": 968,
+    "survey": 208,
     "systems": 2652,
-    "evaluation": 485,
-    "review": 968
+    "theory": 4267
   },
   "by_year": {
     "1984": 1,
@@ -68,48 +70,48 @@
     "2021": 19,
     "2022": 186,
     "2023": 464,
-    "2024": 2487,
-    "2025": 5642,
-    "2026": 11842
+    "2024": 2492,
+    "2025": 5654,
+    "2026": 11884
   },
   "by_cell": {
-    "ai-literacy-construct/method": 916,
-    "ai-literacy-pedagogy/method": 771,
+    "ai-literacy-construct/method": 919,
+    "ai-literacy-pedagogy/method": 774,
     "ai-literacy-construct/theory": 521,
-    "assessment/method": 474,
-    "program-evaluation/method": 469,
-    "attitudes-trust/theory": 462,
-    "compliance/method": 452,
+    "assessment/method": 475,
+    "program-evaluation/method": 473,
+    "attitudes-trust/theory": 466,
+    "compliance/method": 453,
     "learning-design/method": 447,
-    "ai-literacy-pedagogy/theory": 419,
-    "attitudes-trust/method": 416,
-    "teacher-ai-literacy/method": 397,
+    "ai-literacy-pedagogy/theory": 421,
+    "attitudes-trust/method": 418,
+    "teacher-ai-literacy/method": 401,
     "compliance/application": 391,
-    "workforce-upskilling/method": 380,
+    "workforce-upskilling/method": 381,
     "generative-ai-skills/method": 335,
-    "org-implementation/method": 324,
-    "compliance/theory": 323,
-    "critical-ai-literacy/method": 291,
+    "org-implementation/method": 325,
+    "compliance/theory": 324,
+    "critical-ai-literacy/method": 292,
     "higher-education/method": 277,
-    "assessment/theory": 258,
-    "generative-ai-skills/theory": 252,
+    "assessment/theory": 259,
+    "generative-ai-skills/theory": 253,
     "learning-design/theory": 242,
     "generative-ai-skills/systems": 239,
     "org-implementation/theory": 231,
-    "program-evaluation/application": 230,
+    "program-evaluation/application": 231,
     "org-implementation/application": 225,
-    "lifelong-learning/method": 214,
+    "lifelong-learning/method": 219,
     "tooling/systems": 213,
     "generative-ai-skills/application": 207,
-    "workforce-upskilling/theory": 203,
+    "workforce-upskilling/theory": 205,
     "professional-education/method": 199,
-    "sme-training/method": 192,
+    "sme-training/method": 195,
     "learning-design/application": 189,
+    "program-evaluation/theory": 189,
     "ai-literacy-pedagogy/systems": 188,
-    "program-evaluation/theory": 187,
     "adoption-behavior/method": 186,
-    "ai-literacy-pedagogy/application": 182,
-    "workforce-upskilling/application": 182,
+    "ai-literacy-pedagogy/application": 183,
+    "workforce-upskilling/application": 183,
     "compliance/systems": 181,
     "workforce-upskilling/systems": 178,
     "roi-measurement/method": 178,
@@ -117,18 +119,18 @@
     "attitudes-trust/application": 175,
     "assessment/application": 173,
     "professional-education/application": 167,
-    "adoption-behavior/theory": 166,
+    "adoption-behavior/theory": 167,
     "ai-literacy-construct/application": 165,
-    "k12-education/method": 161,
+    "k12-education/method": 163,
     "attitudes-trust/systems": 161,
-    "professional-education/theory": 158,
+    "professional-education/theory": 159,
     "adoption-behavior/application": 154,
+    "teacher-ai-literacy/theory": 150,
     "learning-design/systems": 148,
-    "teacher-ai-literacy/theory": 148,
-    "higher-education/theory": 147,
+    "higher-education/theory": 148,
     "tooling/application": 146,
     "adoption-behavior/systems": 143,
-    "roi-measurement/application": 141,
+    "roi-measurement/application": 142,
     "teacher-ai-literacy/systems": 128,
     "sme-training/application": 126,
     "critical-ai-literacy/theory": 126,
@@ -138,16 +140,16 @@
     "sme-training/theory": 104,
     "attitudes-trust/mechanism": 103,
     "teacher-ai-literacy/application": 103,
-    "roi-measurement/theory": 99,
+    "roi-measurement/theory": 100,
     "program-evaluation/systems": 99,
     "lifelong-learning/application": 99,
     "ai-literacy-construct/review": 97,
     "lifelong-learning/theory": 96,
     "compliance/mechanism": 96,
+    "critical-ai-literacy/application": 95,
     "lifelong-learning/systems": 95,
-    "critical-ai-literacy/application": 94,
     "ai-literacy-construct/mechanism": 90,
-    "program-evaluation/evaluation": 86,
+    "program-evaluation/evaluation": 87,
     "sme-training/systems": 85,
     "workforce-upskilling/review": 84,
     "higher-education/systems": 84,
@@ -191,9 +193,9 @@
     "attitudes-trust/review": 39,
     "tooling/method": 39,
     "sme-training/review": 37,
+    "compliance/development": 35,
     "critical-ai-literacy/review": 35,
     "ai-literacy-construct/development": 34,
-    "compliance/development": 34,
     "roi-measurement/review": 34,
     "professional-education/development": 34,
     "generative-ai-skills/review": 33,
@@ -236,17 +238,17 @@
     "org-implementation/evaluation": 10,
     "professional-education/evaluation": 10,
     "learning-design/survey": 10,
+    "workforce-upskilling/survey": 9,
     "lifelong-learning/evaluation": 8,
-    "workforce-upskilling/survey": 8,
     "ai-literacy-pedagogy/experiment": 6,
     "program-evaluation/survey": 6,
     "compliance/survey": 6,
     "critical-ai-literacy/survey": 6,
     "org-implementation/survey": 5,
     "lifelong-learning/survey": 5,
+    "adoption-behavior/survey": 5,
     "k12-education/evaluation": 4,
     "generative-ai-skills/experiment": 4,
-    "adoption-behavior/survey": 4,
     "ai-literacy-construct/survey": 3,
     "sme-training/survey": 3,
     "roi-measurement/survey": 3,
@@ -264,171 +266,171 @@
   },
   "emerging_themes_12m": [
     {
-      "keyword": "continuum",
-      "papers": 46
+      "keyword": "ai literacy pedagogy",
+      "papers": 8
+    },
+    {
+      "keyword": "ai literacy construct",
+      "papers": 2
+    },
+    {
+      "keyword": "k12 education",
+      "papers": 1
     },
     {
       "keyword": "measurement",
-      "papers": 449
+      "papers": 450
     },
     {
-      "keyword": "agentic",
-      "papers": 281
+      "keyword": "adoption behavior",
+      "papers": 25
     },
     {
-      "keyword": "avoidance",
-      "papers": 44
+      "keyword": "instrument",
+      "papers": 688
     },
     {
-      "keyword": "micro-learning",
-      "papers": 6
+      "keyword": "validity",
+      "papers": 414
     },
     {
-      "keyword": "transfer",
-      "papers": 380
+      "keyword": "competence",
+      "papers": 1470
     },
     {
-      "keyword": "article 4",
-      "papers": 33
+      "keyword": "dimensions",
+      "papers": 998
     },
     {
-      "keyword": "readiness",
-      "papers": 1057
-    },
-    {
-      "keyword": "assessment",
-      "papers": 2435
-    },
-    {
-      "keyword": "reliance",
-      "papers": 520
+      "keyword": "critical ai literacy",
+      "papers": 191
     }
   ],
   "momentum": [
     {
       "id": "assessment",
-      "name": "Assessment & Measurement",
-      "total": 1229,
-      "recent": 908,
+      "name": "Assessment",
+      "total": 1231,
+      "recent": 910,
       "prior": 224,
-      "growth_pct": 305.4,
+      "growth_pct": 306.2,
       "recent_share": 0.739,
-      "papers_per_month": 75.7,
-      "score": 379.3
+      "papers_per_month": 75.8,
+      "score": 380.1
     },
     {
       "id": "ai-literacy-construct",
-      "name": "AI Literacy Constructs & Models",
-      "total": 2022,
-      "recent": 1386,
+      "name": "Ai Literacy Construct",
+      "total": 2025,
+      "recent": 1389,
       "prior": 421,
-      "growth_pct": 229.2,
-      "recent_share": 0.685,
-      "papers_per_month": 115.5,
-      "score": 297.7
+      "growth_pct": 229.9,
+      "recent_share": 0.686,
+      "papers_per_month": 115.8,
+      "score": 298.5
     },
     {
       "id": "ai-literacy-pedagogy",
-      "name": "AI Literacy Pedagogy",
-      "total": 1805,
-      "recent": 1148,
-      "prior": 414,
-      "growth_pct": 177.3,
+      "name": "Ai Literacy Pedagogy",
+      "total": 1811,
+      "recent": 1152,
+      "prior": 416,
+      "growth_pct": 176.9,
       "recent_share": 0.636,
-      "papers_per_month": 95.7,
-      "score": 240.9
+      "papers_per_month": 96.0,
+      "score": 240.5
     },
     {
       "id": "compliance",
-      "name": "Compliance & AI Act",
-      "total": 1568,
-      "recent": 1056,
+      "name": "Compliance",
+      "total": 1571,
+      "recent": 1059,
       "prior": 388,
-      "growth_pct": 172.2,
-      "recent_share": 0.673,
-      "papers_per_month": 88.0,
-      "score": 239.5
-    },
-    {
-      "id": "program-evaluation",
-      "name": "Program Evaluation & Outcomes",
-      "total": 1230,
-      "recent": 741,
-      "prior": 266,
-      "growth_pct": 178.6,
-      "recent_share": 0.602,
-      "papers_per_month": 61.8,
-      "score": 238.8
+      "growth_pct": 172.9,
+      "recent_share": 0.674,
+      "papers_per_month": 88.2,
+      "score": 240.3
     },
     {
       "id": "org-implementation",
-      "name": "Org Implementation & Change",
-      "total": 1075,
-      "recent": 720,
+      "name": "Org Implementation",
+      "total": 1076,
+      "recent": 721,
       "prior": 267,
-      "growth_pct": 169.7,
+      "growth_pct": 170.0,
       "recent_share": 0.67,
-      "papers_per_month": 60.0,
-      "score": 236.7
+      "papers_per_month": 60.1,
+      "score": 237.0
+    },
+    {
+      "id": "program-evaluation",
+      "name": "Program Evaluation",
+      "total": 1238,
+      "recent": 745,
+      "prior": 270,
+      "growth_pct": 175.9,
+      "recent_share": 0.602,
+      "papers_per_month": 62.1,
+      "score": 236.1
     },
     {
       "id": "teacher-ai-literacy",
-      "name": "Teacher AI Literacy",
-      "total": 925,
-      "recent": 618,
-      "prior": 231,
-      "growth_pct": 167.5,
+      "name": "Teacher Ai Literacy",
+      "total": 931,
+      "recent": 622,
+      "prior": 233,
+      "growth_pct": 167.0,
       "recent_share": 0.668,
-      "papers_per_month": 51.5,
-      "score": 234.3
+      "papers_per_month": 51.8,
+      "score": 233.8
     },
     {
       "id": "generative-ai-skills",
-      "name": "Generative AI Skills",
-      "total": 1233,
+      "name": "Generative Ai Skills",
+      "total": 1234,
       "recent": 752,
       "prior": 293,
       "growth_pct": 156.7,
-      "recent_share": 0.61,
+      "recent_share": 0.609,
       "papers_per_month": 62.7,
-      "score": 217.7
+      "score": 217.6
     },
     {
       "id": "attitudes-trust",
-      "name": "Attitudes, Trust & Acceptance",
-      "total": 1433,
-      "recent": 890,
-      "prior": 359,
-      "growth_pct": 147.9,
-      "recent_share": 0.621,
-      "papers_per_month": 74.2,
-      "score": 210.0
+      "name": "Attitudes Trust",
+      "total": 1439,
+      "recent": 895,
+      "prior": 360,
+      "growth_pct": 148.6,
+      "recent_share": 0.622,
+      "papers_per_month": 74.6,
+      "score": 210.8
     },
     {
       "id": "workforce-upskilling",
       "name": "Workforce Upskilling",
-      "total": 1137,
-      "recent": 697,
-      "prior": 286,
-      "growth_pct": 143.7,
+      "total": 1142,
+      "recent": 700,
+      "prior": 287,
+      "growth_pct": 143.9,
       "recent_share": 0.613,
-      "papers_per_month": 58.1,
-      "score": 205.0
+      "papers_per_month": 58.3,
+      "score": 205.2
     },
     {
       "id": "adoption-behavior",
-      "name": "Adoption Behavior & Engagement",
-      "total": 811,
-      "recent": 497,
+      "name": "Adoption Behavior",
+      "total": 813,
+      "recent": 499,
       "prior": 215,
-      "growth_pct": 131.2,
-      "recent_share": 0.613,
-      "papers_per_month": 41.4,
-      "score": 192.5
+      "growth_pct": 132.1,
+      "recent_share": 0.614,
+      "papers_per_month": 41.6,
+      "score": 193.5
     },
     {
       "id": "learning-design",
-      "name": "Learning Design & Curriculum",
+      "name": "Learning Design",
       "total": 1211,
       "recent": 711,
       "prior": 308,
@@ -440,29 +442,29 @@
     {
       "id": "higher-education",
       "name": "Higher Education",
-      "total": 757,
-      "recent": 454,
+      "total": 758,
+      "recent": 455,
       "prior": 234,
-      "growth_pct": 94.0,
+      "growth_pct": 94.4,
       "recent_share": 0.6,
-      "papers_per_month": 37.8,
-      "score": 154.0
+      "papers_per_month": 37.9,
+      "score": 154.4
     },
     {
       "id": "critical-ai-literacy",
-      "name": "Critical & Ethical AI Literacy",
-      "total": 682,
-      "recent": 386,
-      "prior": 224,
-      "growth_pct": 72.3,
+      "name": "Critical Ai Literacy",
+      "total": 684,
+      "recent": 387,
+      "prior": 225,
+      "growth_pct": 72.0,
       "recent_share": 0.566,
       "papers_per_month": 32.2,
-      "score": 128.9
+      "score": 128.6
     },
     {
       "id": "professional-education",
-      "name": "Professional & Executive Ed",
-      "total": 727,
+      "name": "Professional Education",
+      "total": 728,
       "recent": 331,
       "prior": 215,
       "growth_pct": 54.0,
@@ -472,51 +474,51 @@
     },
     {
       "id": "sme-training",
-      "name": "SME Training & Adoption",
-      "total": 597,
-      "recent": 299,
+      "name": "Sme Training",
+      "total": 600,
+      "recent": 302,
       "prior": 209,
-      "growth_pct": 43.1,
-      "recent_share": 0.501,
-      "papers_per_month": 24.9,
-      "score": 93.2
+      "growth_pct": 44.5,
+      "recent_share": 0.503,
+      "papers_per_month": 25.2,
+      "score": 94.8
     },
     {
       "id": "lifelong-learning",
-      "name": "Lifelong & Self-Directed Learning",
-      "total": 603,
-      "recent": 279,
-      "prior": 222,
-      "growth_pct": 25.7,
-      "recent_share": 0.463,
-      "papers_per_month": 23.2,
-      "score": 72.0
+      "name": "Lifelong Learning",
+      "total": 608,
+      "recent": 283,
+      "prior": 223,
+      "growth_pct": 26.9,
+      "recent_share": 0.465,
+      "papers_per_month": 23.6,
+      "score": 73.4
     },
     {
       "id": "roi-measurement",
-      "name": "ROI & Business Impact",
-      "total": 608,
-      "recent": 244,
+      "name": "Roi Measurement",
+      "total": 610,
+      "recent": 246,
       "prior": 264,
-      "growth_pct": -7.6,
-      "recent_share": 0.401,
-      "papers_per_month": 20.3,
-      "score": 32.5
+      "growth_pct": -6.8,
+      "recent_share": 0.403,
+      "papers_per_month": 20.5,
+      "score": 33.5
     },
     {
       "id": "k12-education",
-      "name": "K-12 Education",
-      "total": 445,
-      "recent": 153,
+      "name": "K12 Education",
+      "total": 447,
+      "recent": 155,
       "prior": 175,
-      "growth_pct": -12.6,
-      "recent_share": 0.344,
-      "papers_per_month": 12.8,
-      "score": 21.8
+      "growth_pct": -11.4,
+      "recent_share": 0.347,
+      "papers_per_month": 12.9,
+      "score": 23.3
     },
     {
       "id": "tooling",
-      "name": "Tools, Platforms & AI Tutors",
+      "name": "Tooling",
       "total": 580,
       "recent": 162,
       "prior": 254,
@@ -527,6 +529,14 @@
     }
   ],
   "category_trajectory": {
+    "adoption-behavior": {
+      "2019": 1,
+      "2022": 9,
+      "2023": 20,
+      "2024": 78,
+      "2025": 243,
+      "2026": 462
+    },
     "ai-literacy-construct": {
       "2019": 2,
       "2021": 4,
@@ -534,7 +544,7 @@
       "2023": 34,
       "2024": 192,
       "2025": 440,
-      "2026": 1343
+      "2026": 1346
     },
     "ai-literacy-pedagogy": {
       "2010": 1,
@@ -543,16 +553,8 @@
       "2022": 19,
       "2023": 42,
       "2024": 207,
-      "2025": 437,
-      "2026": 1097
-    },
-    "learning-design": {
-      "2021": 4,
-      "2022": 19,
-      "2023": 33,
-      "2024": 167,
-      "2025": 316,
-      "2026": 672
+      "2025": 440,
+      "2026": 1100
     },
     "assessment": {
       "2013": 2,
@@ -563,30 +565,14 @@
       "2023": 12,
       "2024": 92,
       "2025": 228,
-      "2026": 886
+      "2026": 888
     },
-    "workforce-upskilling": {
-      "2022": 10,
-      "2023": 21,
-      "2024": 142,
-      "2025": 293,
-      "2026": 671
-    },
-    "org-implementation": {
-      "2021": 1,
-      "2022": 3,
-      "2023": 14,
-      "2024": 85,
-      "2025": 288,
-      "2026": 684
-    },
-    "sme-training": {
-      "2021": 1,
-      "2022": 8,
-      "2023": 11,
-      "2024": 85,
-      "2025": 227,
-      "2026": 265
+    "attitudes-trust": {
+      "2022": 25,
+      "2023": 34,
+      "2024": 152,
+      "2025": 373,
+      "2026": 855
     },
     "compliance": {
       "2013": 1,
@@ -594,7 +580,28 @@
       "2023": 6,
       "2024": 141,
       "2025": 424,
-      "2026": 990
+      "2026": 993
+    },
+    "critical-ai-literacy": {
+      "2022": 4,
+      "2023": 13,
+      "2024": 73,
+      "2025": 223,
+      "2026": 371
+    },
+    "generative-ai-skills": {
+      "2022": 3,
+      "2023": 52,
+      "2024": 154,
+      "2025": 301,
+      "2026": 724
+    },
+    "higher-education": {
+      "2022": 2,
+      "2023": 7,
+      "2024": 76,
+      "2025": 244,
+      "2026": 429
     },
     "k12-education": {
       "2021": 1,
@@ -602,59 +609,43 @@
       "2023": 21,
       "2024": 109,
       "2025": 171,
-      "2026": 135
+      "2026": 137
     },
-    "higher-education": {
-      "2022": 2,
-      "2023": 7,
-      "2024": 76,
-      "2025": 244,
-      "2026": 428
+    "learning-design": {
+      "2021": 4,
+      "2022": 19,
+      "2023": 33,
+      "2024": 167,
+      "2025": 316,
+      "2026": 672
+    },
+    "lifelong-learning": {
+      "2011": 1,
+      "2015": 1,
+      "2018": 2,
+      "2020": 1,
+      "2022": 9,
+      "2023": 21,
+      "2024": 82,
+      "2025": 232,
+      "2026": 259
+    },
+    "org-implementation": {
+      "2021": 1,
+      "2022": 3,
+      "2023": 14,
+      "2024": 85,
+      "2025": 288,
+      "2026": 685
     },
     "professional-education": {
       "2016": 1,
       "2018": 5,
       "2022": 11,
       "2023": 35,
-      "2024": 153,
+      "2024": 154,
       "2025": 204,
       "2026": 318
-    },
-    "teacher-ai-literacy": {
-      "2022": 1,
-      "2023": 16,
-      "2024": 74,
-      "2025": 236,
-      "2026": 598
-    },
-    "critical-ai-literacy": {
-      "2022": 4,
-      "2023": 13,
-      "2024": 73,
-      "2025": 222,
-      "2026": 370
-    },
-    "generative-ai-skills": {
-      "2022": 3,
-      "2023": 52,
-      "2024": 153,
-      "2025": 301,
-      "2026": 724
-    },
-    "attitudes-trust": {
-      "2022": 25,
-      "2023": 34,
-      "2024": 152,
-      "2025": 372,
-      "2026": 850
-    },
-    "adoption-behavior": {
-      "2019": 1,
-      "2022": 9,
-      "2023": 20,
-      "2024": 78,
-      "2025": 243,
-      "2026": 460
     },
     "program-evaluation": {
       "1984": 1,
@@ -670,9 +661,9 @@
       "2021": 4,
       "2022": 25,
       "2023": 38,
-      "2024": 167,
-      "2025": 259,
-      "2026": 726
+      "2024": 169,
+      "2025": 261,
+      "2026": 730
     },
     "roi-measurement": {
       "2003": 2,
@@ -681,7 +672,22 @@
       "2023": 12,
       "2024": 102,
       "2025": 260,
-      "2026": 226
+      "2026": 228
+    },
+    "sme-training": {
+      "2021": 1,
+      "2022": 8,
+      "2023": 11,
+      "2024": 85,
+      "2025": 228,
+      "2026": 267
+    },
+    "teacher-ai-literacy": {
+      "2022": 1,
+      "2023": 16,
+      "2024": 74,
+      "2025": 238,
+      "2026": 602
     },
     "tooling": {
       "2021": 2,
@@ -691,134 +697,130 @@
       "2025": 246,
       "2026": 144
     },
-    "lifelong-learning": {
-      "2011": 1,
-      "2015": 1,
-      "2018": 2,
-      "2020": 1,
-      "2022": 9,
+    "workforce-upskilling": {
+      "2022": 10,
       "2023": 21,
-      "2024": 82,
-      "2025": 231,
-      "2026": 255
+      "2024": 143,
+      "2025": 294,
+      "2026": 674
     }
   },
   "keyword_bursts": [
     {
-      "keyword": "continuum",
-      "recent": 46,
-      "total": 47,
-      "burst_score": 1.63,
-      "recent_share": 0.0037
+      "keyword": "ai literacy pedagogy",
+      "recent": 8,
+      "total": 8,
+      "burst_score": 1.66,
+      "recent_share": 0.0006
+    },
+    {
+      "keyword": "ai literacy construct",
+      "recent": 2,
+      "total": 2,
+      "burst_score": 1.66,
+      "recent_share": 0.0002
+    },
+    {
+      "keyword": "k12 education",
+      "recent": 1,
+      "total": 1,
+      "burst_score": 1.66,
+      "recent_share": 0.0001
     },
     {
       "keyword": "measurement",
-      "recent": 449,
-      "total": 515,
+      "recent": 450,
+      "total": 516,
       "burst_score": 1.45,
       "recent_share": 0.0361
     },
     {
-      "keyword": "agentic",
-      "recent": 281,
-      "total": 324,
-      "burst_score": 1.44,
-      "recent_share": 0.0226
-    },
-    {
-      "keyword": "avoidance",
-      "recent": 44,
-      "total": 51,
+      "keyword": "adoption behavior",
+      "recent": 25,
+      "total": 29,
       "burst_score": 1.43,
-      "recent_share": 0.0035
+      "recent_share": 0.002
     },
     {
-      "keyword": "micro-learning",
-      "recent": 6,
-      "total": 7,
-      "burst_score": 1.43,
-      "recent_share": 0.0005
+      "keyword": "instrument",
+      "recent": 688,
+      "total": 819,
+      "burst_score": 1.4,
+      "recent_share": 0.0551
     },
     {
-      "keyword": "transfer",
-      "recent": 380,
-      "total": 454,
-      "burst_score": 1.39,
-      "recent_share": 0.0306
+      "keyword": "validity",
+      "recent": 414,
+      "total": 493,
+      "burst_score": 1.4,
+      "recent_share": 0.0332
     },
     {
-      "keyword": "article 4",
-      "recent": 33,
-      "total": 40,
+      "keyword": "competence",
+      "recent": 1470,
+      "total": 1786,
       "burst_score": 1.37,
-      "recent_share": 0.0027
+      "recent_share": 0.1178
     },
     {
-      "keyword": "readiness",
-      "recent": 1057,
-      "total": 1307,
-      "burst_score": 1.35,
-      "recent_share": 0.085
+      "keyword": "dimensions",
+      "recent": 998,
+      "total": 1209,
+      "burst_score": 1.37,
+      "recent_share": 0.08
+    },
+    {
+      "keyword": "critical ai literacy",
+      "recent": 191,
+      "total": 231,
+      "burst_score": 1.37,
+      "recent_share": 0.0153
+    },
+    {
+      "keyword": "teacher ai literacy",
+      "recent": 36,
+      "total": 45,
+      "burst_score": 1.33,
+      "recent_share": 0.0029
+    },
+    {
+      "keyword": "professional education",
+      "recent": 42,
+      "total": 53,
+      "burst_score": 1.32,
+      "recent_share": 0.0034
     },
     {
       "keyword": "assessment",
-      "recent": 2435,
-      "total": 3083,
+      "recent": 2441,
+      "total": 3091,
       "burst_score": 1.31,
-      "recent_share": 0.1959
+      "recent_share": 0.1957
     },
     {
-      "keyword": "reliance",
-      "recent": 520,
-      "total": 667,
+      "keyword": "ethics",
+      "recent": 1005,
+      "total": 1272,
+      "burst_score": 1.31,
+      "recent_share": 0.0806
+    },
+    {
+      "keyword": "scale",
+      "recent": 1223,
+      "total": 1567,
       "burst_score": 1.3,
-      "recent_share": 0.0418
-    },
-    {
-      "keyword": "ai competence",
-      "recent": 117,
-      "total": 150,
-      "burst_score": 1.3,
-      "recent_share": 0.0094
-    },
-    {
-      "keyword": "evaluation",
-      "recent": 2079,
-      "total": 2689,
-      "burst_score": 1.29,
-      "recent_share": 0.1672
-    },
-    {
-      "keyword": "outcome",
-      "recent": 1623,
-      "total": 2100,
-      "burst_score": 1.29,
-      "recent_share": 0.1306
-    },
-    {
-      "keyword": "agent",
-      "recent": 855,
-      "total": 1102,
-      "burst_score": 1.29,
-      "recent_share": 0.0688
-    },
-    {
-      "keyword": "self-efficacy",
-      "recent": 529,
-      "total": 682,
-      "burst_score": 1.29,
-      "recent_share": 0.0426
+      "recent_share": 0.098
     }
   ],
   "source_breakdown": {
     "arxiv": 2730,
-    "doi": 16569,
-    "other": 1379
+    "doi": 16612,
+    "other": 1395
   },
   "venues": [
     {
       "name": "Zenodo (CERN European Organization for Nuclear Research)",
-      "papers": 1401
+      "papers": 1406
     },
     {
       "name": "SSRN Electronic Journal",
@@ -850,19 +852,19 @@
     },
     {
       "name": "Frontiers in Psychology",
-      "papers": 128
+      "papers": 129
     },
     {
       "name": "Lecture notes in computer science",
       "papers": 116
     },
     {
-      "name": "arXiv",
-      "papers": 111
+      "name": "Figshare",
+      "papers": 98
     },
     {
-      "name": "Figshare",
-      "papers": 97
+      "name": "arXiv (Cornell University)",
+      "papers": 95
     },
     {
       "name": "Sustainability",

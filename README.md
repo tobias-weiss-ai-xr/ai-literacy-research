@@ -32,8 +32,8 @@ feeding the ALaaS offer, the content site and the learning platform.
 | **AI-Literacy Disciplines** | 20 |
 | **Time Span** | 1984-2026 |
 | **Research Aspects** | 8 |
-| **Taxonomy Cells** | 200 |
-| **Saturation** | 94.0% (188/200 cells) |
+| **Taxonomy Cells** | 160 |
+| **Saturation** | 117.5% (188/160 cells) |
 
 ### Top Evidence Areas
 
@@ -88,12 +88,12 @@ feeding the ALaaS offer, the content site and the learning platform.
 
 ## 🚀 Emerging Themes (Last 12 Months)
 
-1. **ai literacy pedagogy** — 8 papers
-2. **ai literacy construct** — 2 papers
-3. **k12 education** — 1 papers
-4. **measurement** — 449 papers
-5. **adoption behavior** — 24 papers
-6. **instrument** — 682 papers
+1. **continuum** — 46 papers
+2. **measurement** — 449 papers
+3. **agentic** — 281 papers
+4. **avoidance** — 44 papers
+5. **micro-learning** — 6 papers
+6. **transfer** — 380 papers
 
 ## 📈 Category Momentum (Last 12 Months)
 
@@ -101,12 +101,12 @@ Ranked by output density × year-over-year growth — the strongest leading indi
 
 | Category | Total | Last 12m | Growth | 12-m share |
 |----------|------:|---------:|-------:|-----------:|
-| Assessment | 1229 | 908 | +305.4% | 74% |
-| Ai Literacy Construct | 2022 | 1386 | +229.2% | 68% |
-| Ai Literacy Pedagogy | 1805 | 1148 | +177.3% | 64% |
-| Compliance | 1568 | 1056 | +172.2% | 67% |
-| Program Evaluation | 1230 | 741 | +178.6% | 60% |
-| Org Implementation | 1075 | 720 | +169.7% | 67% |
+| Assessment & Measurement | 1229 | 908 | +305.4% | 74% |
+| AI Literacy Constructs & Models | 2022 | 1386 | +229.2% | 68% |
+| AI Literacy Pedagogy | 1805 | 1148 | +177.3% | 64% |
+| Compliance & AI Act | 1568 | 1056 | +172.2% | 67% |
+| Program Evaluation & Outcomes | 1230 | 741 | +178.6% | 60% |
+| Org Implementation & Change | 1075 | 720 | +169.7% | 67% |
 
 ---
 

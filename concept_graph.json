@@ -4,61 +4,61 @@
       "id": 0,
       "term": "framework",
       "kind": "curated",
-      "df": 4730
+      "df": 4746
     },
     {
       "id": 1,
       "term": "Ai Literacy Construct",
       "kind": "taxonomy",
-      "df": 2022
+      "df": 2025
     },
     {
       "id": 2,
       "term": "Ai Literacy Pedagogy",
       "kind": "taxonomy",
-      "df": 1805
+      "df": 1811
     },
     {
       "id": 3,
       "term": "Compliance",
       "kind": "taxonomy",
-      "df": 1568
+      "df": 1571
     },
     {
       "id": 4,
       "term": "qualitative",
       "kind": "curated",
-      "df": 1530
+      "df": 1539
     },
     {
       "id": 5,
       "term": "survey",
       "kind": "curated",
-      "df": 1484
+      "df": 1495
     },
     {
       "id": 6,
       "term": "Attitudes Trust",
       "kind": "taxonomy",
-      "df": 1433
+      "df": 1439
     },
     {
       "id": 7,
-      "term": "Generative Ai Skills",
+      "term": "Program Evaluation",
       "kind": "taxonomy",
-      "df": 1233
+      "df": 1238
     },
     {
       "id": 8,
-      "term": "Program Evaluation",
+      "term": "Generative Ai Skills",
       "kind": "taxonomy",
-      "df": 1230
+      "df": 1234
     },
     {
       "id": 9,
       "term": "Assessment",
       "kind": "taxonomy",
-      "df": 1229
+      "df": 1231
     },
     {
       "id": 10,
@@ -70,79 +70,79 @@
       "id": 11,
       "term": "quantitative",
       "kind": "curated",
-      "df": 1150
+      "df": 1162
     },
     {
       "id": 12,
       "term": "Workforce Upskilling",
       "kind": "taxonomy",
-      "df": 1137
+      "df": 1142
     },
     {
       "id": 13,
       "term": "Org Implementation",
       "kind": "taxonomy",
-      "df": 1075
+      "df": 1076
     },
     {
       "id": 14,
       "term": "Teacher Ai Literacy",
       "kind": "taxonomy",
-      "df": 925
+      "df": 931
     },
     {
       "id": 15,
       "term": "systematic review",
       "kind": "curated",
-      "df": 919
+      "df": 920
     },
     {
       "id": 16,
       "term": "literature review",
       "kind": "curated",
-      "df": 900
+      "df": 904
     },
     {
       "id": 17,
       "term": "Adoption Behavior",
       "kind": "taxonomy",
-      "df": 811
+      "df": 813
     },
     {
       "id": 18,
       "term": "Higher Education",
       "kind": "taxonomy",
-      "df": 757
+      "df": 758
     },
     {
       "id": 19,
       "term": "Professional Education",
       "kind": "taxonomy",
-      "df": 727
+      "df": 728
     },
     {
       "id": 20,
       "term": "Critical Ai Literacy",
       "kind": "taxonomy",
-      "df": 682
+      "df": 684
     },
     {
       "id": 21,
       "term": "Roi Measurement",
       "kind": "taxonomy",
-      "df": 608
+      "df": 610
     },
     {
       "id": 22,
       "term": "Lifelong Learning",
       "kind": "taxonomy",
-      "df": 603
+      "df": 608
     },
     {
       "id": 23,
       "term": "Sme Training",
       "kind": "taxonomy",
-      "df": 597
+      "df": 600
     },
     {
       "id": 24,
@@ -154,19 +154,19 @@
       "id": 25,
       "term": "case study",
       "kind": "curated",
-      "df": 551
+      "df": 554
     },
     {
       "id": 26,
       "term": "dataset",
       "kind": "curated",
-      "df": 450
+      "df": 451
     },
     {
       "id": 27,
       "term": "K12 Education",
       "kind": "taxonomy",
-      "df": 445
+      "df": 447
     },
     {
       "id": 28,
@@ -184,13 +184,13 @@
       "id": 30,
       "term": "experiment",
       "kind": "curated",
-      "df": 213
+      "df": 214
     },
     {
       "id": 31,
       "term": "interview",
       "kind": "curated",
-      "df": 179
+      "df": 181
     },
     {
       "id": 32,
@@ -257,17 +257,17 @@
     {
       "source": 0,
       "target": 1,
-      "weight": 1000
+      "weight": 1001
     },
     {
       "source": 0,
       "target": 16,
-      "weight": 380
+      "weight": 383
     },
     {
       "source": 1,
       "target": 16,
-      "weight": 236
+      "weight": 237
     },
     {
       "source": 0,
@@ -277,22 +277,22 @@
     {
       "source": 1,
       "target": 15,
-      "weight": 246
+      "weight": 247
     },
     {
       "source": 0,
       "target": 4,
-      "weight": 511
+      "weight": 516
     },
     {
       "source": 1,
       "target": 4,
-      "weight": 149
+      "weight": 151
     },
     {
       "source": 0,
       "target": 5,
-      "weight": 393
+      "weight": 394
     },
     {
       "source": 1,
@@ -312,7 +312,7 @@
     {
       "source": 4,
       "target": 5,
-      "weight": 181
+      "weight": 182
     },
     {
       "source": 0,
@@ -327,7 +327,7 @@
     {
       "source": 0,
       "target": 25,
-      "weight": 155
+      "weight": 157
     },
     {
       "source": 0,
@@ -352,7 +352,7 @@
     {
       "source": 4,
       "target": 15,
-      "weight": 88
+      "weight": 89
     },
     {
       "source": 0,
@@ -366,36 +366,36 @@
     },
     {
       "source": 0,
-      "target": 8,
-      "weight": 171
+      "target": 7,
+      "weight": 172
     },
     {
       "source": 0,
       "target": 11,
-      "weight": 350
+      "weight": 351
     },
     {
       "source": 4,
-      "target": 8,
+      "target": 7,
       "weight": 110
     },
     {
       "source": 4,
       "target": 11,
-      "weight": 414
+      "weight": 416
     },
     {
       "source": 4,
       "target": 25,
-      "weight": 151
+      "weight": 152
     },
     {
-      "source": 8,
+      "source": 7,
       "target": 11,
-      "weight": 87
+      "weight": 89
     },
     {
-      "source": 8,
+      "source": 7,
       "target": 25,
       "weight": 33
     },
@@ -406,13 +406,13 @@
     },
     {
       "source": 5,
-      "target": 8,
-      "weight": 94
+      "target": 7,
+      "weight": 95
     },
     {
       "source": 0,
       "target": 21,
-      "weight": 90
+      "weight": 91
     },
     {
       "source": 0,
@@ -436,7 +436,7 @@
     },
     {
       "source": 0,
-      "target": 7,
+      "target": 8,
       "weight": 291
     },
     {
@@ -447,7 +447,7 @@
     {
       "source": 5,
       "target": 11,
-      "weight": 379
+      "weight": 382
     },
     {
       "source": 0,
@@ -467,7 +467,7 @@
     {
       "source": 4,
       "target": 18,
-      "weight": 62
+      "weight": 63
     },
     {
       "source": 11,
@@ -477,7 +477,7 @@
     {
       "source": 0,
       "target": 22,
-      "weight": 88
+      "weight": 91
     },
     {
       "source": 0,
@@ -487,7 +487,7 @@
     {
       "source": 4,
       "target": 22,
-      "weight": 23
+      "weight": 25
     },
     {
       "source": 4,
@@ -512,12 +512,12 @@
     {
       "source": 0,
       "target": 6,
-      "weight": 283
+      "weight": 284
     },
     {
       "source": 5,
       "target": 6,
-      "weight": 253
+      "weight": 255
     },
     {
       "source": 0,
@@ -532,12 +532,12 @@
     {
       "source": 4,
       "target": 31,
-      "weight": 84
+      "weight": 85
     },
     {
       "source": 0,
       "target": 2,
-      "weight": 370
+      "weight": 373
     },
     {
       "source": 4,
@@ -547,12 +547,12 @@
     {
       "source": 2,
       "target": 11,
-      "weight": 107
+      "weight": 108
     },
     {
       "source": 2,
       "target": 4,
-      "weight": 216
+      "weight": 217
     },
     {
       "source": 10,
@@ -592,10 +592,10 @@
     {
       "source": 4,
       "target": 16,
-      "weight": 120
+      "weight": 121
     },
     {
-      "source": 8,
+      "source": 7,
       "target": 16,
       "weight": 33
     },
@@ -607,12 +607,12 @@
     {
       "source": 0,
       "target": 12,
-      "weight": 233
+      "weight": 236
     },
     {
       "source": 2,
       "target": 26,
-      "weight": 33
+      "weight": 34
     },
     {
       "source": 12,
@@ -652,12 +652,12 @@
     {
       "source": 0,
       "target": 23,
-      "weight": 99
+      "weight": 101
     },
     {
       "source": 2,
       "target": 25,
-      "weight": 60
+      "weight": 62
     },
     {
       "source": 10,
@@ -682,12 +682,12 @@
     {
       "source": 6,
       "target": 11,
-      "weight": 190
+      "weight": 194
     },
     {
       "source": 4,
       "target": 6,
-      "weight": 119
+      "weight": 120
     },
     {
       "source": 0,
@@ -730,7 +730,7 @@
       "weight": 21
     },
     {
-      "source": 7,
+      "source": 8,
       "target": 28,
       "weight": 83
     },
@@ -747,7 +747,7 @@
     {
       "source": 5,
       "target": 20,
-      "weight": 40
+      "weight": 41
     },
     {
       "source": 2,
@@ -847,7 +847,7 @@
     {
       "source": 5,
       "target": 12,
-      "weight": 65
+      "weight": 66
     },
     {
       "source": 12,
@@ -857,15 +857,15 @@
     {
       "source": 12,
       "target": 16,
-      "weight": 67
+      "weight": 70
     },
     {
-      "source": 7,
+      "source": 8,
       "target": 29,
       "weight": 47
     },
     {
-      "source": 7,
+      "source": 8,
       "target": 25,
       "weight": 51
     },
@@ -877,7 +877,7 @@
     {
       "source": 0,
       "target": 27,
-      "weight": 58
+      "weight": 59
     },
     {
       "source": 5,
@@ -897,7 +897,7 @@
     {
       "source": 4,
       "target": 14,
-      "weight": 108
+      "weight": 109
     },
     {
       "source": 0,
@@ -952,7 +952,7 @@
     {
       "source": 11,
       "target": 20,
-      "weight": 35
+      "weight": 36
     },
     {
       "source": 0,
@@ -1032,7 +1032,7 @@
     {
       "source": 5,
       "target": 13,
-      "weight": 107
+      "weight": 108
     },
     {
       "source": 23,
@@ -1065,7 +1065,7 @@
       "weight": 28
     },
     {
-      "source": 7,
+      "source": 8,
       "target": 16,
       "weight": 29
     },
@@ -1075,12 +1075,12 @@
       "weight": 10
     },
     {
-      "source": 7,
+      "source": 8,
       "target": 35,
       "weight": 4
     },
     {
-      "source": 7,
+      "source": 8,
       "target": 37,
       "weight": 2
     },
@@ -1092,7 +1092,7 @@
     {
       "source": 3,
       "target": 11,
-      "weight": 44
+      "weight": 45
     },
     {
       "source": 3,
@@ -1121,7 +1121,7 @@
     },
     {
       "source": 4,
-      "target": 7,
+      "target": 8,
       "weight": 79
     },
     {
@@ -1130,7 +1130,7 @@
       "weight": 20
     },
     {
-      "source": 8,
+      "source": 7,
       "target": 29,
       "weight": 11
     },
@@ -1162,12 +1162,12 @@
     {
       "source": 5,
       "target": 14,
-      "weight": 78
+      "weight": 79
     },
     {
       "source": 11,
       "target": 14,
-      "weight": 54
+      "weight": 56
     },
     {
       "source": 3,
@@ -1177,12 +1177,12 @@
     {
       "source": 5,
       "target": 17,
-      "weight": 60
+      "weight": 62
     },
     {
       "source": 14,
       "target": 31,
-      "weight": 13
+      "weight": 14
     },
     {
       "source": 14,
@@ -1205,7 +1205,7 @@
       "weight": 5
     },
     {
-      "source": 7,
+      "source": 8,
       "target": 11,
       "weight": 53
     },
@@ -1251,7 +1251,7 @@
     },
     {
       "source": 5,
-      "target": 7,
+      "target": 8,
       "weight": 59
     },
     {
@@ -1267,20 +1267,20 @@
     {
       "source": 5,
       "target": 31,
-      "weight": 30
-    },
-    {
-      "source": 7,
-      "target": 26,
-      "weight": 65
+      "weight": 31
     },
     {
       "source": 8,
       "target": 26,
-      "weight": 27
+      "weight": 65
     },
     {
       "source": 7,
+      "target": 26,
+      "weight": 27
+    },
+    {
+      "source": 8,
       "target": 30,
       "weight": 29
     },
@@ -1307,7 +1307,7 @@
     {
       "source": 11,
       "target": 31,
-      "weight": 32
+      "weight": 33
     },
     {
       "source": 13,
@@ -1357,7 +1357,7 @@
     {
       "source": 9,
       "target": 11,
-      "weight": 73
+      "weight": 74
     },
     {
       "source": 6,
@@ -1535,7 +1535,7 @@
       "weight": 2
     },
     {
-      "source": 8,
+      "source": 7,
       "target": 15,
       "weight": 53
     },
@@ -1545,7 +1545,7 @@
       "weight": 26
     },
     {
-      "source": 8,
+      "source": 7,
       "target": 31,
       "weight": 17
     },
@@ -1555,12 +1555,12 @@
       "weight": 9
     },
     {
-      "source": 8,
+      "source": 7,
       "target": 28,
       "weight": 16
     },
     {
-      "source": 8,
+      "source": 7,
       "target": 34,
       "weight": 5
     },
@@ -1572,7 +1572,7 @@
     {
       "source": 5,
       "target": 21,
-      "weight": 23
+      "weight": 24
     },
     {
       "source": 21,
@@ -1657,7 +1657,7 @@
     {
       "source": 25,
       "target": 31,
-      "weight": 12
+      "weight": 13
     },
     {
       "source": 16,
@@ -1680,7 +1680,7 @@
       "weight": 3
     },
     {
-      "source": 7,
+      "source": 8,
       "target": 15,
       "weight": 33
     },
@@ -1697,7 +1697,7 @@
     {
       "source": 4,
       "target": 27,
-      "weight": 17
+      "weight": 18
     },
     {
       "source": 25,
@@ -1855,9 +1855,9 @@
       "weight": 3
     },
     {
-      "source": 8,
+      "source": 7,
       "target": 30,
-      "weight": 14
+      "weight": 15
     },
     {
       "source": 15,
@@ -1945,14 +1945,19 @@
       "weight": 5
     },
     {
-      "source": 8,
+      "source": 7,
       "target": 32,
       "weight": 16
     },
     {
-      "source": 8,
+      "source": 7,
       "target": 35,
       "weight": 11
+    },
+    {
+      "source": 5,
+      "target": 22,
+      "weight": 28
     },
     {
       "source": 22,
@@ -1987,7 +1992,7 @@
     {
       "source": 23,
       "target": 31,
-      "weight": 5
+      "weight": 6
     },
     {
       "source": 23,
@@ -2055,7 +2060,7 @@
       "weight": 7
     },
     {
-      "source": 7,
+      "source": 8,
       "target": 34,
       "weight": 9
     },
@@ -2085,7 +2090,7 @@
       "weight": 24
     },
     {
-      "source": 7,
+      "source": 8,
       "target": 36,
       "weight": 4
     },
@@ -2133,11 +2138,6 @@
       "source": 22,
       "target": 35,
       "weight": 2
-    },
-    {
-      "source": 5,
-      "target": 22,
-      "weight": 27
     },
     {
       "source": 6,
@@ -2250,7 +2250,7 @@
       "weight": 6
     },
     {
-      "source": 7,
+      "source": 8,
       "target": 33,
       "weight": 2
     },
@@ -2265,7 +2265,7 @@
       "weight": 3
     },
     {
-      "source": 7,
+      "source": 8,
       "target": 31,
       "weight": 7
     },
@@ -2310,17 +2310,17 @@
       "weight": 2
     },
     {
-      "source": 8,
+      "source": 7,
       "target": 36,
       "weight": 2
     },
     {
       "source": 23,
       "target": 25,
-      "weight": 17
+      "weight": 18
     },
     {
-      "source": 7,
+      "source": 8,
       "target": 32,
       "weight": 9
     },
@@ -2418,6 +2418,6 @@
   "stats": {
     "concepts": 42,
     "edges": 432,
-    "papers": 20678
+    "papers": 20737
   }
 }

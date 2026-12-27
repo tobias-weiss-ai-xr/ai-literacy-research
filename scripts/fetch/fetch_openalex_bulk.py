@@ -37,6 +37,24 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 import research_config
 
+def _budget_exhausted(resp):
+    """True if a 429 indicates the rate-limit budget is spent (reset far away)."""
+    if getattr(resp, "status_code", None) != 429:
+        return False
+    try:
+        remaining = int(resp.headers.get("x-ratelimit-remaining", "1"))
+    except (TypeError, ValueError):
+        remaining = 1
+    if remaining <= 0:
+        return True
+    try:
+        ra = int(resp.headers.get("retry-after", "0"))
+    except (TypeError, ValueError):
+        ra = 0
+    # Reset > 60s away ⇒ the onetime budget is spent for this window.
+    return ra >= 60
+
+
 class RateLimitExhausted(Exception):
     """OpenAlex kept returning 429 after retries; abort the run."""
 
@@ -258,6 +276,9 @@ def fetch_category(terms, months, per_category, sleep, subcat_keywords=None, mai
                 for attempt in range(4):
                     resp = session.get(OPENALEX_API, params=params, timeout=30)
                     if resp.status_code == 429:
+                        if _budget_exhausted(resp):
+                            raise RateLimitExhausted(
+                                f"OpenAlex budget exhausted (reset in {resp.headers.get('retry-after','?')}s)")
                         rate_limited = True
                         wait = min(int(resp.headers.get('Retry-After', 5 * (attempt + 1))), 30)
                         print(f"    rate-limited (429), waiting {wait}s...", flush=True)
@@ -332,6 +353,9 @@ def fetch_category(terms, months, per_category, sleep, subcat_keywords=None, mai
             try:
                 resp = session.get(OPENALEX_API, params=params, timeout=30)
                 if resp.status_code == 429:
+                    if _budget_exhausted(resp):
+                        raise RateLimitExhausted(
+                            f"OpenAlex budget exhausted (reset in {resp.headers.get('retry-after','?')}s)")
                     rate_limited = True
                     wait = min(int(resp.headers.get('Retry-After', 5 * (attempt + 1))), 30)
                     print(f"    rate-limited (429), waiting {wait}s...", flush=True)
@@ -340,6 +364,8 @@ def fetch_category(terms, months, per_category, sleep, subcat_keywords=None, mai
                 resp.raise_for_status()
                 data = resp.json()
                 break
+            except RateLimitExhausted:
+                raise
             except Exception as e:
                 print(f"  WARNING: {e}", flush=True)
                 break

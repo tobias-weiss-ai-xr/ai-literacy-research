@@ -37,6 +37,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 import research_config
 
+class RateLimitExhausted(Exception):
+    """OpenAlex kept returning 429 after retries; abort the run."""
+
+
 OPENALEX_API = "https://api.openalex.org/works"
 
 ARXIV_ID_PATTERN = re.compile(r"(\d{4}\.\d{4,5})(v\d+)?")
@@ -249,12 +253,24 @@ def fetch_category(terms, months, per_category, sleep, subcat_keywords=None, mai
                     "mailto": mailto or "research@tobias-weiss-ai-xr.de",
                     "cursor": cursor,
                 }
-                resp = session.get(OPENALEX_API, params=params, timeout=30)
-                if resp.status_code == 429:
-                    wait = min(int(resp.headers.get('Retry-After', 5)), 30)
-                    time.sleep(wait)
-                    continue
-                data = resp.json()
+                data = None
+                rate_limited = False
+                for attempt in range(4):
+                    resp = session.get(OPENALEX_API, params=params, timeout=30)
+                    if resp.status_code == 429:
+                        rate_limited = True
+                        wait = min(int(resp.headers.get('Retry-After', 5 * (attempt + 1))), 30)
+                        print(f"    rate-limited (429), waiting {wait}s...", flush=True)
+                        time.sleep(wait)
+                        continue
+                    resp.raise_for_status()
+                    data = resp.json()
+                    break
+                if data is None:
+                    if rate_limited:
+                        raise RateLimitExhausted(
+                            "OpenAlex persistently rate-limited after 4 attempts; aborting fetch. Run again after reset.")
+                    break
                 results = data.get("results", [])
                 cursor = data.get("meta", {}).get("next_cursor")
                 for work in results:
@@ -311,10 +327,12 @@ def fetch_category(terms, months, per_category, sleep, subcat_keywords=None, mai
             "cursor": cursor,
         }
         data = None
+        rate_limited = False
         for attempt in range(4):
             try:
                 resp = session.get(OPENALEX_API, params=params, timeout=30)
                 if resp.status_code == 429:
+                    rate_limited = True
                     wait = min(int(resp.headers.get('Retry-After', 5 * (attempt + 1))), 30)
                     print(f"    rate-limited (429), waiting {wait}s...", flush=True)
                     time.sleep(wait)
@@ -326,6 +344,9 @@ def fetch_category(terms, months, per_category, sleep, subcat_keywords=None, mai
                 print(f"  WARNING: {e}", flush=True)
                 break
         if not data:
+            if rate_limited:
+                raise RateLimitExhausted(
+                    "OpenAlex persistently rate-limited after 4 attempts; aborting fetch. Run again after reset.")
             break
         results = data.get("results", [])
         cursor = data.get("meta", {}).get("next_cursor")
@@ -426,7 +447,11 @@ def main():
     months = max(args.months, 36) if args.full_history else args.months
     for cat, terms in terms_list:
         print(f"\n=== [{cat}] {terms} ===", flush=True)
-        entries = fetch_category(terms, months, args.per_category, args.sleep, subcat_keywords, mailto)
+        try:
+            entries = fetch_category(terms, months, args.per_category, args.sleep, subcat_keywords, mailto)
+        except RateLimitExhausted as e:
+            print(f"\n⚠ {e} — aborting OpenAlex fetch. Run again after reset.", flush=True)
+            break
         new = []
         for e in entries:
             m = ARXIV_ID_PATTERN.search(e["url"])

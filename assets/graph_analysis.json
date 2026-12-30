@@ -3,82 +3,82 @@
   {
    "id": "adoption-behavior",
    "name": "Adoption Behavior",
-   "count": 813,
+   "count": 824,
    "trajectory": {
     "2019": 1,
     "2022": 9,
-    "2023": 20,
-    "2024": 78,
-    "2025": 243,
-    "2026": 462
+    "2023": 21,
+    "2024": 79,
+    "2025": 246,
+    "2026": 468
    },
    "momentum": {
     "id": "adoption-behavior",
     "name": "Adoption Behavior",
-    "total": 813,
-    "recent": 499,
-    "prior": 215,
-    "growth_pct": 132.1,
-    "recent_share": 0.614,
-    "papers_per_month": 41.6,
-    "score": 193.5
+    "total": 824,
+    "recent": 505,
+    "prior": 218,
+    "growth_pct": 131.7,
+    "recent_share": 0.613,
+    "papers_per_month": 42.1,
+    "score": 193.0
    }
   },
   {
    "id": "ai-literacy-construct",
    "name": "Ai Literacy Construct",
-   "count": 2023,
+   "count": 2156,
    "trajectory": {
     "2019": 2,
     "2021": 4,
     "2022": 7,
     "2023": 34,
     "2024": 192,
-    "2025": 440,
-    "2026": 1344
+    "2025": 443,
+    "2026": 1473
    },
    "momentum": {
     "id": "ai-literacy-construct",
     "name": "Ai Literacy Construct",
-    "total": 2023,
-    "recent": 1387,
-    "prior": 421,
-    "growth_pct": 229.5,
-    "recent_share": 0.686,
-    "papers_per_month": 115.6,
-    "score": 298.1
+    "total": 2156,
+    "recent": 1518,
+    "prior": 422,
+    "growth_pct": 259.7,
+    "recent_share": 0.704,
+    "papers_per_month": 126.5,
+    "score": 330.1
    }
   },
   {
    "id": "ai-literacy-pedagogy",
    "name": "Ai Literacy Pedagogy",
-   "count": 1809,
+   "count": 1891,
    "trajectory": {
     "2010": 1,
     "2018": 1,
     "2021": 1,
     "2022": 19,
     "2023": 42,
-    "2024": 207,
-    "2025": 438,
-    "2026": 1100
+    "2024": 208,
+    "2025": 446,
+    "2026": 1172
    },
    "momentum": {
     "id": "ai-literacy-pedagogy",
     "name": "Ai Literacy Pedagogy",
-    "total": 1809,
-    "recent": 1151,
-    "prior": 415,
-    "growth_pct": 177.3,
-    "recent_share": 0.636,
-    "papers_per_month": 95.9,
-    "score": 240.9
+    "total": 1891,
+    "recent": 1224,
+    "prior": 422,
+    "growth_pct": 190.0,
+    "recent_share": 0.647,
+    "papers_per_month": 102.0,
+    "score": 254.7
    }
   },
   {
    "id": "assessment",
    "name": "Assessment",
-   "count": 1231,
+   "count": 1275,
    "trajectory": {
     "2013": 2,
     "2015": 1,
@@ -86,190 +86,192 @@
     "2021": 1,
     "2022": 5,
     "2023": 12,
-    "2024": 92,
+    "2024": 94,
     "2025": 228,
-    "2026": 888
+    "2026": 930
    },
    "momentum": {
     "id": "assessment",
     "name": "Assessment",
-    "total": 1231,
-    "recent": 910,
+    "total": 1275,
+    "recent": 952,
     "prior": 224,
-    "growth_pct": 306.2,
-    "recent_share": 0.739,
-    "papers_per_month": 75.8,
-    "score": 380.1
+    "growth_pct": 325.0,
+    "recent_share": 0.747,
+    "papers_per_month": 79.3,
+    "score": 399.7
    }
   },
   {
    "id": "attitudes-trust",
    "name": "Attitudes Trust",
-   "count": 1437,
+   "count": 1463,
    "trajectory": {
     "2022": 25,
     "2023": 34,
-    "2024": 152,
-    "2025": 372,
-    "2026": 854
+    "2024": 153,
+    "2025": 377,
+    "2026": 872
    },
    "momentum": {
     "id": "attitudes-trust",
     "name": "Attitudes Trust",
-    "total": 1437,
-    "recent": 894,
-    "prior": 359,
-    "growth_pct": 149.0,
-    "recent_share": 0.622,
-    "papers_per_month": 74.5,
-    "score": 211.2
+    "total": 1463,
+    "recent": 913,
+    "prior": 364,
+    "growth_pct": 150.8,
+    "recent_share": 0.624,
+    "papers_per_month": 76.1,
+    "score": 213.2
    }
   },
   {
    "id": "compliance",
    "name": "Compliance",
-   "count": 1571,
+   "count": 1698,
    "trajectory": {
     "2013": 1,
+    "2018": 1,
     "2022": 6,
     "2023": 6,
-    "2024": 141,
-    "2025": 424,
-    "2026": 993
+    "2024": 154,
+    "2025": 443,
+    "2026": 1084
    },
    "momentum": {
     "id": "compliance",
     "name": "Compliance",
-    "total": 1571,
-    "recent": 1059,
-    "prior": 388,
-    "growth_pct": 172.9,
-    "recent_share": 0.674,
-    "papers_per_month": 88.2,
-    "score": 240.3
+    "total": 1698,
+    "recent": 1151,
+    "prior": 409,
+    "growth_pct": 181.4,
+    "recent_share": 0.678,
+    "papers_per_month": 95.9,
+    "score": 249.2
    }
   },
   {
    "id": "critical-ai-literacy",
    "name": "Critical Ai Literacy",
-   "count": 684,
+   "count": 711,
    "trajectory": {
     "2022": 4,
     "2023": 13,
     "2024": 73,
-    "2025": 223,
-    "2026": 371
+    "2025": 228,
+    "2026": 393
    },
    "momentum": {
     "id": "critical-ai-literacy",
     "name": "Critical Ai Literacy",
-    "total": 684,
-    "recent": 387,
-    "prior": 225,
-    "growth_pct": 72.0,
-    "recent_share": 0.566,
-    "papers_per_month": 32.2,
-    "score": 128.6
+    "total": 711,
+    "recent": 410,
+    "prior": 229,
+    "growth_pct": 79.0,
+    "recent_share": 0.577,
+    "papers_per_month": 34.2,
+    "score": 136.7
    }
   },
   {
    "id": "generative-ai-skills",
    "name": "Generative Ai Skills",
-   "count": 1233,
+   "count": 1242,
    "trajectory": {
     "2022": 3,
     "2023": 52,
-    "2024": 153,
-    "2025": 301,
-    "2026": 724
+    "2024": 155,
+    "2025": 303,
+    "2026": 729
    },
    "momentum": {
     "id": "generative-ai-skills",
     "name": "Generative Ai Skills",
-    "total": 1233,
-    "recent": 752,
-    "prior": 293,
-    "growth_pct": 156.7,
+    "total": 1242,
+    "recent": 758,
+    "prior": 294,
+    "growth_pct": 157.8,
     "recent_share": 0.61,
-    "papers_per_month": 62.7,
-    "score": 217.7
+    "papers_per_month": 63.2,
+    "score": 218.8
    }
   },
   {
    "id": "higher-education",
    "name": "Higher Education",
-   "count": 758,
+   "count": 790,
    "trajectory": {
     "2022": 2,
     "2023": 7,
-    "2024": 76,
-    "2025": 244,
-    "2026": 429
+    "2024": 78,
+    "2025": 247,
+    "2026": 456
    },
    "momentum": {
     "id": "higher-education",
     "name": "Higher Education",
-    "total": 758,
-    "recent": 455,
-    "prior": 234,
-    "growth_pct": 94.4,
-    "recent_share": 0.6,
-    "papers_per_month": 37.9,
-    "score": 154.4
+    "total": 790,
+    "recent": 483,
+    "prior": 237,
+    "growth_pct": 103.8,
+    "recent_share": 0.611,
+    "papers_per_month": 40.2,
+    "score": 164.9
    }
   },
   {
    "id": "k12-education",
    "name": "K12 Education",
-   "count": 447,
+   "count": 494,
    "trajectory": {
+    "2007": 1,
     "2021": 1,
     "2022": 8,
     "2023": 21,
-    "2024": 109,
-    "2025": 171,
-    "2026": 137
+    "2024": 110,
+    "2025": 176,
+    "2026": 177
    },
    "momentum": {
     "id": "k12-education",
     "name": "K12 Education",
-    "total": 447,
-    "recent": 155,
-    "prior": 175,
-    "growth_pct": -11.4,
-    "recent_share": 0.347,
-    "papers_per_month": 12.9,
-    "score": 23.3
+    "total": 494,
+    "recent": 195,
+    "prior": 180,
+    "growth_pct": 8.3,
+    "recent_share": 0.395,
+    "papers_per_month": 16.2,
+    "score": 47.8
    }
   },
   {
    "id": "learning-design",
    "name": "Learning Design",
-   "count": 1211,
+   "count": 1319,
    "trajectory": {
     "2021": 4,
     "2022": 19,
     "2023": 33,
     "2024": 167,
-    "2025": 316,
-    "2026": 672
+    "2025": 319,
+    "2026": 777
    },
    "momentum": {
     "id": "learning-design",
     "name": "Learning Design",
-    "total": 1211,
-    "recent": 711,
-    "prior": 308,
-    "growth_pct": 130.8,
-    "recent_share": 0.587,
-    "papers_per_month": 59.2,
-    "score": 189.5
+    "total": 1319,
+    "recent": 816,
+    "prior": 311,
+    "growth_pct": 162.4,
+    "recent_share": 0.619,
+    "papers_per_month": 68.0,
+    "score": 224.3
    }
   },
   {
    "id": "lifelong-learning",
    "name": "Lifelong Learning",
-   "count": 608,
+   "count": 624,
    "trajectory": {
     "2011": 1,
     "2015": 1,
@@ -278,74 +280,74 @@
     "2022": 9,
     "2023": 21,
     "2024": 82,
-    "2025": 232,
-    "2026": 259
+    "2025": 237,
+    "2026": 270
    },
    "momentum": {
     "id": "lifelong-learning",
     "name": "Lifelong Learning",
-    "total": 608,
-    "recent": 283,
-    "prior": 223,
-    "growth_pct": 26.9,
-    "recent_share": 0.465,
-    "papers_per_month": 23.6,
-    "score": 73.4
+    "total": 624,
+    "recent": 294,
+    "prior": 228,
+    "growth_pct": 28.9,
+    "recent_share": 0.471,
+    "papers_per_month": 24.5,
+    "score": 76.0
    }
   },
   {
    "id": "org-implementation",
    "name": "Org Implementation",
-   "count": 1076,
+   "count": 1153,
    "trajectory": {
     "2021": 1,
-    "2022": 3,
+    "2022": 4,
     "2023": 14,
-    "2024": 85,
-    "2025": 288,
-    "2026": 685
+    "2024": 89,
+    "2025": 298,
+    "2026": 745
    },
    "momentum": {
     "id": "org-implementation",
     "name": "Org Implementation",
-    "total": 1076,
-    "recent": 721,
-    "prior": 267,
-    "growth_pct": 170.0,
-    "recent_share": 0.67,
-    "papers_per_month": 60.1,
-    "score": 237.0
+    "total": 1153,
+    "recent": 782,
+    "prior": 276,
+    "growth_pct": 183.3,
+    "recent_share": 0.678,
+    "papers_per_month": 65.2,
+    "score": 251.1
    }
   },
   {
    "id": "professional-education",
    "name": "Professional Education",
-   "count": 728,
+   "count": 796,
    "trajectory": {
     "2016": 1,
     "2018": 5,
     "2022": 11,
     "2023": 35,
-    "2024": 154,
-    "2025": 204,
-    "2026": 318
+    "2024": 155,
+    "2025": 210,
+    "2026": 379
    },
    "momentum": {
     "id": "professional-education",
     "name": "Professional Education",
-    "total": 728,
-    "recent": 331,
-    "prior": 215,
-    "growth_pct": 54.0,
-    "recent_share": 0.455,
-    "papers_per_month": 27.6,
-    "score": 99.5
+    "total": 796,
+    "recent": 392,
+    "prior": 221,
+    "growth_pct": 77.4,
+    "recent_share": 0.492,
+    "papers_per_month": 32.7,
+    "score": 126.6
    }
   },
   {
    "id": "program-evaluation",
    "name": "Program Evaluation",
-   "count": 1236,
+   "count": 1289,
    "trajectory": {
     "1984": 1,
     "1991": 1,
@@ -359,102 +361,102 @@
     "2019": 1,
     "2021": 4,
     "2022": 25,
-    "2023": 38,
-    "2024": 169,
-    "2025": 259,
-    "2026": 730
+    "2023": 39,
+    "2024": 183,
+    "2025": 277,
+    "2026": 748
    },
    "momentum": {
     "id": "program-evaluation",
     "name": "Program Evaluation",
-    "total": 1236,
-    "recent": 745,
-    "prior": 268,
-    "growth_pct": 178.0,
-    "recent_share": 0.603,
-    "papers_per_month": 62.1,
-    "score": 238.3
+    "total": 1289,
+    "recent": 764,
+    "prior": 288,
+    "growth_pct": 165.3,
+    "recent_share": 0.593,
+    "papers_per_month": 63.7,
+    "score": 224.6
    }
   },
   {
    "id": "roi-measurement",
    "name": "Roi Measurement",
-   "count": 609,
+   "count": 622,
    "trajectory": {
     "2003": 2,
-    "2012": 3,
+    "2012": 4,
     "2022": 3,
     "2023": 12,
-    "2024": 102,
-    "2025": 260,
-    "2026": 227
+    "2024": 104,
+    "2025": 264,
+    "2026": 233
    },
    "momentum": {
     "id": "roi-measurement",
     "name": "Roi Measurement",
-    "total": 609,
-    "recent": 245,
-    "prior": 264,
-    "growth_pct": -7.2,
-    "recent_share": 0.402,
-    "papers_per_month": 20.4,
-    "score": 33.0
+    "total": 622,
+    "recent": 251,
+    "prior": 268,
+    "growth_pct": -6.3,
+    "recent_share": 0.404,
+    "papers_per_month": 20.9,
+    "score": 34.1
    }
   },
   {
    "id": "sme-training",
    "name": "Sme Training",
-   "count": 600,
+   "count": 685,
    "trajectory": {
     "2021": 1,
     "2022": 8,
     "2023": 11,
-    "2024": 85,
-    "2025": 228,
-    "2026": 267
+    "2024": 86,
+    "2025": 233,
+    "2026": 345
    },
    "momentum": {
     "id": "sme-training",
     "name": "Sme Training",
-    "total": 600,
-    "recent": 302,
-    "prior": 209,
-    "growth_pct": 44.5,
-    "recent_share": 0.503,
-    "papers_per_month": 25.2,
-    "score": 94.8
+    "total": 685,
+    "recent": 380,
+    "prior": 214,
+    "growth_pct": 77.6,
+    "recent_share": 0.555,
+    "papers_per_month": 31.7,
+    "score": 133.1
    }
   },
   {
    "id": "teacher-ai-literacy",
    "name": "Teacher Ai Literacy",
-   "count": 928,
+   "count": 963,
    "trajectory": {
     "2022": 1,
-    "2023": 16,
+    "2023": 17,
     "2024": 74,
-    "2025": 236,
-    "2026": 601
+    "2025": 240,
+    "2026": 631
    },
    "momentum": {
     "id": "teacher-ai-literacy",
     "name": "Teacher Ai Literacy",
-    "total": 928,
-    "recent": 621,
-    "prior": 231,
-    "growth_pct": 168.8,
-    "recent_share": 0.669,
-    "papers_per_month": 51.8,
-    "score": 235.7
+    "total": 963,
+    "recent": 651,
+    "prior": 235,
+    "growth_pct": 177.0,
+    "recent_share": 0.676,
+    "papers_per_month": 54.2,
+    "score": 244.6
    }
   },
   {
    "id": "tooling",
    "name": "Tooling",
-   "count": 580,
+   "count": 581,
    "trajectory": {
     "2021": 2,
-    "2022": 9,
+    "2022": 10,
     "2023": 22,
     "2024": 157,
     "2025": 246,
@@ -463,7 +465,7 @@
    "momentum": {
     "id": "tooling",
     "name": "Tooling",
-    "total": 580,
+    "total": 581,
     "recent": 162,
     "prior": 254,
     "growth_pct": -36.2,
@@ -475,24 +477,24 @@
   {
    "id": "workforce-upskilling",
    "name": "Workforce Upskilling",
-   "count": 1140,
+   "count": 1247,
    "trajectory": {
     "2022": 10,
     "2023": 21,
-    "2024": 142,
-    "2025": 294,
-    "2026": 673
+    "2024": 148,
+    "2025": 300,
+    "2026": 765
    },
    "momentum": {
     "id": "workforce-upskilling",
     "name": "Workforce Upskilling",
-    "total": 1140,
-    "recent": 699,
-    "prior": 287,
-    "growth_pct": 143.6,
-    "recent_share": 0.613,
-    "papers_per_month": 58.2,
-    "score": 204.9
+    "total": 1247,
+    "recent": 792,
+    "prior": 292,
+    "growth_pct": 171.2,
+    "recent_share": 0.635,
+    "papers_per_month": 66.0,
+    "score": 234.7
    }
   }
  ],
@@ -500,52 +502,52 @@
   {
    "id": "application",
    "name": "Application",
-   "count": 3344
+   "count": 3552
   },
   {
    "id": "development",
    "name": "Development",
-   "count": 560
+   "count": 596
   },
   {
    "id": "evaluation",
    "name": "Evaluation",
-   "count": 486
+   "count": 504
   },
   {
    "id": "experiment",
    "name": "Experiment",
-   "count": 19
+   "count": 20
   },
   {
    "id": "mechanism",
    "name": "Mechanism",
-   "count": 1083
+   "count": 1143
   },
   {
    "id": "method",
    "name": "Method",
-   "count": 7142
+   "count": 7528
   },
   {
    "id": "review",
    "name": "Review",
-   "count": 968
+   "count": 1015
   },
   {
    "id": "survey",
    "name": "Survey",
-   "count": 208
+   "count": 217
   },
   {
    "id": "systems",
    "name": "Systems",
-   "count": 2652
+   "count": 2793
   },
   {
    "id": "theory",
    "name": "Theory",
-   "count": 4260
+   "count": 4455
   }
  ],
  "timeline": [
@@ -595,6 +597,11 @@
    "evaluation"
   ],
   [
+   "2007-04",
+   "k12-education",
+   "application"
+  ],
+  [
    "2010-01",
    "ai-literacy-pedagogy",
    "application"
@@ -603,6 +610,11 @@
    "2011-03",
    "lifelong-learning",
    "theory"
+  ],
+  [
+   "2012-06",
+   "roi-measurement",
+   "evaluation"
   ],
   [
    "2012-06",
@@ -658,6 +670,11 @@
    "2018-01",
    "ai-literacy-pedagogy",
    "review"
+  ],
+  [
+   "2018-01",
+   "compliance",
+   "theory"
   ],
   [
    "2018-01",
@@ -1205,6 +1222,11 @@
    "systems"
   ],
   [
+   "2022-04",
+   "tooling",
+   "systems"
+  ],
+  [
    "2022-05",
    "adoption-behavior",
    "method"
@@ -1731,6 +1753,11 @@
   ],
   [
    "2022-12",
+   "org-implementation",
+   "application"
+  ],
+  [
+   "2022-12",
    "program-evaluation",
    "application"
   ],
@@ -2066,6 +2093,11 @@
   ],
   [
    "2023-02",
+   "adoption-behavior",
+   "review"
+  ],
+  [
+   "2023-02",
    "ai-literacy-construct",
    "application"
   ],
@@ -4017,6 +4049,11 @@
   [
    "2023-12",
    "program-evaluation",
+   "application"
+  ],
+  [
+   "2023-12",
+   "program-evaluation",
    "method"
   ],
   [
@@ -4056,6 +4093,11 @@
   ],
   [
    "2023-12",
+   "teacher-ai-literacy",
+   "theory"
+  ],
+  [
+   "2023-12",
    "tooling",
    "application"
   ],
@@ -4127,6 +4169,11 @@
   [
    "2024-01",
    "adoption-behavior",
+   "review"
+  ],
+  [
+   "2024-01",
+   "adoption-behavior",
    "theory"
   ],
   [
@@ -4562,6 +4609,11 @@
   [
    "2024-01",
    "assessment",
+   "method"
+  ],
+  [
+   "2024-01",
+   "assessment",
    "review"
   ],
   [
@@ -5982,6 +6034,11 @@
   [
    "2024-02",
    "generative-ai-skills",
+   "method"
+  ],
+  [
+   "2024-02",
+   "generative-ai-skills",
    "theory"
   ],
   [
@@ -6295,6 +6352,11 @@
    "systems"
   ],
   [
+   "2024-02",
+   "workforce-upskilling",
+   "theory"
+  ],
+  [
    "2024-03",
    "adoption-behavior",
    "method"
@@ -6468,6 +6530,11 @@
    "2024-03",
    "compliance",
    "application"
+  ],
+  [
+   "2024-03",
+   "compliance",
+   "method"
   ],
   [
    "2024-03",
@@ -6702,6 +6769,11 @@
   [
    "2024-03",
    "program-evaluation",
+   "method"
+  ],
+  [
+   "2024-03",
+   "program-evaluation",
    "review"
   ],
   [
@@ -6723,6 +6795,11 @@
    "2024-03",
    "roi-measurement",
    "theory"
+  ],
+  [
+   "2024-03",
+   "sme-training",
+   "method"
   ],
   [
    "2024-03",
@@ -7187,6 +7264,11 @@
   [
    "2024-04",
    "program-evaluation",
+   "method"
+  ],
+  [
+   "2024-04",
+   "program-evaluation",
    "review"
   ],
   [
@@ -7223,6 +7305,11 @@
    "2024-04",
    "roi-measurement",
    "evaluation"
+  ],
+  [
+   "2024-04",
+   "roi-measurement",
+   "method"
   ],
   [
    "2024-04",
@@ -7597,6 +7684,16 @@
   [
    "2024-05",
    "compliance",
+   "method"
+  ],
+  [
+   "2024-05",
+   "compliance",
+   "method"
+  ],
+  [
+   "2024-05",
+   "compliance",
    "systems"
   ],
   [
@@ -7708,6 +7805,11 @@
    "2024-05",
    "higher-education",
    "systems"
+  ],
+  [
+   "2024-05",
+   "higher-education",
+   "theory"
   ],
   [
    "2024-05",
@@ -7873,6 +7975,26 @@
    "2024-05",
    "professional-education",
    "theory"
+  ],
+  [
+   "2024-05",
+   "program-evaluation",
+   "application"
+  ],
+  [
+   "2024-05",
+   "program-evaluation",
+   "evaluation"
+  ],
+  [
+   "2024-05",
+   "program-evaluation",
+   "method"
+  ],
+  [
+   "2024-05",
+   "program-evaluation",
+   "method"
   ],
   [
    "2024-05",
@@ -8132,7 +8254,7 @@
   [
    "2024-06",
    "ai-literacy-pedagogy",
-   "survey"
+   "method"
   ],
   [
    "2024-06",
@@ -8142,6 +8264,11 @@
   [
    "2024-06",
    "ai-literacy-pedagogy",
+   "survey"
+  ],
+  [
+   "2024-06",
+   "ai-literacy-pedagogy",
    "theory"
   ],
   [
@@ -8316,6 +8443,11 @@
   ],
   [
    "2024-06",
+   "generative-ai-skills",
+   "theory"
+  ],
+  [
+   "2024-06",
    "higher-education",
    "method"
   ],
@@ -8492,6 +8624,16 @@
   [
    "2024-06",
    "program-evaluation",
+   "method"
+  ],
+  [
+   "2024-06",
+   "program-evaluation",
+   "theory"
+  ],
+  [
+   "2024-06",
+   "program-evaluation",
    "theory"
   ],
   [
@@ -8573,6 +8715,11 @@
    "2024-06",
    "workforce-upskilling",
    "mechanism"
+  ],
+  [
+   "2024-06",
+   "workforce-upskilling",
+   "method"
   ],
   [
    "2024-06",
@@ -9091,6 +9238,11 @@
   ],
   [
    "2024-07",
+   "program-evaluation",
+   "theory"
+  ],
+  [
+   "2024-07",
    "roi-measurement",
    "application"
   ],
@@ -9371,6 +9523,11 @@
   ],
   [
    "2024-08",
+   "assessment",
+   "survey"
+  ],
+  [
+   "2024-08",
    "attitudes-trust",
    "evaluation"
   ],
@@ -9458,6 +9615,11 @@
    "2024-08",
    "compliance",
    "systems"
+  ],
+  [
+   "2024-08",
+   "compliance",
+   "theory"
   ],
   [
    "2024-08",
@@ -9703,6 +9865,16 @@
    "2024-08",
    "org-implementation",
    "application"
+  ],
+  [
+   "2024-08",
+   "org-implementation",
+   "method"
+  ],
+  [
+   "2024-08",
+   "org-implementation",
+   "method"
   ],
   [
    "2024-08",
@@ -9952,6 +10124,11 @@
   [
    "2024-08",
    "workforce-upskilling",
+   "application"
+  ],
+  [
+   "2024-08",
+   "workforce-upskilling",
    "development"
   ],
   [
@@ -9972,6 +10149,11 @@
   [
    "2024-08",
    "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2024-08",
+   "workforce-upskilling",
    "theory"
   ],
   [
@@ -10387,6 +10569,16 @@
   [
    "2024-09",
    "compliance",
+   "development"
+  ],
+  [
+   "2024-09",
+   "compliance",
+   "method"
+  ],
+  [
+   "2024-09",
+   "compliance",
    "method"
   ],
   [
@@ -10746,8 +10938,8 @@
   ],
   [
    "2024-09",
-   "professional-education",
-   "application"
+   "org-implementation",
+   "theory"
   ],
   [
    "2024-09",
@@ -10768,6 +10960,16 @@
    "2024-09",
    "professional-education",
    "application"
+  ],
+  [
+   "2024-09",
+   "professional-education",
+   "application"
+  ],
+  [
+   "2024-09",
+   "professional-education",
+   "method"
   ],
   [
    "2024-09",
@@ -10947,6 +11149,11 @@
   [
    "2024-09",
    "roi-measurement",
+   "systems"
+  ],
+  [
+   "2024-09",
+   "roi-measurement",
    "theory"
   ],
   [
@@ -11128,6 +11335,11 @@
    "2024-09",
    "workforce-upskilling",
    "development"
+  ],
+  [
+   "2024-09",
+   "workforce-upskilling",
+   "method"
   ],
   [
    "2024-09",
@@ -11622,12 +11834,22 @@
   [
    "2024-10",
    "compliance",
+   "method"
+  ],
+  [
+   "2024-10",
+   "compliance",
    "systems"
   ],
   [
    "2024-10",
    "compliance",
    "systems"
+  ],
+  [
+   "2024-10",
+   "compliance",
+   "theory"
   ],
   [
    "2024-10",
@@ -11787,6 +12009,11 @@
   [
    "2024-10",
    "k12-education",
+   "application"
+  ],
+  [
+   "2024-10",
+   "k12-education",
    "method"
   ],
   [
@@ -12003,6 +12230,11 @@
    "2024-10",
    "org-implementation",
    "systems"
+  ],
+  [
+   "2024-10",
+   "org-implementation",
+   "theory"
   ],
   [
    "2024-10",
@@ -12223,6 +12455,11 @@
    "2024-10",
    "program-evaluation",
    "mechanism"
+  ],
+  [
+   "2024-10",
+   "program-evaluation",
+   "method"
   ],
   [
    "2024-10",
@@ -13207,12 +13444,22 @@
   [
    "2024-11",
    "compliance",
+   "method"
+  ],
+  [
+   "2024-11",
+   "compliance",
    "review"
   ],
   [
    "2024-11",
    "compliance",
    "systems"
+  ],
+  [
+   "2024-11",
+   "compliance",
+   "theory"
   ],
   [
    "2024-11",
@@ -13912,6 +14159,11 @@
   [
    "2024-11",
    "program-evaluation",
+   "method"
+  ],
+  [
+   "2024-11",
+   "program-evaluation",
    "review"
   ],
   [
@@ -14440,6 +14692,11 @@
    "theory"
   ],
   [
+   "2024-11",
+   "workforce-upskilling",
+   "theory"
+  ],
+  [
    "2024-12",
    "adoption-behavior",
    "application"
@@ -14897,6 +15154,11 @@
   [
    "2024-12",
    "attitudes-trust",
+   "method"
+  ],
+  [
+   "2024-12",
+   "attitudes-trust",
    "review"
   ],
   [
@@ -15072,7 +15334,12 @@
   [
    "2024-12",
    "compliance",
-   "review"
+   "method"
+  ],
+  [
+   "2024-12",
+   "compliance",
+   "method"
   ],
   [
    "2024-12",
@@ -15083,6 +15350,16 @@
    "2024-12",
    "compliance",
    "review"
+  ],
+  [
+   "2024-12",
+   "compliance",
+   "review"
+  ],
+  [
+   "2024-12",
+   "compliance",
+   "systems"
   ],
   [
    "2024-12",
@@ -15348,6 +15625,11 @@
    "2024-12",
    "higher-education",
    "mechanism"
+  ],
+  [
+   "2024-12",
+   "higher-education",
+   "method"
   ],
   [
    "2024-12",
@@ -15942,6 +16224,11 @@
   [
    "2024-12",
    "program-evaluation",
+   "application"
+  ],
+  [
+   "2024-12",
+   "program-evaluation",
    "development"
   ],
   [
@@ -16022,6 +16309,11 @@
   [
    "2024-12",
    "program-evaluation",
+   "method"
+  ],
+  [
+   "2024-12",
+   "program-evaluation",
    "review"
   ],
   [
@@ -16038,6 +16330,11 @@
    "2024-12",
    "program-evaluation",
    "systems"
+  ],
+  [
+   "2024-12",
+   "program-evaluation",
+   "theory"
   ],
   [
    "2024-12",
@@ -17822,6 +18119,11 @@
   [
    "2025-01",
    "attitudes-trust",
+   "systems"
+  ],
+  [
+   "2025-01",
+   "attitudes-trust",
    "theory"
   ],
   [
@@ -17918,6 +18220,11 @@
    "2025-01",
    "compliance",
    "mechanism"
+  ],
+  [
+   "2025-01",
+   "compliance",
+   "method"
   ],
   [
    "2025-01",
@@ -18252,6 +18559,26 @@
   [
    "2025-01",
    "compliance",
+   "systems"
+  ],
+  [
+   "2025-01",
+   "compliance",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "compliance",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "compliance",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "compliance",
    "theory"
   ],
   [
@@ -18527,6 +18854,11 @@
   [
    "2025-01",
    "generative-ai-skills",
+   "development"
+  ],
+  [
+   "2025-01",
+   "generative-ai-skills",
    "mechanism"
   ],
   [
@@ -18743,6 +19075,11 @@
    "2025-01",
    "higher-education",
    "mechanism"
+  ],
+  [
+   "2025-01",
+   "higher-education",
+   "method"
   ],
   [
    "2025-01",
@@ -19142,6 +19479,11 @@
   [
    "2025-01",
    "learning-design",
+   "method"
+  ],
+  [
+   "2025-01",
+   "learning-design",
    "review"
   ],
   [
@@ -19557,7 +19899,12 @@
   [
    "2025-01",
    "org-implementation",
-   "review"
+   "method"
+  ],
+  [
+   "2025-01",
+   "org-implementation",
+   "method"
   ],
   [
    "2025-01",
@@ -19567,7 +19914,7 @@
   [
    "2025-01",
    "org-implementation",
-   "systems"
+   "review"
   ],
   [
    "2025-01",
@@ -19597,7 +19944,7 @@
   [
    "2025-01",
    "org-implementation",
-   "theory"
+   "systems"
   ],
   [
    "2025-01",
@@ -19673,6 +20020,26 @@
    "2025-01",
    "org-implementation",
    "theory"
+  ],
+  [
+   "2025-01",
+   "org-implementation",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "org-implementation",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "org-implementation",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "professional-education",
+   "application"
   ],
   [
    "2025-01",
@@ -19743,6 +20110,11 @@
    "2025-01",
    "professional-education",
    "mechanism"
+  ],
+  [
+   "2025-01",
+   "professional-education",
+   "method"
   ],
   [
    "2025-01",
@@ -20077,7 +20449,12 @@
   [
    "2025-01",
    "program-evaluation",
-   "review"
+   "method"
+  ],
+  [
+   "2025-01",
+   "program-evaluation",
+   "method"
   ],
   [
    "2025-01",
@@ -20087,7 +20464,7 @@
   [
    "2025-01",
    "program-evaluation",
-   "systems"
+   "review"
   ],
   [
    "2025-01",
@@ -20102,7 +20479,7 @@
   [
    "2025-01",
    "program-evaluation",
-   "theory"
+   "systems"
   ],
   [
    "2025-01",
@@ -20128,6 +20505,21 @@
    "2025-01",
    "program-evaluation",
    "theory"
+  ],
+  [
+   "2025-01",
+   "program-evaluation",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "program-evaluation",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "roi-measurement",
+   "application"
   ],
   [
    "2025-01",
@@ -20507,7 +20899,7 @@
   [
    "2025-01",
    "sme-training",
-   "review"
+   "method"
   ],
   [
    "2025-01",
@@ -20527,7 +20919,7 @@
   [
    "2025-01",
    "sme-training",
-   "systems"
+   "review"
   ],
   [
    "2025-01",
@@ -20578,6 +20970,16 @@
    "2025-01",
    "sme-training",
    "systems"
+  ],
+  [
+   "2025-01",
+   "sme-training",
+   "systems"
+  ],
+  [
+   "2025-01",
+   "sme-training",
+   "theory"
   ],
   [
    "2025-01",
@@ -21172,7 +21574,7 @@
   [
    "2025-01",
    "workforce-upskilling",
-   "systems"
+   "survey"
   ],
   [
    "2025-01",
@@ -21197,12 +21599,7 @@
   [
    "2025-01",
    "workforce-upskilling",
-   "theory"
-  ],
-  [
-   "2025-01",
-   "workforce-upskilling",
-   "theory"
+   "systems"
   ],
   [
    "2025-01",
@@ -21235,6 +21632,21 @@
    "theory"
   ],
   [
+   "2025-01",
+   "workforce-upskilling",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "workforce-upskilling",
+   "theory"
+  ],
+  [
+   "2025-01",
+   "workforce-upskilling",
+   "theory"
+  ],
+  [
    "2025-02",
    "adoption-behavior",
    "application"
@@ -21662,6 +22074,16 @@
   [
    "2025-02",
    "compliance",
+   "method"
+  ],
+  [
+   "2025-02",
+   "compliance",
+   "method"
+  ],
+  [
+   "2025-02",
+   "compliance",
    "review"
   ],
   [
@@ -21712,12 +22134,22 @@
   [
    "2025-02",
    "critical-ai-literacy",
+   "development"
+  ],
+  [
+   "2025-02",
+   "critical-ai-literacy",
    "mechanism"
   ],
   [
    "2025-02",
    "critical-ai-literacy",
    "mechanism"
+  ],
+  [
+   "2025-02",
+   "critical-ai-literacy",
+   "method"
   ],
   [
    "2025-02",
@@ -21998,6 +22430,11 @@
    "2025-02",
    "learning-design",
    "mechanism"
+  ],
+  [
+   "2025-02",
+   "learning-design",
+   "method"
   ],
   [
    "2025-02",
@@ -22781,6 +23218,11 @@
   ],
   [
    "2025-03",
+   "adoption-behavior",
+   "theory"
+  ],
+  [
+   "2025-03",
    "ai-literacy-construct",
    "application"
   ],
@@ -23582,6 +24024,11 @@
   [
    "2025-03",
    "k12-education",
+   "method"
+  ],
+  [
+   "2025-03",
+   "k12-education",
    "review"
   ],
   [
@@ -23892,6 +24339,11 @@
   [
    "2025-03",
    "org-implementation",
+   "method"
+  ],
+  [
+   "2025-03",
+   "org-implementation",
    "review"
   ],
   [
@@ -23928,6 +24380,11 @@
    "2025-03",
    "org-implementation",
    "theory"
+  ],
+  [
+   "2025-03",
+   "professional-education",
+   "application"
   ],
   [
    "2025-03",
@@ -24087,12 +24544,22 @@
   [
    "2025-03",
    "program-evaluation",
+   "method"
+  ],
+  [
+   "2025-03",
+   "program-evaluation",
    "systems"
   ],
   [
    "2025-03",
    "program-evaluation",
    "systems"
+  ],
+  [
+   "2025-03",
+   "program-evaluation",
+   "theory"
   ],
   [
    "2025-03",
@@ -24332,6 +24799,11 @@
   [
    "2025-03",
    "teacher-ai-literacy",
+   "method"
+  ],
+  [
+   "2025-03",
+   "teacher-ai-literacy",
    "systems"
   ],
   [
@@ -25243,6 +25715,11 @@
    "2025-04",
    "compliance",
    "review"
+  ],
+  [
+   "2025-04",
+   "compliance",
+   "systems"
   ],
   [
    "2025-04",
@@ -25522,6 +25999,11 @@
   [
    "2025-04",
    "k12-education",
+   "method"
+  ],
+  [
+   "2025-04",
+   "k12-education",
    "review"
   ],
   [
@@ -25538,6 +26020,11 @@
    "2025-04",
    "k12-education",
    "systems"
+  ],
+  [
+   "2025-04",
+   "k12-education",
+   "theory"
   ],
   [
    "2025-04",
@@ -25677,6 +26164,11 @@
   [
    "2025-04",
    "lifelong-learning",
+   "method"
+  ],
+  [
+   "2025-04",
+   "lifelong-learning",
    "review"
   ],
   [
@@ -25923,6 +26415,16 @@
    "2025-04",
    "program-evaluation",
    "systems"
+  ],
+  [
+   "2025-04",
+   "program-evaluation",
+   "theory"
+  ],
+  [
+   "2025-04",
+   "program-evaluation",
+   "theory"
   ],
   [
    "2025-04",
@@ -26382,6 +26884,11 @@
   [
    "2025-05",
    "adoption-behavior",
+   "systems"
+  ],
+  [
+   "2025-05",
+   "adoption-behavior",
    "theory"
   ],
   [
@@ -26597,12 +27104,22 @@
   [
    "2025-05",
    "ai-literacy-pedagogy",
+   "development"
+  ],
+  [
+   "2025-05",
+   "ai-literacy-pedagogy",
    "evaluation"
   ],
   [
    "2025-05",
    "ai-literacy-pedagogy",
    "mechanism"
+  ],
+  [
+   "2025-05",
+   "ai-literacy-pedagogy",
+   "method"
   ],
   [
    "2025-05",
@@ -27481,6 +27998,11 @@
   ],
   [
    "2025-05",
+   "org-implementation",
+   "theory"
+  ],
+  [
+   "2025-05",
    "professional-education",
    "application"
   ],
@@ -27622,6 +28144,16 @@
   [
    "2025-05",
    "program-evaluation",
+   "method"
+  ],
+  [
+   "2025-05",
+   "program-evaluation",
+   "method"
+  ],
+  [
+   "2025-05",
+   "program-evaluation",
    "systems"
   ],
   [
@@ -27803,6 +28335,11 @@
    "2025-05",
    "sme-training",
    "systems"
+  ],
+  [
+   "2025-05",
+   "sme-training",
+   "theory"
   ],
   [
    "2025-05",
@@ -27823,6 +28360,11 @@
    "2025-05",
    "teacher-ai-literacy",
    "development"
+  ],
+  [
+   "2025-05",
+   "teacher-ai-literacy",
+   "evaluation"
   ],
   [
    "2025-05",
@@ -28662,6 +29204,11 @@
   [
    "2025-06",
    "attitudes-trust",
+   "method"
+  ],
+  [
+   "2025-06",
+   "attitudes-trust",
    "review"
   ],
   [
@@ -28828,6 +29375,11 @@
    "2025-06",
    "compliance",
    "method"
+  ],
+  [
+   "2025-06",
+   "compliance",
+   "systems"
   ],
   [
    "2025-06",
@@ -29258,6 +29810,11 @@
    "2025-06",
    "learning-design",
    "evaluation"
+  ],
+  [
+   "2025-06",
+   "learning-design",
+   "method"
   ],
   [
    "2025-06",
@@ -29457,6 +30014,11 @@
   [
    "2025-06",
    "org-implementation",
+   "development"
+  ],
+  [
+   "2025-06",
+   "org-implementation",
    "mechanism"
   ],
   [
@@ -29763,6 +30325,11 @@
    "2025-06",
    "roi-measurement",
    "mechanism"
+  ],
+  [
+   "2025-06",
+   "roi-measurement",
+   "method"
   ],
   [
    "2025-06",
@@ -29887,6 +30454,11 @@
   [
    "2025-06",
    "sme-training",
+   "method"
+  ],
+  [
+   "2025-06",
+   "sme-training",
    "systems"
   ],
   [
@@ -30158,6 +30730,11 @@
    "2025-06",
    "workforce-upskilling",
    "review"
+  ],
+  [
+   "2025-06",
+   "workforce-upskilling",
+   "systems"
   ],
   [
    "2025-06",
@@ -30626,6 +31203,11 @@
   ],
   [
    "2025-07",
+   "ai-literacy-pedagogy",
+   "theory"
+  ],
+  [
+   "2025-07",
    "assessment",
    "application"
   ],
@@ -30867,6 +31449,16 @@
   [
    "2025-07",
    "compliance",
+   "method"
+  ],
+  [
+   "2025-07",
+   "compliance",
+   "method"
+  ],
+  [
+   "2025-07",
+   "compliance",
    "review"
   ],
   [
@@ -30878,6 +31470,11 @@
    "2025-07",
    "compliance",
    "systems"
+  ],
+  [
+   "2025-07",
+   "compliance",
+   "theory"
   ],
   [
    "2025-07",
@@ -31206,6 +31803,11 @@
   ],
   [
    "2025-07",
+   "higher-education",
+   "theory"
+  ],
+  [
+   "2025-07",
    "k12-education",
    "application"
   ],
@@ -31432,6 +32034,11 @@
   [
    "2025-07",
    "lifelong-learning",
+   "development"
+  ],
+  [
+   "2025-07",
+   "lifelong-learning",
    "method"
   ],
   [
@@ -31602,7 +32209,17 @@
   [
    "2025-07",
    "professional-education",
+   "method"
+  ],
+  [
+   "2025-07",
+   "professional-education",
    "review"
+  ],
+  [
+   "2025-07",
+   "professional-education",
+   "systems"
   ],
   [
    "2025-07",
@@ -31672,12 +32289,22 @@
   [
    "2025-07",
    "program-evaluation",
+   "method"
+  ],
+  [
+   "2025-07",
+   "program-evaluation",
    "review"
   ],
   [
    "2025-07",
    "program-evaluation",
    "review"
+  ],
+  [
+   "2025-07",
+   "program-evaluation",
+   "systems"
   ],
   [
    "2025-07",
@@ -31926,6 +32553,11 @@
   ],
   [
    "2025-07",
+   "sme-training",
+   "theory"
+  ],
+  [
+   "2025-07",
    "teacher-ai-literacy",
    "application"
   ],
@@ -31953,6 +32585,11 @@
    "2025-07",
    "teacher-ai-literacy",
    "mechanism"
+  ],
+  [
+   "2025-07",
+   "teacher-ai-literacy",
+   "method"
   ],
   [
    "2025-07",
@@ -32626,6 +33263,11 @@
   ],
   [
    "2025-08",
+   "ai-literacy-pedagogy",
+   "theory"
+  ],
+  [
+   "2025-08",
    "assessment",
    "application"
   ],
@@ -32812,6 +33454,11 @@
   [
    "2025-08",
    "attitudes-trust",
+   "method"
+  ],
+  [
+   "2025-08",
+   "attitudes-trust",
    "review"
   ],
   [
@@ -32883,6 +33530,11 @@
    "2025-08",
    "compliance",
    "mechanism"
+  ],
+  [
+   "2025-08",
+   "compliance",
+   "method"
   ],
   [
    "2025-08",
@@ -33462,7 +34114,7 @@
   [
    "2025-08",
    "lifelong-learning",
-   "review"
+   "method"
   ],
   [
    "2025-08",
@@ -33472,7 +34124,7 @@
   [
    "2025-08",
    "lifelong-learning",
-   "systems"
+   "review"
   ],
   [
    "2025-08",
@@ -33483,6 +34135,16 @@
    "2025-08",
    "lifelong-learning",
    "systems"
+  ],
+  [
+   "2025-08",
+   "lifelong-learning",
+   "systems"
+  ],
+  [
+   "2025-08",
+   "lifelong-learning",
+   "theory"
   ],
   [
    "2025-08",
@@ -33708,11 +34370,21 @@
    "2025-08",
    "program-evaluation",
    "application"
+  ],
+  [
+   "2025-08",
+   "program-evaluation",
+   "development"
   ],
   [
    "2025-08",
    "program-evaluation",
    "mechanism"
+  ],
+  [
+   "2025-08",
+   "program-evaluation",
+   "method"
   ],
   [
    "2025-08",
@@ -34337,6 +35009,11 @@
   [
    "2025-09",
    "ai-literacy-construct",
+   "review"
+  ],
+  [
+   "2025-09",
+   "ai-literacy-construct",
    "systems"
   ],
   [
@@ -35497,6 +36174,16 @@
   [
    "2025-09",
    "k12-education",
+   "method"
+  ],
+  [
+   "2025-09",
+   "k12-education",
+   "method"
+  ],
+  [
+   "2025-09",
+   "k12-education",
    "systems"
   ],
   [
@@ -35697,7 +36384,7 @@
   [
    "2025-09",
    "lifelong-learning",
-   "development"
+   "application"
   ],
   [
    "2025-09",
@@ -35707,6 +36394,11 @@
   [
    "2025-09",
    "lifelong-learning",
+   "development"
+  ],
+  [
+   "2025-09",
+   "lifelong-learning",
    "mechanism"
   ],
   [
@@ -36387,6 +37079,11 @@
   [
    "2025-09",
    "teacher-ai-literacy",
+   "method"
+  ],
+  [
+   "2025-09",
+   "teacher-ai-literacy",
    "review"
   ],
   [
@@ -36573,6 +37270,11 @@
    "2025-09",
    "tooling",
    "theory"
+  ],
+  [
+   "2025-09",
+   "workforce-upskilling",
+   "application"
   ],
   [
    "2025-09",
@@ -36728,6 +37430,11 @@
    "2025-10",
    "adoption-behavior",
    "mechanism"
+  ],
+  [
+   "2025-10",
+   "adoption-behavior",
+   "method"
   ],
   [
    "2025-10",
@@ -37146,6 +37853,11 @@
   ],
   [
    "2025-10",
+   "ai-literacy-pedagogy",
+   "theory"
+  ],
+  [
+   "2025-10",
    "assessment",
    "application"
   ],
@@ -37423,6 +38135,16 @@
    "2025-10",
    "attitudes-trust",
    "theory"
+  ],
+  [
+   "2025-10",
+   "attitudes-trust",
+   "theory"
+  ],
+  [
+   "2025-10",
+   "compliance",
+   "application"
   ],
   [
    "2025-10",
@@ -37612,7 +38334,7 @@
   [
    "2025-10",
    "compliance",
-   "review"
+   "method"
   ],
   [
    "2025-10",
@@ -37627,7 +38349,7 @@
   [
    "2025-10",
    "compliance",
-   "systems"
+   "review"
   ],
   [
    "2025-10",
@@ -37653,6 +38375,16 @@
    "2025-10",
    "compliance",
    "systems"
+  ],
+  [
+   "2025-10",
+   "compliance",
+   "systems"
+  ],
+  [
+   "2025-10",
+   "compliance",
+   "theory"
   ],
   [
    "2025-10",
@@ -38518,6 +39250,11 @@
    "2025-10",
    "professional-education",
    "application"
+  ],
+  [
+   "2025-10",
+   "professional-education",
+   "method"
   ],
   [
    "2025-10",
@@ -38612,6 +39349,21 @@
   [
    "2025-10",
    "program-evaluation",
+   "evaluation"
+  ],
+  [
+   "2025-10",
+   "program-evaluation",
+   "method"
+  ],
+  [
+   "2025-10",
+   "program-evaluation",
+   "method"
+  ],
+  [
+   "2025-10",
+   "program-evaluation",
    "method"
   ],
   [
@@ -39182,6 +39934,11 @@
   [
    "2025-10",
    "workforce-upskilling",
+   "application"
+  ],
+  [
+   "2025-10",
+   "workforce-upskilling",
    "mechanism"
   ],
   [
@@ -39638,6 +40395,11 @@
    "2025-11",
    "ai-literacy-construct",
    "theory"
+  ],
+  [
+   "2025-11",
+   "ai-literacy-pedagogy",
+   "application"
   ],
   [
    "2025-11",
@@ -39836,6 +40598,11 @@
   ],
   [
    "2025-11",
+   "ai-literacy-pedagogy",
+   "theory"
+  ],
+  [
+   "2025-11",
    "assessment",
    "application"
   ],
@@ -40092,6 +40859,11 @@
   [
    "2025-11",
    "compliance",
+   "development"
+  ],
+  [
+   "2025-11",
+   "compliance",
    "mechanism"
   ],
   [
@@ -40213,6 +40985,11 @@
    "2025-11",
    "compliance",
    "systems"
+  ],
+  [
+   "2025-11",
+   "compliance",
+   "theory"
   ],
   [
    "2025-11",
@@ -40258,6 +41035,16 @@
    "2025-11",
    "critical-ai-literacy",
    "mechanism"
+  ],
+  [
+   "2025-11",
+   "critical-ai-literacy",
+   "method"
+  ],
+  [
+   "2025-11",
+   "critical-ai-literacy",
+   "method"
   ],
   [
    "2025-11",
@@ -41032,6 +41819,16 @@
   [
    "2025-11",
    "org-implementation",
+   "method"
+  ],
+  [
+   "2025-11",
+   "org-implementation",
+   "method"
+  ],
+  [
+   "2025-11",
+   "org-implementation",
    "review"
   ],
   [
@@ -41261,6 +42058,11 @@
   ],
   [
    "2025-11",
+   "program-evaluation",
+   "theory"
+  ],
+  [
+   "2025-11",
    "roi-measurement",
    "application"
   ],
@@ -41323,6 +42125,16 @@
    "2025-11",
    "roi-measurement",
    "mechanism"
+  ],
+  [
+   "2025-11",
+   "roi-measurement",
+   "method"
+  ],
+  [
+   "2025-11",
+   "roi-measurement",
+   "method"
   ],
   [
    "2025-11",
@@ -42038,6 +42850,16 @@
    "2025-12",
    "ai-literacy-construct",
    "mechanism"
+  ],
+  [
+   "2025-12",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2025-12",
+   "ai-literacy-construct",
+   "method"
   ],
   [
    "2025-12",
@@ -42377,6 +43199,11 @@
   [
    "2025-12",
    "ai-literacy-pedagogy",
+   "method"
+  ],
+  [
+   "2025-12",
+   "ai-literacy-pedagogy",
    "review"
   ],
   [
@@ -42717,6 +43544,11 @@
   [
    "2025-12",
    "attitudes-trust",
+   "survey"
+  ],
+  [
+   "2025-12",
+   "attitudes-trust",
    "systems"
   ],
   [
@@ -43057,7 +43889,7 @@
   [
    "2025-12",
    "compliance",
-   "theory"
+   "systems"
   ],
   [
    "2025-12",
@@ -43108,6 +43940,16 @@
    "2025-12",
    "compliance",
    "theory"
+  ],
+  [
+   "2025-12",
+   "compliance",
+   "theory"
+  ],
+  [
+   "2025-12",
+   "critical-ai-literacy",
+   "application"
   ],
   [
    "2025-12",
@@ -43248,6 +44090,11 @@
    "2025-12",
    "generative-ai-skills",
    "mechanism"
+  ],
+  [
+   "2025-12",
+   "generative-ai-skills",
+   "method"
   ],
   [
    "2025-12",
@@ -43461,6 +44308,11 @@
   ],
   [
    "2025-12",
+   "higher-education",
+   "theory"
+  ],
+  [
+   "2025-12",
    "k12-education",
    "application"
   ],
@@ -43988,6 +44840,11 @@
    "2025-12",
    "org-implementation",
    "systems"
+  ],
+  [
+   "2025-12",
+   "org-implementation",
+   "theory"
   ],
   [
    "2025-12",
@@ -44167,6 +45024,11 @@
   [
    "2025-12",
    "program-evaluation",
+   "method"
+  ],
+  [
+   "2025-12",
+   "program-evaluation",
    "review"
   ],
   [
@@ -44702,6 +45564,11 @@
   [
    "2025-12",
    "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2025-12",
+   "workforce-upskilling",
    "review"
   ],
   [
@@ -44927,7 +45794,7 @@
   [
    "2026-01",
    "adoption-behavior",
-   "review"
+   "method"
   ],
   [
    "2026-01",
@@ -44937,7 +45804,7 @@
   [
    "2026-01",
    "adoption-behavior",
-   "systems"
+   "review"
   ],
   [
    "2026-01",
@@ -44978,6 +45845,16 @@
    "2026-01",
    "adoption-behavior",
    "systems"
+  ],
+  [
+   "2026-01",
+   "adoption-behavior",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "adoption-behavior",
+   "theory"
   ],
   [
    "2026-01",
@@ -45293,6 +46170,16 @@
    "2026-01",
    "ai-literacy-construct",
    "systems"
+  ],
+  [
+   "2026-01",
+   "ai-literacy-construct",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "ai-literacy-construct",
+   "theory"
   ],
   [
    "2026-01",
@@ -45811,6 +46698,16 @@
   ],
   [
    "2026-01",
+   "ai-literacy-pedagogy",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "ai-literacy-pedagogy",
+   "theory"
+  ],
+  [
+   "2026-01",
    "assessment",
    "application"
   ],
@@ -45863,6 +46760,21 @@
    "2026-01",
    "assessment",
    "mechanism"
+  ],
+  [
+   "2026-01",
+   "assessment",
+   "method"
+  ],
+  [
+   "2026-01",
+   "assessment",
+   "method"
+  ],
+  [
+   "2026-01",
+   "assessment",
+   "method"
   ],
   [
    "2026-01",
@@ -46101,6 +47013,21 @@
   ],
   [
    "2026-01",
+   "assessment",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "assessment",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "assessment",
+   "theory"
+  ],
+  [
+   "2026-01",
    "attitudes-trust",
    "application"
   ],
@@ -46466,6 +47393,16 @@
   ],
   [
    "2026-01",
+   "attitudes-trust",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "compliance",
+   "application"
+  ],
+  [
+   "2026-01",
    "compliance",
    "application"
   ],
@@ -46847,7 +47784,22 @@
   [
    "2026-01",
    "compliance",
-   "review"
+   "method"
+  ],
+  [
+   "2026-01",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-01",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-01",
+   "compliance",
+   "method"
   ],
   [
    "2026-01",
@@ -46882,7 +47834,12 @@
   [
    "2026-01",
    "compliance",
-   "systems"
+   "review"
+  ],
+  [
+   "2026-01",
+   "compliance",
+   "survey"
   ],
   [
    "2026-01",
@@ -46973,6 +47930,26 @@
    "2026-01",
    "compliance",
    "systems"
+  ],
+  [
+   "2026-01",
+   "compliance",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "compliance",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "compliance",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "compliance",
+   "theory"
   ],
   [
    "2026-01",
@@ -47206,6 +48183,11 @@
   ],
   [
    "2026-01",
+   "critical-ai-literacy",
+   "theory"
+  ],
+  [
+   "2026-01",
    "generative-ai-skills",
    "application"
   ],
@@ -47328,6 +48310,11 @@
    "2026-01",
    "generative-ai-skills",
    "mechanism"
+  ],
+  [
+   "2026-01",
+   "generative-ai-skills",
+   "method"
   ],
   [
    "2026-01",
@@ -47837,6 +48824,26 @@
   [
    "2026-01",
    "k12-education",
+   "method"
+  ],
+  [
+   "2026-01",
+   "k12-education",
+   "method"
+  ],
+  [
+   "2026-01",
+   "k12-education",
+   "method"
+  ],
+  [
+   "2026-01",
+   "k12-education",
+   "survey"
+  ],
+  [
+   "2026-01",
+   "k12-education",
    "survey"
   ],
   [
@@ -47857,6 +48864,16 @@
   [
    "2026-01",
    "k12-education",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "k12-education",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "k12-education",
    "theory"
   ],
   [
@@ -48381,6 +49398,11 @@
   ],
   [
    "2026-01",
+   "lifelong-learning",
+   "theory"
+  ],
+  [
+   "2026-01",
    "org-implementation",
    "application"
   ],
@@ -48592,7 +49614,12 @@
   [
    "2026-01",
    "org-implementation",
-   "review"
+   "method"
+  ],
+  [
+   "2026-01",
+   "org-implementation",
+   "method"
   ],
   [
    "2026-01",
@@ -48607,7 +49634,12 @@
   [
    "2026-01",
    "org-implementation",
-   "systems"
+   "review"
+  ],
+  [
+   "2026-01",
+   "org-implementation",
+   "survey"
   ],
   [
    "2026-01",
@@ -48653,6 +49685,31 @@
    "2026-01",
    "org-implementation",
    "systems"
+  ],
+  [
+   "2026-01",
+   "org-implementation",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "org-implementation",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "org-implementation",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "org-implementation",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "org-implementation",
+   "theory"
   ],
   [
    "2026-01",
@@ -48928,6 +49985,11 @@
    "2026-01",
    "program-evaluation",
    "application"
+  ],
+  [
+   "2026-01",
+   "program-evaluation",
+   "development"
   ],
   [
    "2026-01",
@@ -49227,7 +50289,7 @@
   [
    "2026-01",
    "roi-measurement",
-   "systems"
+   "survey"
   ],
   [
    "2026-01",
@@ -49248,6 +50310,16 @@
    "2026-01",
    "roi-measurement",
    "systems"
+  ],
+  [
+   "2026-01",
+   "roi-measurement",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "roi-measurement",
+   "theory"
   ],
   [
    "2026-01",
@@ -49483,6 +50555,11 @@
    "2026-01",
    "sme-training",
    "systems"
+  ],
+  [
+   "2026-01",
+   "sme-training",
+   "theory"
   ],
   [
    "2026-01",
@@ -49632,6 +50709,11 @@
   [
    "2026-01",
    "teacher-ai-literacy",
+   "method"
+  ],
+  [
+   "2026-01",
+   "teacher-ai-literacy",
    "review"
   ],
   [
@@ -49967,6 +51049,11 @@
   [
    "2026-01",
    "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-01",
+   "workforce-upskilling",
    "review"
   ],
   [
@@ -50033,6 +51120,21 @@
    "2026-01",
    "workforce-upskilling",
    "systems"
+  ],
+  [
+   "2026-01",
+   "workforce-upskilling",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "workforce-upskilling",
+   "theory"
+  ],
+  [
+   "2026-01",
+   "workforce-upskilling",
+   "theory"
   ],
   [
    "2026-01",
@@ -50977,7 +52079,7 @@
   [
    "2026-02",
    "attitudes-trust",
-   "review"
+   "method"
   ],
   [
    "2026-02",
@@ -50987,7 +52089,7 @@
   [
    "2026-02",
    "attitudes-trust",
-   "systems"
+   "review"
   ],
   [
    "2026-02",
@@ -51023,6 +52125,16 @@
    "2026-02",
    "attitudes-trust",
    "systems"
+  ],
+  [
+   "2026-02",
+   "attitudes-trust",
+   "systems"
+  ],
+  [
+   "2026-02",
+   "attitudes-trust",
+   "theory"
   ],
   [
    "2026-02",
@@ -51242,7 +52354,7 @@
   [
    "2026-02",
    "compliance",
-   "review"
+   "method"
   ],
   [
    "2026-02",
@@ -51267,7 +52379,7 @@
   [
    "2026-02",
    "compliance",
-   "systems"
+   "review"
   ],
   [
    "2026-02",
@@ -51303,6 +52415,16 @@
    "2026-02",
    "compliance",
    "systems"
+  ],
+  [
+   "2026-02",
+   "compliance",
+   "systems"
+  ],
+  [
+   "2026-02",
+   "compliance",
+   "theory"
   ],
   [
    "2026-02",
@@ -51638,6 +52760,16 @@
    "2026-02",
    "higher-education",
    "mechanism"
+  ],
+  [
+   "2026-02",
+   "higher-education",
+   "method"
+  ],
+  [
+   "2026-02",
+   "higher-education",
+   "method"
   ],
   [
    "2026-02",
@@ -52116,6 +53248,16 @@
   ],
   [
    "2026-02",
+   "lifelong-learning",
+   "theory"
+  ],
+  [
+   "2026-02",
+   "org-implementation",
+   "application"
+  ],
+  [
+   "2026-02",
    "org-implementation",
    "application"
   ],
@@ -52163,6 +53305,11 @@
    "2026-02",
    "org-implementation",
    "mechanism"
+  ],
+  [
+   "2026-02",
+   "org-implementation",
+   "method"
   ],
   [
    "2026-02",
@@ -52361,6 +53508,11 @@
   ],
   [
    "2026-02",
+   "professional-education",
+   "theory"
+  ],
+  [
+   "2026-02",
    "program-evaluation",
    "application"
   ],
@@ -52472,7 +53624,7 @@
   [
    "2026-02",
    "program-evaluation",
-   "review"
+   "method"
   ],
   [
    "2026-02",
@@ -52487,6 +53639,11 @@
   [
    "2026-02",
    "program-evaluation",
+   "review"
+  ],
+  [
+   "2026-02",
+   "program-evaluation",
    "systems"
   ],
   [
@@ -52617,6 +53774,11 @@
   [
    "2026-02",
    "sme-training",
+   "application"
+  ],
+  [
+   "2026-02",
+   "sme-training",
    "development"
   ],
   [
@@ -53836,6 +54998,11 @@
   ],
   [
    "2026-03",
+   "ai-literacy-construct",
+   "theory"
+  ],
+  [
+   "2026-03",
    "ai-literacy-pedagogy",
    "application"
   ],
@@ -53918,6 +55085,11 @@
    "2026-03",
    "ai-literacy-pedagogy",
    "mechanism"
+  ],
+  [
+   "2026-03",
+   "ai-literacy-pedagogy",
+   "method"
   ],
   [
    "2026-03",
@@ -54273,6 +55445,11 @@
    "2026-03",
    "assessment",
    "mechanism"
+  ],
+  [
+   "2026-03",
+   "assessment",
+   "method"
   ],
   [
    "2026-03",
@@ -54731,6 +55908,11 @@
   ],
   [
    "2026-03",
+   "attitudes-trust",
+   "theory"
+  ],
+  [
+   "2026-03",
    "compliance",
    "application"
   ],
@@ -54948,6 +56130,11 @@
    "2026-03",
    "compliance",
    "mechanism"
+  ],
+  [
+   "2026-03",
+   "compliance",
+   "method"
   ],
   [
    "2026-03",
@@ -55887,6 +57074,11 @@
   [
    "2026-03",
    "learning-design",
+   "systems"
+  ],
+  [
+   "2026-03",
+   "learning-design",
    "theory"
   ],
   [
@@ -56013,6 +57205,11 @@
    "2026-03",
    "lifelong-learning",
    "systems"
+  ],
+  [
+   "2026-03",
+   "org-implementation",
+   "application"
   ],
   [
    "2026-03",
@@ -56207,6 +57404,11 @@
   [
    "2026-03",
    "org-implementation",
+   "method"
+  ],
+  [
+   "2026-03",
+   "org-implementation",
    "review"
   ],
   [
@@ -56383,6 +57585,11 @@
    "2026-03",
    "professional-education",
    "systems"
+  ],
+  [
+   "2026-03",
+   "professional-education",
+   "theory"
   ],
   [
    "2026-03",
@@ -56612,7 +57819,7 @@
   [
    "2026-03",
    "program-evaluation",
-   "review"
+   "method"
   ],
   [
    "2026-03",
@@ -56653,6 +57860,16 @@
    "2026-03",
    "program-evaluation",
    "review"
+  ],
+  [
+   "2026-03",
+   "program-evaluation",
+   "review"
+  ],
+  [
+   "2026-03",
+   "program-evaluation",
+   "systems"
   ],
   [
    "2026-03",
@@ -56941,6 +58158,11 @@
   ],
   [
    "2026-03",
+   "sme-training",
+   "theory"
+  ],
+  [
+   "2026-03",
    "teacher-ai-literacy",
    "application"
   ],
@@ -56983,6 +58205,16 @@
    "2026-03",
    "teacher-ai-literacy",
    "mechanism"
+  ],
+  [
+   "2026-03",
+   "teacher-ai-literacy",
+   "method"
+  ],
+  [
+   "2026-03",
+   "teacher-ai-literacy",
+   "method"
   ],
   [
    "2026-03",
@@ -57583,6 +58815,11 @@
    "2026-03",
    "workforce-upskilling",
    "systems"
+  ],
+  [
+   "2026-03",
+   "workforce-upskilling",
+   "theory"
   ],
   [
    "2026-03",
@@ -58152,6 +59389,11 @@
   [
    "2026-04",
    "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-04",
+   "ai-literacy-construct",
    "review"
   ],
   [
@@ -58872,7 +60114,7 @@
   [
    "2026-04",
    "assessment",
-   "theory"
+   "systems"
   ],
   [
    "2026-04",
@@ -58891,6 +60133,16 @@
   ],
   [
    "2026-04",
+   "assessment",
+   "theory"
+  ],
+  [
+   "2026-04",
+   "assessment",
+   "theory"
+  ],
+  [
+   "2026-04",
    "attitudes-trust",
    "application"
   ],
@@ -59052,6 +60304,11 @@
   [
    "2026-04",
    "attitudes-trust",
+   "method"
+  ],
+  [
+   "2026-04",
+   "attitudes-trust",
    "review"
   ],
   [
@@ -59342,7 +60599,7 @@
   [
    "2026-04",
    "compliance",
-   "mechanism"
+   "development"
   ],
   [
    "2026-04",
@@ -59393,6 +60650,31 @@
    "2026-04",
    "compliance",
    "mechanism"
+  ],
+  [
+   "2026-04",
+   "compliance",
+   "mechanism"
+  ],
+  [
+   "2026-04",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-04",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-04",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-04",
+   "compliance",
+   "method"
   ],
   [
    "2026-04",
@@ -59518,6 +60800,11 @@
    "2026-04",
    "compliance",
    "systems"
+  ],
+  [
+   "2026-04",
+   "compliance",
+   "theory"
   ],
   [
    "2026-04",
@@ -59652,7 +60939,7 @@
   [
    "2026-04",
    "critical-ai-literacy",
-   "systems"
+   "method"
   ],
   [
    "2026-04",
@@ -59663,6 +60950,16 @@
    "2026-04",
    "critical-ai-literacy",
    "systems"
+  ],
+  [
+   "2026-04",
+   "critical-ai-literacy",
+   "systems"
+  ],
+  [
+   "2026-04",
+   "critical-ai-literacy",
+   "theory"
   ],
   [
    "2026-04",
@@ -60152,6 +61449,11 @@
   [
    "2026-04",
    "k12-education",
+   "method"
+  ],
+  [
+   "2026-04",
+   "k12-education",
    "systems"
   ],
   [
@@ -60562,6 +61864,11 @@
   [
    "2026-04",
    "lifelong-learning",
+   "method"
+  ],
+  [
+   "2026-04",
+   "lifelong-learning",
    "systems"
   ],
   [
@@ -60662,7 +61969,7 @@
   [
    "2026-04",
    "org-implementation",
-   "mechanism"
+   "development"
   ],
   [
    "2026-04",
@@ -60673,6 +61980,16 @@
    "2026-04",
    "org-implementation",
    "mechanism"
+  ],
+  [
+   "2026-04",
+   "org-implementation",
+   "mechanism"
+  ],
+  [
+   "2026-04",
+   "org-implementation",
+   "method"
   ],
   [
    "2026-04",
@@ -60923,6 +62240,11 @@
    "2026-04",
    "professional-education",
    "mechanism"
+  ],
+  [
+   "2026-04",
+   "professional-education",
+   "method"
   ],
   [
    "2026-04",
@@ -62145,6 +63467,11 @@
    "theory"
   ],
   [
+   "2026-04",
+   "workforce-upskilling",
+   "theory"
+  ],
+  [
    "2026-05",
    "adoption-behavior",
    "application"
@@ -62751,8 +64078,8 @@
   ],
   [
    "2026-05",
-   "ai-literacy-pedagogy",
-   "application"
+   "ai-literacy-construct",
+   "theory"
   ],
   [
    "2026-05",
@@ -62767,7 +64094,12 @@
   [
    "2026-05",
    "ai-literacy-pedagogy",
-   "mechanism"
+   "application"
+  ],
+  [
+   "2026-05",
+   "ai-literacy-pedagogy",
+   "application"
   ],
   [
    "2026-05",
@@ -62788,6 +64120,16 @@
    "2026-05",
    "ai-literacy-pedagogy",
    "mechanism"
+  ],
+  [
+   "2026-05",
+   "ai-literacy-pedagogy",
+   "mechanism"
+  ],
+  [
+   "2026-05",
+   "ai-literacy-pedagogy",
+   "method"
   ],
   [
    "2026-05",
@@ -63292,6 +64634,11 @@
   [
    "2026-05",
    "attitudes-trust",
+   "evaluation"
+  ],
+  [
+   "2026-05",
+   "attitudes-trust",
    "mechanism"
   ],
   [
@@ -63463,6 +64810,11 @@
    "2026-05",
    "attitudes-trust",
    "theory"
+  ],
+  [
+   "2026-05",
+   "compliance",
+   "application"
   ],
   [
    "2026-05",
@@ -63667,6 +65019,21 @@
   [
    "2026-05",
    "compliance",
+   "method"
+  ],
+  [
+   "2026-05",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-05",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-05",
+   "compliance",
    "review"
   ],
   [
@@ -63808,6 +65175,16 @@
    "2026-05",
    "critical-ai-literacy",
    "mechanism"
+  ],
+  [
+   "2026-05",
+   "critical-ai-literacy",
+   "method"
+  ],
+  [
+   "2026-05",
+   "critical-ai-literacy",
+   "method"
   ],
   [
    "2026-05",
@@ -64657,6 +66034,11 @@
   [
    "2026-05",
    "org-implementation",
+   "method"
+  ],
+  [
+   "2026-05",
+   "org-implementation",
    "review"
   ],
   [
@@ -64846,6 +66228,11 @@
   ],
   [
    "2026-05",
+   "professional-education",
+   "theory"
+  ],
+  [
+   "2026-05",
    "program-evaluation",
    "application"
   ],
@@ -64912,6 +66299,11 @@
   [
    "2026-05",
    "program-evaluation",
+   "evaluation"
+  ],
+  [
+   "2026-05",
+   "program-evaluation",
    "mechanism"
   ],
   [
@@ -65143,6 +66535,11 @@
    "2026-05",
    "roi-measurement",
    "mechanism"
+  ],
+  [
+   "2026-05",
+   "roi-measurement",
+   "method"
   ],
   [
    "2026-05",
@@ -65842,6 +67239,11 @@
   [
    "2026-05",
    "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-05",
+   "workforce-upskilling",
    "review"
   ],
   [
@@ -66182,6 +67584,11 @@
   [
    "2026-06",
    "adoption-behavior",
+   "systems"
+  ],
+  [
+   "2026-06",
+   "adoption-behavior",
    "theory"
   ],
   [
@@ -66688,6 +68095,11 @@
    "2026-06",
    "ai-literacy-pedagogy",
    "mechanism"
+  ],
+  [
+   "2026-06",
+   "ai-literacy-pedagogy",
+   "method"
   ],
   [
    "2026-06",
@@ -67683,6 +69095,16 @@
    "2026-06",
    "compliance",
    "mechanism"
+  ],
+  [
+   "2026-06",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-06",
+   "compliance",
+   "method"
   ],
   [
    "2026-06",
@@ -67903,6 +69325,16 @@
    "2026-06",
    "critical-ai-literacy",
    "application"
+  ],
+  [
+   "2026-06",
+   "critical-ai-literacy",
+   "method"
+  ],
+  [
+   "2026-06",
+   "critical-ai-literacy",
+   "method"
   ],
   [
    "2026-06",
@@ -68342,6 +69774,11 @@
   [
    "2026-06",
    "k12-education",
+   "method"
+  ],
+  [
+   "2026-06",
+   "k12-education",
    "review"
   ],
   [
@@ -68361,6 +69798,11 @@
   ],
   [
    "2026-06",
+   "k12-education",
+   "theory"
+  ],
+  [
+   "2026-06",
    "learning-design",
    "application"
   ],
@@ -68752,6 +70194,11 @@
   [
    "2026-06",
    "lifelong-learning",
+   "method"
+  ],
+  [
+   "2026-06",
+   "lifelong-learning",
    "review"
   ],
   [
@@ -68782,7 +70229,7 @@
   [
    "2026-06",
    "lifelong-learning",
-   "theory"
+   "systems"
   ],
   [
    "2026-06",
@@ -68808,6 +70255,26 @@
    "2026-06",
    "lifelong-learning",
    "theory"
+  ],
+  [
+   "2026-06",
+   "lifelong-learning",
+   "theory"
+  ],
+  [
+   "2026-06",
+   "lifelong-learning",
+   "theory"
+  ],
+  [
+   "2026-06",
+   "org-implementation",
+   "application"
+  ],
+  [
+   "2026-06",
+   "org-implementation",
+   "application"
   ],
   [
    "2026-06",
@@ -69116,6 +70583,16 @@
   ],
   [
    "2026-06",
+   "org-implementation",
+   "theory"
+  ],
+  [
+   "2026-06",
+   "org-implementation",
+   "theory"
+  ],
+  [
+   "2026-06",
    "professional-education",
    "application"
   ],
@@ -69168,6 +70645,16 @@
    "2026-06",
    "professional-education",
    "mechanism"
+  ],
+  [
+   "2026-06",
+   "professional-education",
+   "method"
+  ],
+  [
+   "2026-06",
+   "professional-education",
+   "method"
   ],
   [
    "2026-06",
@@ -69442,7 +70929,12 @@
   [
    "2026-06",
    "program-evaluation",
-   "review"
+   "method"
+  ],
+  [
+   "2026-06",
+   "program-evaluation",
+   "method"
   ],
   [
    "2026-06",
@@ -69452,7 +70944,7 @@
   [
    "2026-06",
    "program-evaluation",
-   "systems"
+   "review"
   ],
   [
    "2026-06",
@@ -69468,6 +70960,16 @@
    "2026-06",
    "program-evaluation",
    "systems"
+  ],
+  [
+   "2026-06",
+   "program-evaluation",
+   "systems"
+  ],
+  [
+   "2026-06",
+   "program-evaluation",
+   "theory"
   ],
   [
    "2026-06",
@@ -69647,6 +71149,11 @@
   [
    "2026-06",
    "sme-training",
+   "method"
+  ],
+  [
+   "2026-06",
+   "sme-training",
    "review"
   ],
   [
@@ -69663,6 +71170,11 @@
    "2026-06",
    "sme-training",
    "systems"
+  ],
+  [
+   "2026-06",
+   "sme-training",
+   "theory"
   ],
   [
    "2026-06",
@@ -70082,6 +71594,11 @@
   [
    "2026-06",
    "workforce-upskilling",
+   "application"
+  ],
+  [
+   "2026-06",
+   "workforce-upskilling",
    "development"
   ],
   [
@@ -71058,6 +72575,11 @@
    "2026-07",
    "ai-literacy-pedagogy",
    "evaluation"
+  ],
+  [
+   "2026-07",
+   "ai-literacy-pedagogy",
+   "method"
   ],
   [
    "2026-07",
@@ -71511,6 +73033,11 @@
   ],
   [
    "2026-07",
+   "assessment",
+   "theory"
+  ],
+  [
+   "2026-07",
    "attitudes-trust",
    "application"
   ],
@@ -71668,6 +73195,11 @@
    "2026-07",
    "attitudes-trust",
    "systems"
+  ],
+  [
+   "2026-07",
+   "attitudes-trust",
+   "theory"
   ],
   [
    "2026-07",
@@ -71992,6 +73524,11 @@
   [
    "2026-07",
    "compliance",
+   "method"
+  ],
+  [
+   "2026-07",
+   "compliance",
    "review"
   ],
   [
@@ -72408,6 +73945,11 @@
    "2026-07",
    "higher-education",
    "method"
+  ],
+  [
+   "2026-07",
+   "higher-education",
+   "survey"
   ],
   [
    "2026-07",
@@ -72447,6 +73989,11 @@
   [
    "2026-07",
    "k12-education",
+   "method"
+  ],
+  [
+   "2026-07",
+   "k12-education",
    "review"
   ],
   [
@@ -72472,6 +74019,11 @@
   [
    "2026-07",
    "learning-design",
+   "application"
+  ],
+  [
+   "2026-07",
+   "learning-design",
    "evaluation"
   ],
   [
@@ -72818,6 +74370,11 @@
    "2026-07",
    "org-implementation",
    "mechanism"
+  ],
+  [
+   "2026-07",
+   "org-implementation",
+   "method"
   ],
   [
    "2026-07",
@@ -72986,6 +74543,11 @@
   ],
   [
    "2026-07",
+   "org-implementation",
+   "theory"
+  ],
+  [
+   "2026-07",
    "professional-education",
    "application"
   ],
@@ -73072,7 +74634,12 @@
   [
    "2026-07",
    "professional-education",
-   "systems"
+   "method"
+  ],
+  [
+   "2026-07",
+   "professional-education",
+   "method"
   ],
   [
    "2026-07",
@@ -73083,6 +74650,16 @@
    "2026-07",
    "professional-education",
    "systems"
+  ],
+  [
+   "2026-07",
+   "professional-education",
+   "systems"
+  ],
+  [
+   "2026-07",
+   "professional-education",
+   "theory"
   ],
   [
    "2026-07",
@@ -73193,6 +74770,11 @@
    "2026-07",
    "program-evaluation",
    "mechanism"
+  ],
+  [
+   "2026-07",
+   "program-evaluation",
+   "method"
   ],
   [
    "2026-07",
@@ -73402,6 +74984,11 @@
   [
    "2026-07",
    "sme-training",
+   "application"
+  ],
+  [
+   "2026-07",
+   "sme-training",
    "mechanism"
   ],
   [
@@ -73451,6 +75038,16 @@
   ],
   [
    "2026-07",
+   "sme-training",
+   "theory"
+  ],
+  [
+   "2026-07",
+   "teacher-ai-literacy",
+   "application"
+  ],
+  [
+   "2026-07",
    "teacher-ai-literacy",
    "application"
   ],
@@ -73462,7 +75059,7 @@
   [
    "2026-07",
    "teacher-ai-literacy",
-   "application"
+   "development"
   ],
   [
    "2026-07",
@@ -75671,6 +77268,11 @@
   ],
   [
    "2026-08",
+   "compliance",
+   "theory"
+  ],
+  [
+   "2026-08",
    "critical-ai-literacy",
    "application"
   ],
@@ -75753,6 +77355,11 @@
    "2026-08",
    "critical-ai-literacy",
    "systems"
+  ],
+  [
+   "2026-08",
+   "critical-ai-literacy",
+   "theory"
   ],
   [
    "2026-08",
@@ -76013,6 +77620,11 @@
    "2026-08",
    "higher-education",
    "mechanism"
+  ],
+  [
+   "2026-08",
+   "higher-education",
+   "method"
   ],
   [
    "2026-08",
@@ -76356,6 +77968,11 @@
   ],
   [
    "2026-08",
+   "learning-design",
+   "theory"
+  ],
+  [
+   "2026-08",
    "lifelong-learning",
    "application"
   ],
@@ -76637,7 +78254,7 @@
   [
    "2026-08",
    "org-implementation",
-   "review"
+   "method"
   ],
   [
    "2026-08",
@@ -76652,7 +78269,7 @@
   [
    "2026-08",
    "org-implementation",
-   "systems"
+   "review"
   ],
   [
    "2026-08",
@@ -76688,6 +78305,16 @@
    "2026-08",
    "org-implementation",
    "systems"
+  ],
+  [
+   "2026-08",
+   "org-implementation",
+   "systems"
+  ],
+  [
+   "2026-08",
+   "org-implementation",
+   "theory"
   ],
   [
    "2026-08",
@@ -76977,6 +78604,11 @@
   [
    "2026-08",
    "program-evaluation",
+   "method"
+  ],
+  [
+   "2026-08",
+   "program-evaluation",
    "review"
   ],
   [
@@ -76988,6 +78620,16 @@
    "2026-08",
    "program-evaluation",
    "systems"
+  ],
+  [
+   "2026-08",
+   "program-evaluation",
+   "theory"
+  ],
+  [
+   "2026-08",
+   "program-evaluation",
+   "theory"
   ],
   [
    "2026-08",
@@ -77103,6 +78745,11 @@
    "2026-08",
    "roi-measurement",
    "theory"
+  ],
+  [
+   "2026-08",
+   "sme-training",
+   "application"
   ],
   [
    "2026-08",
@@ -77471,6 +79118,11 @@
   ],
   [
    "2026-08",
+   "teacher-ai-literacy",
+   "theory"
+  ],
+  [
+   "2026-08",
    "tooling",
    "application"
   ],
@@ -77593,6 +79245,16 @@
    "2026-08",
    "workforce-upskilling",
    "mechanism"
+  ],
+  [
+   "2026-08",
+   "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-08",
+   "workforce-upskilling",
+   "method"
   ],
   [
    "2026-08",
@@ -77942,6 +79604,336 @@
   [
    "2026-09",
    "ai-literacy-construct",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "development"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "development"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "development"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "development"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "development"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "development"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "development"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "evaluation"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "evaluation"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
    "method"
   ],
   [
@@ -78473,6 +80465,71 @@
    "2026-09",
    "ai-literacy-construct",
    "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "review"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "review"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "review"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "review"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "review"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "review"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "review"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "review"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "review"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "review"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "review"
   ],
   [
    "2026-09",
@@ -78497,6 +80554,96 @@
   [
    "2026-09",
    "ai-literacy-construct",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
    "theory"
   ],
   [
@@ -78818,6 +80965,101 @@
    "2026-09",
    "ai-literacy-construct",
    "theory"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-construct",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "application"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "application"
   ],
   [
    "2026-09",
@@ -78897,7 +81139,7 @@
   [
    "2026-09",
    "ai-literacy-pedagogy",
-   "evaluation"
+   "development"
   ],
   [
    "2026-09",
@@ -78917,6 +81159,91 @@
   [
    "2026-09",
    "ai-literacy-pedagogy",
+   "evaluation"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
    "method"
   ],
   [
@@ -79313,6 +81640,21 @@
    "2026-09",
    "ai-literacy-pedagogy",
    "method"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "review"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "review"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "review"
   ],
   [
    "2026-09",
@@ -79428,6 +81770,101 @@
    "2026-09",
    "ai-literacy-pedagogy",
    "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "ai-literacy-pedagogy",
+   "theory"
   ],
   [
    "2026-09",
@@ -79697,7 +82134,57 @@
   [
    "2026-09",
    "assessment",
-   "evaluation"
+   "application"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "application"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "application"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "application"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "application"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "application"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "application"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "application"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "application"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "application"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "development"
   ],
   [
    "2026-09",
@@ -79708,6 +82195,51 @@
    "2026-09",
    "assessment",
    "evaluation"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "evaluation"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "method"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "method"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "method"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "method"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "method"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "method"
   ],
   [
    "2026-09",
@@ -80158,6 +82690,31 @@
    "2026-09",
    "assessment",
    "systems"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "assessment",
+   "theory"
   ],
   [
    "2026-09",
@@ -81137,6 +83694,96 @@
   [
    "2026-09",
    "compliance",
+   "application"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "application"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "application"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "application"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "application"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "application"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "application"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "application"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "application"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "application"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "application"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "application"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "application"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "application"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "application"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "application"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "application"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "development"
+  ],
+  [
+   "2026-09",
+   "compliance",
    "development"
   ],
   [
@@ -81162,7 +83809,22 @@
   [
    "2026-09",
    "compliance",
-   "method"
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "mechanism"
   ],
   [
    "2026-09",
@@ -81433,6 +84095,171 @@
    "2026-09",
    "compliance",
    "method"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "review"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "review"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "systems"
   ],
   [
    "2026-09",
@@ -81641,8 +84468,23 @@
   ],
   [
    "2026-09",
+   "compliance",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "compliance",
+   "theory"
+  ],
+  [
+   "2026-09",
    "critical-ai-literacy",
-   "method"
+   "development"
   ],
   [
    "2026-09",
@@ -81893,6 +84735,21 @@
    "2026-09",
    "critical-ai-literacy",
    "method"
+  ],
+  [
+   "2026-09",
+   "critical-ai-literacy",
+   "method"
+  ],
+  [
+   "2026-09",
+   "critical-ai-literacy",
+   "method"
+  ],
+  [
+   "2026-09",
+   "critical-ai-literacy",
+   "review"
   ],
   [
    "2026-09",
@@ -81903,6 +84760,36 @@
    "2026-09",
    "critical-ai-literacy",
    "systems"
+  ],
+  [
+   "2026-09",
+   "critical-ai-literacy",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "critical-ai-literacy",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "critical-ai-literacy",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "critical-ai-literacy",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "critical-ai-literacy",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "critical-ai-literacy",
+   "theory"
   ],
   [
    "2026-09",
@@ -82623,6 +85510,36 @@
    "2026-09",
    "generative-ai-skills",
    "theory"
+  ],
+  [
+   "2026-09",
+   "higher-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "higher-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "higher-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "higher-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "higher-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "higher-education",
+   "application"
   ],
   [
    "2026-09",
@@ -82682,6 +85599,46 @@
   [
    "2026-09",
    "higher-education",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "higher-education",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "higher-education",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "higher-education",
+   "method"
+  ],
+  [
+   "2026-09",
+   "higher-education",
+   "method"
+  ],
+  [
+   "2026-09",
+   "higher-education",
+   "method"
+  ],
+  [
+   "2026-09",
+   "higher-education",
+   "method"
+  ],
+  [
+   "2026-09",
+   "higher-education",
+   "method"
+  ],
+  [
+   "2026-09",
+   "higher-education",
    "method"
   ],
   [
@@ -82887,6 +85844,26 @@
   [
    "2026-09",
    "higher-education",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "higher-education",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "higher-education",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "higher-education",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "higher-education",
    "theory"
   ],
   [
@@ -83062,6 +86039,66 @@
   [
    "2026-09",
    "k12-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "k12-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "k12-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "k12-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "k12-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "k12-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "k12-education",
+   "evaluation"
+  ],
+  [
+   "2026-09",
+   "k12-education",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "k12-education",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "k12-education",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "k12-education",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "k12-education",
+   "method"
+  ],
+  [
+   "2026-09",
+   "k12-education",
    "method"
   ],
   [
@@ -83072,6 +86109,81 @@
   [
    "2026-09",
    "k12-education",
+   "method"
+  ],
+  [
+   "2026-09",
+   "k12-education",
+   "method"
+  ],
+  [
+   "2026-09",
+   "k12-education",
+   "method"
+  ],
+  [
+   "2026-09",
+   "k12-education",
+   "method"
+  ],
+  [
+   "2026-09",
+   "k12-education",
+   "method"
+  ],
+  [
+   "2026-09",
+   "k12-education",
+   "method"
+  ],
+  [
+   "2026-09",
+   "k12-education",
+   "method"
+  ],
+  [
+   "2026-09",
+   "k12-education",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "k12-education",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "k12-education",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "k12-education",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "k12-education",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "k12-education",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "k12-education",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "k12-education",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "k12-education",
    "theory"
   ],
   [
@@ -83093,6 +86205,176 @@
    "2026-09",
    "k12-education",
    "theory"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "application"
   ],
   [
    "2026-09",
@@ -83122,7 +86404,52 @@
   [
    "2026-09",
    "learning-design",
-   "method"
+   "development"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "development"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "development"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "evaluation"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "mechanism"
   ],
   [
    "2026-09",
@@ -83273,6 +86600,181 @@
    "2026-09",
    "learning-design",
    "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "method"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "review"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "review"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "review"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "review"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "review"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "review"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "review"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "review"
   ],
   [
    "2026-09",
@@ -83298,6 +86800,96 @@
    "2026-09",
    "learning-design",
    "systems"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "learning-design",
+   "theory"
   ],
   [
    "2026-09",
@@ -83487,6 +87079,16 @@
   [
    "2026-09",
    "lifelong-learning",
+   "method"
+  ],
+  [
+   "2026-09",
+   "lifelong-learning",
+   "method"
+  ],
+  [
+   "2026-09",
+   "lifelong-learning",
    "survey"
   ],
   [
@@ -83562,6 +87164,41 @@
   [
    "2026-09",
    "org-implementation",
+   "application"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "application"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "application"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "application"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "application"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "application"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "development"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
    "development"
   ],
   [
@@ -83592,7 +87229,37 @@
   [
    "2026-09",
    "org-implementation",
-   "method"
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "mechanism"
   ],
   [
    "2026-09",
@@ -83803,11 +87470,101 @@
    "2026-09",
    "org-implementation",
    "method"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "method"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "method"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "method"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "method"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "method"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "review"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "review"
   ],
   [
    "2026-09",
    "org-implementation",
    "systems"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "org-implementation",
+   "theory"
   ],
   [
    "2026-09",
@@ -83972,7 +87729,97 @@
   [
    "2026-09",
    "professional-education",
-   "method"
+   "application"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "application"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "development"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "mechanism"
   ],
   [
    "2026-09",
@@ -84033,11 +87880,156 @@
    "2026-09",
    "professional-education",
    "method"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "method"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "method"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "method"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "method"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "method"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "method"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "method"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "method"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "method"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "method"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "review"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "review"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "review"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "review"
   ],
   [
    "2026-09",
    "professional-education",
    "systems"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "professional-education",
+   "theory"
   ],
   [
    "2026-09",
@@ -84527,6 +88519,16 @@
   [
    "2026-09",
    "program-evaluation",
+   "method"
+  ],
+  [
+   "2026-09",
+   "program-evaluation",
+   "method"
+  ],
+  [
+   "2026-09",
+   "program-evaluation",
    "survey"
   ],
   [
@@ -84747,11 +88749,196 @@
   [
    "2026-09",
    "sme-training",
+   "application"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "application"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "application"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "application"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "application"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "application"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "application"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "application"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "application"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "application"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "application"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "application"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "application"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "application"
+  ],
+  [
+   "2026-09",
+   "sme-training",
    "development"
   ],
   [
    "2026-09",
    "sme-training",
+   "development"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "evaluation"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "evaluation"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "evaluation"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "method"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "method"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "method"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "method"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "method"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "method"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "method"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "method"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "method"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "method"
+  ],
+  [
+   "2026-09",
+   "sme-training",
    "method"
   ],
   [
@@ -84807,7 +88994,107 @@
   [
    "2026-09",
    "sme-training",
-   "theory"
+   "method"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "method"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "method"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "review"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "review"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "review"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "systems"
   ],
   [
    "2026-09",
@@ -84863,6 +89150,76 @@
    "2026-09",
    "sme-training",
    "theory"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "sme-training",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "teacher-ai-literacy",
+   "application"
+  ],
+  [
+   "2026-09",
+   "teacher-ai-literacy",
+   "application"
+  ],
+  [
+   "2026-09",
+   "teacher-ai-literacy",
+   "application"
+  ],
+  [
+   "2026-09",
+   "teacher-ai-literacy",
+   "application"
+  ],
+  [
+   "2026-09",
+   "teacher-ai-literacy",
+   "application"
+  ],
+  [
+   "2026-09",
+   "teacher-ai-literacy",
+   "application"
+  ],
+  [
+   "2026-09",
+   "teacher-ai-literacy",
+   "application"
+  ],
+  [
+   "2026-09",
+   "teacher-ai-literacy",
+   "application"
   ],
   [
    "2026-09",
@@ -84927,6 +89284,46 @@
   [
    "2026-09",
    "teacher-ai-literacy",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "teacher-ai-literacy",
+   "method"
+  ],
+  [
+   "2026-09",
+   "teacher-ai-literacy",
+   "method"
+  ],
+  [
+   "2026-09",
+   "teacher-ai-literacy",
+   "method"
+  ],
+  [
+   "2026-09",
+   "teacher-ai-literacy",
+   "method"
+  ],
+  [
+   "2026-09",
+   "teacher-ai-literacy",
+   "method"
+  ],
+  [
+   "2026-09",
+   "teacher-ai-literacy",
+   "method"
+  ],
+  [
+   "2026-09",
+   "teacher-ai-literacy",
+   "method"
+  ],
+  [
+   "2026-09",
+   "teacher-ai-literacy",
    "method"
   ],
   [
@@ -85173,6 +89570,36 @@
    "2026-09",
    "teacher-ai-literacy",
    "systems"
+  ],
+  [
+   "2026-09",
+   "teacher-ai-literacy",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "teacher-ai-literacy",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "teacher-ai-literacy",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "teacher-ai-literacy",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "teacher-ai-literacy",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "teacher-ai-literacy",
+   "theory"
   ],
   [
    "2026-09",
@@ -85322,6 +89749,131 @@
   [
    "2026-09",
    "workforce-upskilling",
+   "application"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "application"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "application"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "application"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "application"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "application"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "application"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "application"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "application"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "application"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "application"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "application"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "application"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "application"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "application"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "application"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "application"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "application"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "application"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "application"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "application"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "development"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "development"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "development"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "development"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
    "development"
   ],
   [
@@ -85337,7 +89889,42 @@
   [
    "2026-09",
    "workforce-upskilling",
-   "method"
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "mechanism"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "mechanism"
   ],
   [
    "2026-09",
@@ -85458,6 +90045,136 @@
    "2026-09",
    "workforce-upskilling",
    "method"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "review"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "review"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "review"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "review"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "review"
   ],
   [
    "2026-09",
@@ -85473,6 +90190,86 @@
    "2026-09",
    "workforce-upskilling",
    "systems"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "theory"
+  ],
+  [
+   "2026-09",
+   "workforce-upskilling",
+   "theory"
   ],
   [
    "2026-09",
@@ -87577,6 +92374,11 @@
   [
    "2026-10",
    "ai-literacy-pedagogy",
+   "method"
+  ],
+  [
+   "2026-10",
+   "ai-literacy-pedagogy",
    "review"
   ],
   [
@@ -88608,6 +93410,11 @@
    "2026-10",
    "assessment",
    "systems"
+  ],
+  [
+   "2026-10",
+   "assessment",
+   "theory"
   ],
   [
    "2026-10",
@@ -89247,6 +94054,11 @@
   [
    "2026-10",
    "attitudes-trust",
+   "method"
+  ],
+  [
+   "2026-10",
+   "attitudes-trust",
    "survey"
   ],
   [
@@ -89992,7 +94804,12 @@
   [
    "2026-10",
    "compliance",
-   "survey"
+   "method"
+  ],
+  [
+   "2026-10",
+   "compliance",
+   "method"
   ],
   [
    "2026-10",
@@ -90002,7 +94819,7 @@
   [
    "2026-10",
    "compliance",
-   "systems"
+   "survey"
   ],
   [
    "2026-10",
@@ -90018,6 +94835,16 @@
    "2026-10",
    "compliance",
    "systems"
+  ],
+  [
+   "2026-10",
+   "compliance",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "compliance",
+   "theory"
   ],
   [
    "2026-10",
@@ -90258,6 +95085,11 @@
    "2026-10",
    "critical-ai-literacy",
    "evaluation"
+  ],
+  [
+   "2026-10",
+   "critical-ai-literacy",
+   "method"
   ],
   [
    "2026-10",
@@ -91907,6 +96739,11 @@
   [
    "2026-10",
    "learning-design",
+   "method"
+  ],
+  [
+   "2026-10",
+   "learning-design",
    "survey"
   ],
   [
@@ -92321,6 +97158,11 @@
   ],
   [
    "2026-10",
+   "lifelong-learning",
+   "theory"
+  ],
+  [
+   "2026-10",
    "org-implementation",
    "application"
   ],
@@ -92343,6 +97185,16 @@
    "2026-10",
    "org-implementation",
    "evaluation"
+  ],
+  [
+   "2026-10",
+   "org-implementation",
+   "method"
+  ],
+  [
+   "2026-10",
+   "org-implementation",
+   "method"
   ],
   [
    "2026-10",
@@ -93397,6 +98249,11 @@
   [
    "2026-10",
    "program-evaluation",
+   "method"
+  ],
+  [
+   "2026-10",
+   "program-evaluation",
    "survey"
   ],
   [
@@ -93408,6 +98265,11 @@
    "2026-10",
    "program-evaluation",
    "systems"
+  ],
+  [
+   "2026-10",
+   "program-evaluation",
+   "theory"
   ],
   [
    "2026-10",
@@ -94623,6 +99485,11 @@
    "2026-11",
    "adoption-behavior",
    "application"
+  ],
+  [
+   "2026-11",
+   "adoption-behavior",
+   "development"
   ],
   [
    "2026-11",
@@ -94773,6 +99640,16 @@
    "2026-11",
    "ai-literacy-construct",
    "evaluation"
+  ],
+  [
+   "2026-11",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-11",
+   "ai-literacy-construct",
+   "method"
   ],
   [
    "2026-11",
@@ -95791,6 +100668,16 @@
   ],
   [
    "2026-11",
+   "ai-literacy-construct",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "ai-literacy-pedagogy",
+   "application"
+  ],
+  [
+   "2026-11",
    "ai-literacy-pedagogy",
    "application"
   ],
@@ -95983,6 +100870,26 @@
    "2026-11",
    "ai-literacy-pedagogy",
    "evaluation"
+  ],
+  [
+   "2026-11",
+   "ai-literacy-pedagogy",
+   "method"
+  ],
+  [
+   "2026-11",
+   "ai-literacy-pedagogy",
+   "method"
+  ],
+  [
+   "2026-11",
+   "ai-literacy-pedagogy",
+   "method"
+  ],
+  [
+   "2026-11",
+   "ai-literacy-pedagogy",
+   "method"
   ],
   [
    "2026-11",
@@ -98211,6 +103118,16 @@
   ],
   [
    "2026-11",
+   "attitudes-trust",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "attitudes-trust",
+   "theory"
+  ],
+  [
+   "2026-11",
    "compliance",
    "application"
   ],
@@ -98748,6 +103665,11 @@
    "2026-11",
    "critical-ai-literacy",
    "evaluation"
+  ],
+  [
+   "2026-11",
+   "critical-ai-literacy",
+   "method"
   ],
   [
    "2026-11",
@@ -99556,8 +104478,8 @@
   ],
   [
    "2026-11",
-   "higher-education",
-   "application"
+   "generative-ai-skills",
+   "theory"
   ],
   [
    "2026-11",
@@ -99573,6 +104495,16 @@
    "2026-11",
    "higher-education",
    "application"
+  ],
+  [
+   "2026-11",
+   "higher-education",
+   "application"
+  ],
+  [
+   "2026-11",
+   "higher-education",
+   "development"
   ],
   [
    "2026-11",
@@ -99747,6 +104679,11 @@
   [
    "2026-11",
    "higher-education",
+   "method"
+  ],
+  [
+   "2026-11",
+   "higher-education",
    "survey"
   ],
   [
@@ -100157,6 +105094,11 @@
   [
    "2026-11",
    "learning-design",
+   "method"
+  ],
+  [
+   "2026-11",
+   "learning-design",
    "survey"
   ],
   [
@@ -100168,6 +105110,11 @@
    "2026-11",
    "learning-design",
    "systems"
+  ],
+  [
+   "2026-11",
+   "learning-design",
+   "theory"
   ],
   [
    "2026-11",
@@ -100627,6 +105574,11 @@
   [
    "2026-11",
    "org-implementation",
+   "method"
+  ],
+  [
+   "2026-11",
+   "org-implementation",
    "systems"
   ],
   [
@@ -100757,7 +105709,7 @@
   [
    "2026-11",
    "professional-education",
-   "development"
+   "application"
   ],
   [
    "2026-11",
@@ -100808,6 +105760,16 @@
    "2026-11",
    "professional-education",
    "development"
+  ],
+  [
+   "2026-11",
+   "professional-education",
+   "development"
+  ],
+  [
+   "2026-11",
+   "professional-education",
+   "method"
   ],
   [
    "2026-11",
@@ -101073,6 +106035,11 @@
    "2026-11",
    "program-evaluation",
    "evaluation"
+  ],
+  [
+   "2026-11",
+   "program-evaluation",
+   "method"
   ],
   [
    "2026-11",
@@ -102093,6 +107060,16 @@
    "2026-11",
    "workforce-upskilling",
    "development"
+  ],
+  [
+   "2026-11",
+   "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-11",
+   "workforce-upskilling",
+   "method"
   ],
   [
    "2026-11",
@@ -102466,8 +107443,13 @@
   ],
   [
    "2026-12",
-   "ai-literacy-construct",
-   "method"
+   "adoption-behavior",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "adoption-behavior",
+   "theory"
   ],
   [
    "2026-12",
@@ -102593,6 +107575,91 @@
    "2026-12",
    "ai-literacy-construct",
    "method"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-construct",
+   "method"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-construct",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-construct",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-construct",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-construct",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-construct",
+   "theory"
   ],
   [
    "2026-12",
@@ -102767,6 +107834,31 @@
   [
    "2026-12",
    "ai-literacy-pedagogy",
+   "method"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-pedagogy",
+   "method"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-pedagogy",
+   "method"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-pedagogy",
+   "method"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-pedagogy",
+   "method"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-pedagogy",
    "survey"
   ],
   [
@@ -102778,6 +107870,26 @@
    "2026-12",
    "ai-literacy-pedagogy",
    "systems"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-pedagogy",
+   "systems"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-pedagogy",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-pedagogy",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "ai-literacy-pedagogy",
+   "theory"
   ],
   [
    "2026-12",
@@ -102857,6 +107969,31 @@
   [
    "2026-12",
    "assessment",
+   "development"
+  ],
+  [
+   "2026-12",
+   "assessment",
+   "method"
+  ],
+  [
+   "2026-12",
+   "assessment",
+   "method"
+  ],
+  [
+   "2026-12",
+   "assessment",
+   "method"
+  ],
+  [
+   "2026-12",
+   "assessment",
+   "method"
+  ],
+  [
+   "2026-12",
+   "assessment",
    "method"
   ],
   [
@@ -102938,6 +108075,16 @@
    "2026-12",
    "assessment",
    "systems"
+  ],
+  [
+   "2026-12",
+   "assessment",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "assessment",
+   "theory"
   ],
   [
    "2026-12",
@@ -103052,6 +108199,21 @@
   [
    "2026-12",
    "attitudes-trust",
+   "method"
+  ],
+  [
+   "2026-12",
+   "attitudes-trust",
+   "method"
+  ],
+  [
+   "2026-12",
+   "attitudes-trust",
+   "method"
+  ],
+  [
+   "2026-12",
+   "attitudes-trust",
    "survey"
   ],
   [
@@ -103126,6 +108288,36 @@
   ],
   [
    "2026-12",
+   "attitudes-trust",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "attitudes-trust",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "attitudes-trust",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "attitudes-trust",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "attitudes-trust",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "compliance",
+   "application"
+  ],
+  [
+   "2026-12",
    "compliance",
    "application"
   ],
@@ -103143,6 +108335,16 @@
    "2026-12",
    "compliance",
    "development"
+  ],
+  [
+   "2026-12",
+   "compliance",
+   "method"
+  ],
+  [
+   "2026-12",
+   "compliance",
+   "method"
   ],
   [
    "2026-12",
@@ -103198,6 +108400,16 @@
    "2026-12",
    "compliance",
    "systems"
+  ],
+  [
+   "2026-12",
+   "compliance",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "compliance",
+   "theory"
   ],
   [
    "2026-12",
@@ -103287,6 +108499,21 @@
   [
    "2026-12",
    "critical-ai-literacy",
+   "method"
+  ],
+  [
+   "2026-12",
+   "critical-ai-literacy",
+   "method"
+  ],
+  [
+   "2026-12",
+   "critical-ai-literacy",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "critical-ai-literacy",
    "theory"
   ],
   [
@@ -103322,6 +108549,16 @@
   [
    "2026-12",
    "generative-ai-skills",
+   "evaluation"
+  ],
+  [
+   "2026-12",
+   "generative-ai-skills",
+   "method"
+  ],
+  [
+   "2026-12",
+   "generative-ai-skills",
    "method"
   ],
   [
@@ -103368,6 +108605,11 @@
    "2026-12",
    "generative-ai-skills",
    "systems"
+  ],
+  [
+   "2026-12",
+   "generative-ai-skills",
+   "theory"
   ],
   [
    "2026-12",
@@ -103462,7 +108704,12 @@
   [
    "2026-12",
    "higher-education",
-   "theory"
+   "method"
+  ],
+  [
+   "2026-12",
+   "higher-education",
+   "method"
   ],
   [
    "2026-12",
@@ -103486,8 +108733,13 @@
   ],
   [
    "2026-12",
-   "k12-education",
-   "method"
+   "higher-education",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "higher-education",
+   "theory"
   ],
   [
    "2026-12",
@@ -103508,6 +108760,26 @@
    "2026-12",
    "k12-education",
    "method"
+  ],
+  [
+   "2026-12",
+   "k12-education",
+   "method"
+  ],
+  [
+   "2026-12",
+   "k12-education",
+   "method"
+  ],
+  [
+   "2026-12",
+   "k12-education",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "k12-education",
+   "theory"
   ],
   [
    "2026-12",
@@ -103518,6 +108790,16 @@
    "2026-12",
    "learning-design",
    "application"
+  ],
+  [
+   "2026-12",
+   "learning-design",
+   "experiment"
+  ],
+  [
+   "2026-12",
+   "learning-design",
+   "method"
   ],
   [
    "2026-12",
@@ -103576,6 +108858,16 @@
   ],
   [
    "2026-12",
+   "learning-design",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "lifelong-learning",
+   "method"
+  ],
+  [
+   "2026-12",
    "lifelong-learning",
    "method"
   ],
@@ -103603,6 +108895,11 @@
    "2026-12",
    "lifelong-learning",
    "systems"
+  ],
+  [
+   "2026-12",
+   "lifelong-learning",
+   "theory"
   ],
   [
    "2026-12",
@@ -103622,6 +108919,16 @@
   [
    "2026-12",
    "org-implementation",
+   "evaluation"
+  ],
+  [
+   "2026-12",
+   "org-implementation",
+   "method"
+  ],
+  [
+   "2026-12",
+   "org-implementation",
    "method"
   ],
   [
@@ -103673,6 +108980,16 @@
    "2026-12",
    "org-implementation",
    "survey"
+  ],
+  [
+   "2026-12",
+   "org-implementation",
+   "survey"
+  ],
+  [
+   "2026-12",
+   "org-implementation",
+   "theory"
   ],
   [
    "2026-12",
@@ -103703,6 +109020,21 @@
    "2026-12",
    "professional-education",
    "evaluation"
+  ],
+  [
+   "2026-12",
+   "professional-education",
+   "method"
+  ],
+  [
+   "2026-12",
+   "professional-education",
+   "method"
+  ],
+  [
+   "2026-12",
+   "professional-education",
+   "method"
   ],
   [
    "2026-12",
@@ -103798,6 +109130,11 @@
    "2026-12",
    "program-evaluation",
    "evaluation"
+  ],
+  [
+   "2026-12",
+   "program-evaluation",
+   "method"
   ],
   [
    "2026-12",
@@ -103896,6 +109233,26 @@
   ],
   [
    "2026-12",
+   "roi-measurement",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "roi-measurement",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "roi-measurement",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "sme-training",
+   "application"
+  ],
+  [
+   "2026-12",
    "sme-training",
    "application"
   ],
@@ -103937,7 +109294,37 @@
   [
    "2026-12",
    "sme-training",
+   "method"
+  ],
+  [
+   "2026-12",
+   "sme-training",
+   "method"
+  ],
+  [
+   "2026-12",
+   "sme-training",
+   "method"
+  ],
+  [
+   "2026-12",
+   "sme-training",
+   "method"
+  ],
+  [
+   "2026-12",
+   "sme-training",
    "survey"
+  ],
+  [
+   "2026-12",
+   "sme-training",
+   "systems"
+  ],
+  [
+   "2026-12",
+   "sme-training",
+   "theory"
   ],
   [
    "2026-12",
@@ -103953,6 +109340,21 @@
    "2026-12",
    "teacher-ai-literacy",
    "application"
+  ],
+  [
+   "2026-12",
+   "teacher-ai-literacy",
+   "evaluation"
+  ],
+  [
+   "2026-12",
+   "teacher-ai-literacy",
+   "evaluation"
+  ],
+  [
+   "2026-12",
+   "teacher-ai-literacy",
+   "method"
   ],
   [
    "2026-12",
@@ -104038,6 +109440,21 @@
    "2026-12",
    "workforce-upskilling",
    "evaluation"
+  ],
+  [
+   "2026-12",
+   "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-12",
+   "workforce-upskilling",
+   "method"
+  ],
+  [
+   "2026-12",
+   "workforce-upskilling",
+   "method"
   ],
   [
    "2026-12",
@@ -104118,6 +109535,21 @@
    "2026-12",
    "workforce-upskilling",
    "systems"
+  ],
+  [
+   "2026-12",
+   "workforce-upskilling",
+   "systems"
+  ],
+  [
+   "2026-12",
+   "workforce-upskilling",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "workforce-upskilling",
+   "theory"
   ],
   [
    "2026-12",
@@ -104163,170 +109595,170 @@
  "venues": [
   {
    "name": "Zenodo (CERN European Organization for Nuclear Research)",
-   "papers": 1406
+   "papers": 1508
   },
   {
    "name": "SSRN Electronic Journal",
-   "papers": 324
+   "papers": 342
   },
   {
    "name": "Advances in computational intelligence and robotics book series",
-   "papers": 222
+   "papers": 232
   },
   {
    "name": "Frontiers in Education",
-   "papers": 196
-  },
-  {
-   "name": "Education Sciences",
-   "papers": 138
+   "papers": 209
   },
   {
    "name": "Research Square",
-   "papers": 137
+   "papers": 168
+  },
+  {
+   "name": "Frontiers in Psychology",
+   "papers": 155
+  },
+  {
+   "name": "Open Science Framework",
+   "papers": 142
+  },
+  {
+   "name": "Education Sciences",
+   "papers": 139
   },
   {
    "name": "Education and Information Technologies",
    "papers": 134
   },
   {
-   "name": "Open Science Framework",
-   "papers": 134
-  },
-  {
-   "name": "Frontiers in Psychology",
-   "papers": 129
-  },
-  {
    "name": "Lecture notes in computer science",
-   "papers": 116
-  },
-  {
-   "name": "Figshare",
-   "papers": 98
+   "papers": 120
   },
   {
    "name": "arXiv (Cornell University)",
-   "papers": 95
+   "papers": 104
+  },
+  {
+   "name": "Figshare",
+   "papers": 103
   },
   {
    "name": "Sustainability",
-   "papers": 92
+   "papers": 93
   },
   {
    "name": "BMC Medical Education",
-   "papers": 87
+   "papers": 88
   },
   {
-   "name": "Lecture notes in networks and systems",
-   "papers": 70
+   "name": "Scientific Reports",
+   "papers": 73
   }
  ],
  "keyword_bursts": [
   {
    "keyword": "ai literacy pedagogy",
-   "recent": 8,
-   "total": 8,
-   "burst_score": 1.66,
-   "recent_share": 0.0006
+   "recent": 9,
+   "total": 9,
+   "burst_score": 1.63,
+   "recent_share": 0.0007
   },
   {
    "keyword": "ai literacy construct",
    "recent": 2,
    "total": 2,
-   "burst_score": 1.66,
-   "recent_share": 0.0002
+   "burst_score": 1.63,
+   "recent_share": 0.0001
   },
   {
    "keyword": "k12 education",
    "recent": 1,
    "total": 1,
-   "burst_score": 1.66,
+   "burst_score": 1.63,
    "recent_share": 0.0001
   },
   {
    "keyword": "measurement",
-   "recent": 450,
-   "total": 516,
-   "burst_score": 1.45,
-   "recent_share": 0.0361
+   "recent": 465,
+   "total": 531,
+   "burst_score": 1.43,
+   "recent_share": 0.0347
   },
   {
    "keyword": "adoption behavior",
    "recent": 25,
    "total": 29,
-   "burst_score": 1.43,
-   "recent_share": 0.002
+   "burst_score": 1.4,
+   "recent_share": 0.0019
   },
   {
    "keyword": "instrument",
-   "recent": 687,
-   "total": 817,
-   "burst_score": 1.4,
-   "recent_share": 0.0551
+   "recent": 708,
+   "total": 842,
+   "burst_score": 1.37,
+   "recent_share": 0.0529
   },
   {
    "keyword": "validity",
-   "recent": 414,
-   "total": 492,
-   "burst_score": 1.4,
-   "recent_share": 0.0332
-  },
-  {
-   "keyword": "competence",
-   "recent": 1467,
-   "total": 1783,
+   "recent": 424,
+   "total": 504,
    "burst_score": 1.37,
-   "recent_share": 0.1177
-  },
-  {
-   "keyword": "dimensions",
-   "recent": 998,
-   "total": 1209,
-   "burst_score": 1.37,
-   "recent_share": 0.08
+   "recent_share": 0.0317
   },
   {
    "keyword": "critical ai literacy",
-   "recent": 191,
-   "total": 231,
-   "burst_score": 1.37,
-   "recent_share": 0.0153
+   "recent": 201,
+   "total": 241,
+   "burst_score": 1.36,
+   "recent_share": 0.015
+  },
+  {
+   "keyword": "dimensions",
+   "recent": 1038,
+   "total": 1257,
+   "burst_score": 1.35,
+   "recent_share": 0.0775
+  },
+  {
+   "keyword": "competence",
+   "recent": 1513,
+   "total": 1834,
+   "burst_score": 1.34,
+   "recent_share": 0.113
+  },
+  {
+   "keyword": "professional education",
+   "recent": 43,
+   "total": 54,
+   "burst_score": 1.3,
+   "recent_share": 0.0032
   },
   {
    "keyword": "teacher ai literacy",
    "recent": 36,
    "total": 45,
-   "burst_score": 1.33,
-   "recent_share": 0.0029
-  },
-  {
-   "keyword": "ethics",
-   "recent": 1005,
-   "total": 1270,
-   "burst_score": 1.32,
-   "recent_share": 0.0806
-  },
-  {
-   "keyword": "professional education",
-   "recent": 42,
-   "total": 53,
-   "burst_score": 1.32,
-   "recent_share": 0.0034
+   "burst_score": 1.3,
+   "recent_share": 0.0027
   },
   {
    "keyword": "assessment",
-   "recent": 2441,
-   "total": 3089,
-   "burst_score": 1.31,
-   "recent_share": 0.1958
+   "recent": 2531,
+   "total": 3196,
+   "burst_score": 1.29,
+   "recent_share": 0.189
+  },
+  {
+   "keyword": "ethics",
+   "recent": 1049,
+   "total": 1326,
+   "burst_score": 1.29,
+   "recent_share": 0.0783
   },
   {
    "keyword": "scale",
-   "recent": 1221,
-   "total": 1563,
-   "burst_score": 1.3,
-   "recent_share": 0.0979
+   "recent": 1282,
+   "total": 1634,
+   "burst_score": 1.28,
+   "recent_share": 0.0957
   }
  ]
 }

@@ -1,47 +1,47 @@
 # AI-Literacy Research Trends (12-Month View)
 
-**Generated:** 2026-12-23  
-**Window:** since 2025-12 — 12469 of 20722 papers
+**Generated:** 2026-12-30  
+**Window:** since 2025-12 — 13393 of 21823 papers
 
 ## 🔥 Keyword Bursts
 
 | Keyword | Recent | Total | Burst |
 |---------|--------|-------|-------|
-| continuum | 46 | 47 | 1.6× |
-| measurement | 450 | 516 | 1.4× |
-| transfer | 382 | 456 | 1.4× |
-| agentic | 283 | 326 | 1.4× |
-| article 4 | 33 | 40 | 1.4× |
-| micro-learning | 6 | 7 | 1.4× |
-| framework | 4413 | 5753 | 1.3× |
-| sme | 2789 | 3670 | 1.3× |
-| assessment | 2441 | 3089 | 1.3× |
-| evaluation | 2086 | 2698 | 1.3× |
-| outcome | 1626 | 2105 | 1.3× |
-| acceptance | 1103 | 1461 | 1.3× |
-| readiness | 1062 | 1312 | 1.3× |
-| agent | 858 | 1105 | 1.3× |
-| compliance | 589 | 776 | 1.3× |
+| continuum | 48 | 50 | 1.6× |
+| measurement | 465 | 531 | 1.4× |
+| transfer | 396 | 474 | 1.4× |
+| agentic | 296 | 339 | 1.4× |
+| micro-learning | 7 | 8 | 1.4× |
+| framework | 4598 | 5978 | 1.3× |
+| assessment | 2531 | 3196 | 1.3× |
+| evaluation | 2149 | 2791 | 1.3× |
+| outcome | 1696 | 2192 | 1.3× |
+| readiness | 1115 | 1370 | 1.3× |
+| agent | 883 | 1135 | 1.3× |
+| self-efficacy | 560 | 715 | 1.3× |
+| reliance | 542 | 693 | 1.3× |
+| ai competence | 123 | 157 | 1.3× |
+| article 4 | 33 | 40 | 1.3× |
 
 ## 📈 Fastest-Growing Cells
 
 | Cell | Recent | Total | Recent Share |
 |------|--------|-------|--------------|
-| `org-implementation/evaluation` | 10 | 10 | 100% |
-| `org-implementation/survey` | 5 | 5 | 100% |
-| `higher-education/survey` | 17 | 17 | 100% |
+| `org-implementation/evaluation` | 11 | 11 | 100% |
+| `org-implementation/survey` | 7 | 7 | 100% |
+| `higher-education/survey` | 18 | 18 | 100% |
 | `higher-education/experiment` | 2 | 2 | 100% |
 | `lifelong-learning/survey` | 5 | 5 | 100% |
 | `compliance/experiment` | 1 | 1 | 100% |
 | `org-implementation/experiment` | 1 | 1 | 100% |
 | `sme-training/survey` | 3 | 3 | 100% |
 | `generative-ai-skills/survey` | 1 | 1 | 100% |
-| `k12-education/survey` | 2 | 2 | 100% |
+| `k12-education/survey` | 3 | 3 | 100% |
 | `k12-education/experiment` | 1 | 1 | 100% |
 | `professional-education/experiment` | 1 | 1 | 100% |
 | `adoption-behavior/experiment` | 1 | 1 | 100% |
-| `attitudes-trust/survey` | 29 | 31 | 94% |
-| `compliance/evaluation` | 11 | 12 | 92% |
+| `learning-design/experiment` | 1 | 1 | 100% |
+| `attitudes-trust/survey` | 30 | 32 | 94% |
 
 ## What This Means for the ALaaS Research Program
 

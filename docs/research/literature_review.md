@@ -1,7 +1,7 @@
 # AI-Literacy Research — Literature Review
 
 **Generated:** 2026-12-30  
-**Corpus:** 21,823 papers across 20 categories
+**Corpus:** 21,847 papers across 20 categories
 
 > Synthesis of the AI-literacy research corpus. Category insights are drawn from title/abstract analysis of the papers themselves.
 
@@ -11,14 +11,14 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | AI Literacy Constructs & Models | 2156 |
-| 2 | AI Literacy Pedagogy | 1891 |
+| 1 | AI Literacy Constructs & Models | 2170 |
+| 2 | AI Literacy Pedagogy | 1899 |
 | 3 | Compliance & AI Act | 1698 |
 | 4 | Attitudes, Trust & Acceptance | 1463 |
 | 5 | Learning Design & Curriculum | 1319 |
 
 **Time span:** 1984–2026 (median year 2013)
-**Dominant aspects:** Method (7528), Theory (4455), Application (3552)
+**Dominant aspects:** Method (7544), Theory (4462), Application (3552)
 
 ---
 
@@ -29,12 +29,12 @@ Categories ranked by a momentum score combining recent output density with year-
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Assessment | 1275 | 952 | 224 | +325.0% | 75% | 79.3 |
-| Ai Literacy Construct | 2156 | 1518 | 422 | +259.7% | 70% | 126.5 |
-| Ai Literacy Pedagogy | 1891 | 1224 | 422 | +190.0% | 65% | 102.0 |
+| Ai Literacy Construct | 2170 | 1531 | 423 | +261.9% | 71% | 127.6 |
+| Ai Literacy Pedagogy | 1899 | 1226 | 427 | +187.1% | 65% | 102.2 |
 | Org Implementation | 1153 | 782 | 276 | +183.3% | 68% | 65.2 |
 | Compliance | 1698 | 1151 | 409 | +181.4% | 68% | 95.9 |
 | Teacher Ai Literacy | 963 | 651 | 235 | +177.0% | 68% | 54.2 |
-| Workforce Upskilling | 1247 | 792 | 292 | +171.2% | 64% | 66.0 |
+| Workforce Upskilling | 1249 | 794 | 292 | +171.9% | 64% | 66.2 |
 | Program Evaluation | 1289 | 764 | 288 | +165.3% | 59% | 63.7 |
 | Learning Design | 1319 | 816 | 311 | +162.4% | 62% | 68.0 |
 | Generative Ai Skills | 1242 | 758 | 294 | +157.8% | 61% | 63.2 |
@@ -87,13 +87,13 @@ Top venues by paper count (where present in the metadata):
 
 | Venue | Papers |
 |-------|--------|
-| Zenodo (CERN European Organization for Nuclear Research) | 1508 |
-| SSRN Electronic Journal | 342 |
+| Zenodo (CERN European Organization for Nuclear Research) | 1510 |
+| SSRN Electronic Journal | 343 |
 | Advances in computational intelligence and robotics book series | 232 |
 | Frontiers in Education | 209 |
 | Research Square | 168 |
 | Frontiers in Psychology | 155 |
-| Open Science Framework | 142 |
+| Open Science Framework | 143 |
 | Education Sciences | 139 |
 | Education and Information Technologies | 134 |
 | Lecture notes in computer science | 120 |
@@ -107,7 +107,7 @@ Top venues by paper count (where present in the metadata):
 
 AI-literacy construct research is consolidating frameworks and taxonomies: definitions, dimensions and stage models (e.g. avoidance versus uncritical reliance as extremes) dominate recent output. A consensus definition is still missing — white space for synthesis.
 
-**Corpus size:** 2156 papers
+**Corpus size:** 2170 papers
 
 **Recent papers:**
 
@@ -121,7 +121,7 @@ AI-literacy construct research is consolidating frameworks and taxonomies: defin
 
 Pedagogy papers test teaching methods for AI literacy across settings; the evidence favors hands-on, task-based and critical-reflection approaches over tool-centric instruction.
 
-**Corpus size:** 1891 papers
+**Corpus size:** 1899 papers
 
 **Recent papers:**
 
@@ -205,7 +205,7 @@ Assessment research is fast-moving but fragmented: many self-report scales, few 
 
 Workforce upskilling papers connect AI training to firm outcomes; panel studies (e.g. German establishment data) show training mediates adoption ROI — the empirical backbone of the ALaaS offer.
 
-**Corpus size:** 1247 papers
+**Corpus size:** 1249 papers
 
 **Recent papers:**
 

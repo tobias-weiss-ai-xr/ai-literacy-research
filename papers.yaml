@@ -510255,3 +510255,1442 @@ papers:
     is able to complement it, and what institutions cushion displacement. Policy implications
     for skilling, social protection, and data collection are discussed.'
   venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: Developing a Research-Oriented AI Literacy Framework
+  date: 2026-10
+  url: https://dergipark.org.tr/en/pub/uad/article/2070474
+  category: ai-literacy-construct
+  subcategory: method
+  authors:
+  - Enes Gök
+  - Ercan Yılmaz
+  - Ahmet Cevahir Çınar
+  abstract: 'Yapay zeka, akademik alana giderek daha fazla entegre oldukça, bilimsel
+    araştırma üzerindeki etkisi de önemli ölçüde artmıştır. Bununla birlikte, mevcut
+    okuryazarlık çerçeveleri genellikle araştırma sürecine özel olarak uyarlanmış
+    somut bir rehberlikten yoksundur. Bu çalışma, araştırmacılara ilk çalışma konseptinden
+    bulguların nihai olarak yaygınlaştırılmasına kadar tüm araştırma yaşam döngüsü
+    boyunca destek sağlamak üzere tasarlanmış, araştırmaya odaklı kapsamlı bir yapay
+    zeka okuryazarlığı çerçevesi geliştirerek bu boşluğu gidermeyi amaçlamaktadır.
+    Derinlemesine bir belge analizi ve çeşitli akademik alanları temsil eden yirmi
+    bir uzmanla yapılan yarı yapılandırılmış görüşmeleri içeren iki aşamalı nitel
+    bir metodoloji kullanılarak gerçekleştirilen bu çalışma, araştırma odaklı yapay
+    zeka okuryazarlığının on temel boyutunu ortaya koymaktadır: (1) Yapay Zeka Yetkinliği,
+    (2) Konu Belirleme ve Tasarım, (3) Literatür Taraması, (4) Araştırma Tasarımı,
+    (5) Araştırma Örneklemesi ve Malzemeleri, (6) Veri Toplama, (7) Veri Analizi,
+    (8) Yazma ve Raporlama, (9) Yayınlama ve Değerlendirme ve (10) Araştırma ve Yayın
+    Etiği. Sonuçlar, yapay zekanın yaratıcılık ve verimlilik açısından güçlü bir katalizör
+    işlevi görmesine rağmen, insan inisiyatifinin hâlâ vazgeçilmez olduğunu vurgulamaktadır.
+    Uzmanların ortak görüşü, yapay zekanın bağımsız bir araştırmacıdan ziyade destekleyici
+    bir pedagojik araç veya işbirlikçi bir ortak olarak konumlandırılmasını savunmaktadır.
+    Ayrıca çalışma, yapay zeka halüsinasyonları, veri gizliliği sorunları ve algoritmik
+    önyargı gibi risklerin ele alınması için radikal şeffaflığın ve özel etik protokollerin
+    uygulanmasının gerekliliğini vurgulamaktadır. Yapay zeka kullanımını yerleşik
+    araştırma gelenekleri içine yerleştiren önerilen çerçeve, üretken yapay zekanın
+    çağdaş akademik uygulamalara etkili bir şekilde entegre edilmesi için yapılandırılmış
+    ve etik temelli bir yaklaşım sunmaktadır.'
+  venue: Üniversite Araştırmaları Dergisi
+- title: Ethical AI Literacy for Young Language Learners in Italian Lower Secondary
+    Schools
+  date: 2026-12
+  url: https://ojs.uniba.it/index.php/glottodidattica/article/view/2770
+  category: ai-literacy-construct
+  subcategory: theory
+  authors:
+  - Simona Scanni
+  abstract: 'The rapid diffusion of generative Artificial Intelligence (GenAI) in
+    English as a Foreign Language (EFL) education presents transformative opportunities
+    and unique ethical challenges. This is particularly evident in lower secondary
+    schools, where learners are predominantly under 14 (aged 11–14) and subject to
+    stringent legal protections. While AI literacy is increasingly recognised as a
+    key competence, few frameworks address the specific needs of young language learners
+    and their teachers in contexts requiring adherence legislative frameworks. This
+    paper proposes an Ethical AI Literacy Framework for Young EFL Learners, specifically
+    designed for the Italian lower secondary school context as a national operationalisation
+    of broader European policies. Drawing on existing definitions of AI literacy and
+    the Guidelines for the Use of Artificial Intelligence in Educational Institutions
+    issued by the Italian Ministry of Education and Merit, the framework is developed
+    through a transparent conceptual-analytic procedure and grounded in sociocultural,
+    communicative, and critical-literacy theory. It encompasses three dimensions:
+    creative literacy, guiding the use of AI to support imagination and linguistic
+    production; critical literacy, developing the ability to evaluate AI-generated
+    linguistic outputs and bias; and ethical literacy, fostering awareness of legal
+    responsibilities, privacy, and academic integrity. The framework provides actionable,
+    conceptual strategies for responsible AI integration, including graduated teacher-mediated
+    access modalities, scaffolded CEFR A1–A2 activities, teacher AI literacy, digital
+    citizenship education, and co-designed school policies. By positioning AI as a
+    catalyst for critical thinking, creativity, and ethical reflection instead of
+    a shortcut, this framework offers practical guidance for teachers, policymakers,
+    and researchers seeking to balance innovation with learner protection.'
+  venue: Studi di glottodidattica
+- title: 'Human–AI Collaboration in English Language Teaching: A Narrative Review
+    of Pedagogical Models, Teacher Roles, and Teacher AI Literacy (2020–2026)'
+  date: 2026-12
+  url: https://journal.iaincurup.ac.id/index.php/english/article/view/19334
+  category: ai-literacy-pedagogy
+  subcategory: theory
+  authors:
+  - Devi Anggraeni
+  - Sela Wibagasdia Elfat
+  - Hanura Febriani
+  abstract: 'Reviews of artificial intelligence (AI) in English language teaching
+    (ELT) have mapped which tools support which language skills, yet they seldom examine
+    how teachers and AI divide pedagogical work or what teachers must know to lead
+    that division. This narrative review, reported against the SANRA quality criteria,
+    synthesises 56 ELT-specific sources (8 reviews, 3 conceptual papers and 45 empirical
+    studies) published between January 2020 and October 2026. Sources were located
+    through structured searches of Scopus, Web of Science, ERIC and Google Scholar,
+    screening of the reference lists of five anchoring systematic reviews, and citation
+    chasing, and were analysed through deductive–inductive reflexive thematic synthesis.
+    Three findings are reported. First, reported collaborative practices can be classified,
+    using explicit decision rules, into three configurations that differ in who interacts
+    with the AI and where teacher judgement is exercised: AI as a teacher-directed
+    back-stage tool, AI as a learning partner within teacher-designed tasks, and AI
+    as a co-designer or co-assessor whose judgements the teacher verifies. Second,
+    teacher AI literacy for ELT is synthesised into seven dimensions arranged in foundational,
+    integrative and cross-cutting layers; it is measured mostly by self-report and
+    developed through short pre-service interventions, leaving a gap between enthusiasm
+    and competence. Third, gains in speaking, writing, pronunciation and engagement
+    are most consistent when teachers frame, monitor and verify AI use; apparently
+    contradictory results are explained by learner proficiency, task structure, type
+    of outcome measure and study duration. The review proposes a Teacher-in-the-Loop
+    Collaboration Framework, formulates a principle of literacy-bounded AI autonomy,
+    and discusses implications for Indonesian ELT, where uneven infrastructure and
+    institutional guidance shape which configurations are feasible.'
+  venue: 'ENGLISH FRANCA: Academic Journal of English Language and Education'
+- title: What do AI-TPACK instruments really measure? A systematic review of validity
+    evidence and the nomological network
+  date: 2026-01
+  url: https://journal.privietlab.org/index.php/JMER/article/view/2341
+  category: assessment
+  subcategory: method
+  authors:
+  - Sahara Putri Dahlan
+  abstract: 'Artificial Intelligence (AI) has generated numerous extensions of Technological
+    Pedagogical Content Knowledge (TPACK), yet their measurement evidence remains
+    insufficiently evaluated. Following PRISMA 2020, this systematic review searched
+    Semantic Scholar, ERIC, and Crossref in October 2026, identifying 175 journal
+    articles: 25 measurement studies, 33 framework studies (Strand A), and 121 quantitative
+    applications (Strand B), with four overlapping. Measurement quality was assessed
+    using established testing standards and COSMIN criteria, while quantitative findings
+    were mapped. Of 25 instruments, 22 relied on self-report, ten used non-TPACK labels,
+    and none assessed contextual knowledge. Only four demonstrated sufficient structural
+    validity; two examined unspecified invariance levels, and none investigated response
+    processes or score-use consequences. Framework extensions emphasized ethics (21/33),
+    human-AI collaboration, and generative AI, although only seven incorporated empirical,
+    expert-consensus, or design evidence. Most quantitative studies (82.6%) were cross-sectional.
+    AI literacy, self-efficacy, and institutional support emerged as consistent correlates,
+    while acceptance and intention dominated outcomes. Only five of 20 interventions
+    included comparison groups. Evidence connecting AI-TPACK to observed teaching
+    and student outcomes remained limited, with conflicting lesson-plan findings.
+    Future research should prioritize clearer constructs, performance-based assessments,
+    measurement invariance, and longitudinal or experimental designs linking competencies
+    to classroom practice and student learning outcomes.'
+  venue: 'RePEc: Research Papers in Economics'
+- title: Evaluation of the Impact of Google Education Utilization Training to Increase
+    Elementary School Teacher Productivity
+  date: 2025-12
+  url: https://doi.org/10.31763/iota.v5i4.1099
+  category: program-evaluation
+  subcategory: method
+  authors:
+  - Mei Lenawati
+  - Dimas Setiawan
+  - Ridho Pamungkas
+  abstract: 'This Community Service activity aims to evaluate the impact of training
+    on the use of Google Education on improving the productivity of elementary school
+    teachers. The training has been conducted eight times at each of three partner
+    schools, each of which shares a similar background: the low utilization of information
+    technology in learning management and school administration. The method used in
+    this activity included practice-based training and quantitative evaluation with
+    a pre-test and post-test design. The participants were 35 elementary school teachers.
+    The evaluation instruments were a teacher productivity questionnaire and a skills
+    observation sheet. The evaluation results showed significant improvements in digital
+    classroom management, developing learning materials, and creating online evaluations.
+    The Google Education training has been proven to have a positive impact on elementary
+    school teacher productivity. This activity is expected to serve as a reference
+    for developing programs based on educational technology.'
+  venue: Internet of Things and Artificial Intelligence Journal
+- title: Training on the Development of Innovative Digital Learning Media to Improve
+    Elementary School Teachers' Technology Literacy
+  date: 2026-12
+  url: https://proceeding.unram.ac.id/index.php/pepadu/article/view/3932
+  category: program-evaluation
+  subcategory: method
+  authors:
+  - Siti Istiningsih
+  - I Ketut Widiada
+  - Nurul Kemala Dewi
+  abstract: The use of technology in elementary school learning has not always been
+    accompanied by teachers' ability to design interactive digital media independently.
+    This community service program aimed to improve the technology literacy and skills
+    of teachers at SDN 14 Cakranegara in developing innovative digital learning media
+    in the form of Augmented Reality (AR)-based quartet cards. The program was carried
+    out in 2026 using a participatory, practice-based approach comprising needs identification,
+    coordination, delivery of material, demonstration, hands-on practice, mentoring,
+    discussion, question-and-answer sessions, and qualitative evaluation. The results
+    show that participants were actively engaged throughout the training, were able
+    to compose the structure and content of quartet cards, and followed the stages
+    of integrating AR elements with the team's mentoring. The resulting products indicate
+    gains in teacher competence in media planning, content management, visual design,
+    and the use of digital devices. The evaluation did not use pre-test and post-test
+    data; therefore, program achievement was determined based on participation, completion
+    of practice tasks, the products developed, and observation during mentoring. This
+    program demonstrates that practice-based training can support the strengthening
+    of teachers' technology literacy and produce media with the potential to be developed
+    for various learning materials.
+  venue: Prosiding PEPADU
+- title: 'Bridging technology and care: integrating web-based PROMs in mental health
+    services for refugees: a study on clinician training and technology adoption'
+  date: 2024-06
+  url: https://doi.org/10.3389/fpsyg.2024.1355588
+  category: program-evaluation
+  subcategory: method
+  authors:
+  - Stine Bjerrum Møeller
+  - Lotte Dich Kring
+  abstract: This study explores the integration of a web-based electronic database
+    technology containing patient-reported outcome measures (PROMs) with electronic
+    health records for refugees with PTSD, emphasizing the systematic inclusion of
+    patient perspectives in clinical decision-making. Our research addresses the notable
+    gap in literature regarding training clinicians for the competent integration
+    of health information technology in healthcare. The training program developed
+    aimed at equipping clinicians, particularly inexperienced with technology, to
+    effectively utilize an electronic PROM system for collecting systematic patient
+    information. Our study is set in the context of the Mental Health Services (MHS)
+    in Denmark, focusing on a specialized clinic for treating trauma-affected refugees.
+    The multidisciplinary team involved in this project reflects a wide range of healthcare
+    professionals. The training program employed a variety of activities over nearly
+    2 years, adapting to feedback and aiming to engage clinicians in continuous improvement
+    processes. Analyzing qualitative data with thematic analysis we interpreted that
+    the training's extended focus on discussion of the implementation process, with
+    limited hands-on experience, potentially reinforced clinicians' hesitations toward
+    new technology, rather than reducing them. Clinicians prioritized immediate concerns
+    over potential long-term benefits. Despite this, their approach reflects a strong
+    commitment to patient welfare and careful evaluation of new practices. Notably,
+    there were also positive engagements with the technology, highlighting its potential
+    in patient care. This study concludes that the successful integration of technology
+    in clinical settings hinges on its alignment with clinicians' workflows, respect
+    for their professional judgment, and clear benefits to patient care.
+  venue: Frontiers in Psychology
+- title: PELATIHAN LEAN OFFICE BERBASIS GOOGLE SPREADSHEET DAN AI GEMINI UNTUK PENGUATAN
+    TATA KELOLA DATA ADMINISTRASI MAYASARI PLAZA
+  date: 2026-12
+  url: https://doi.org/10.70871/jumba.v2i2.36
+  category: program-evaluation
+  subcategory: method
+  authors:
+  - Bakti Alpihuda
+  - Nizam Fikry Akbar
+  abstract: Mayasari Plaza merupakan salah satu pusat perbelanjaan terbesar di Kota
+    Tasikmalaya yang menaungi ratusan unit usaha dan menghasilkan arus data administratif
+    harian yang besar. Observasi awal menunjukkan staf manajerial dan administratif
+    masih mengandalkan entri data manual dan penyalinan silang antar berkas luring
+    yang tidak tersinkronisasi antar divisi, yang dalam perspektif Lean Office dikategorikan
+    sebagai silo data dan pemborosan overprocessing. Kegiatan pengabdian berskema
+    Penerapan Teknologi Tepat Guna (PTTG) ini bertujuan meningkatkan pemahaman dan
+    keterampilan dasar staf melalui pelatihan Google Spreadsheet (IMPORTRANGE, QUERY,
+    Data Validation, Conditional Formatting), pendekatan Poka-Yoke digital, dan pemanfaatan
+    AI Gemini sebagai asisten klerikal. Metode berupa workshop hands-on dengan pendekatan
+    Problem-Based Learning pada 18 Juli 2026 di Laboratorium Komputer Universitas
+    Mayasari Bakti, diikuti 12 staf lintas divisi dan dipraktikkan pada dataset simulasi.
+    Kebutuhan awal dijajaki melalui formulir pendaftaran (11 responden), sedangkan
+    pembelajaran dievaluasi pada Kirkpatrick Level 2 melalui tes objektif sembilan
+    butir setelah workshop yang diisi oleh 8 peserta. Hasil penjajakan menunjukkan
+    9 dari 11 responden tidak pernah menggunakan Google Spreadsheet dan pemahaman
+    awal Lean Office berada pada kategori sangat rendah (rerata 1,18 dari skala 5).
+    Capaian tes pascapelatihan memiliki rerata 66,7 dari 100 (rentang 44,4–77,8);
+    3 peserta berkategori baik, 3 cukup, dan 2 perlu penguatan. Butir konsep Zero
+    Manual Entry, peran AI, dan penyusunan prompt dijawab benar oleh seluruh pengisi
+    tes, sedangkan butir IMPORTRANGE dan QUERY dijawab benar oleh 25,0% pengisi tes
+    sehingga menjadi prioritas penguatan pada tahap pendampingan. Instrumen penjajakan
+    dan tes akhir berbeda sehingga hasilnya tidak dibandingkan sebagai peningkatan.
+    Kegiatan menghasilkan template simulasi, modul materi, dan kanal pendampingan
+    yang dapat menjadi dasar penguatan tata kelola data administrasi mitra. Lean Office
+    Training Using Google Spreadsheet and AI Gemini to Strengthen Administrative Data
+    Management at Mayasari Plaza. Mayasari Plaza is one of the largest shopping centers
+    in Tasikmalaya City, housing hundreds of business units and generating a substantial
+    daily volume of administrative data. Preliminary observation found that managerial
+    and administrative staff still relied on manual data entry and unsynchronized
+    cross-divisional copy-paste between offline files, which a Lean Office perspective
+    classifies as data silos and overprocessing waste. This community service activity,
+    under the Appropriate Technology Application (PTTG) scheme, aimed to improve staff
+    understanding and basic skills through Google Spreadsheet training (IMPORTRANGE,
+    QUERY, Data Validation, Conditional Formatting), a digital Poka-Yoke approach,
+    and AI Gemini as a clerical assistant. The method was a hands-on workshop with
+    a Problem-Based Learning approach held on 18 July 2026 at the Computer Laboratory
+    of Universitas Mayasari Bakti, attended by 12 staff members from several divisions
+    and practiced on a simulated dataset. Initial needs were assessed with a registration
+    questionnaire (11 respondents), while learning was evaluated at Kirkpatrick Level
+    2 with a nine-item objective test completed by 8 participants after the workshop.
+    The needs assessment showed that 9 of 11 respondents had never used Google Spreadsheet
+    and that self-rated understanding of Lean Office was very low (mean 1.18 on a
+    5-point scale). The post-training test had a mean score of 66.7 out of 100 (range
+    44.4–77.8); 3 participants were in the good category, 3 in the fair category,
+    and 2 needed further reinforcement. Items on the Zero Manual Entry concept, the
+    role of AI, and prompt construction were answered correctly by all test takers,
+    whereas items on IMPORTRANGE and QUERY were answered correctly by only 25.0% of
+    test takers and thus became a priority for reinforcement during mentoring. Because
+    the needs-assessment questionnaire and the final test used different instruments,
+    their results are not compared as an improvement. The activity produced a simulation
+    template, training modules, and a mentoring channel that can serve as a basis
+    for strengthening the partner's administrative data management.
+  venue: Jurnal Bakti kepada Masyarakat
+- title: Future-Proofing the IT workforce- The Role of Reskilling in IT Industry 5.0
+    Era
+  date: 2026-01
+  url: https://doi.org/10.1504/ijams.2026.157499
+  category: workforce-upskilling
+  subcategory: theory
+  authors:
+  - Sumaira Jaan
+  - Swati Sisodia
+  abstract: The Information Technology (IT) Industry is at the brink of a new era
+    powered by advancements in Artificial Intelligence (AI) demanding major up-skilling
+    and reskilling across hard as well as soft skills. This study attempts to empirically
+    analyse the effect of reskilling on the performance and retention rate of employees
+    in the IT sector with special reference to the National Capital Region (NCR) Delhi.
+    Surveying 400 IT professionals and shows that reskilling programs lead to better
+    performance on the job as well as stronger intentions to remain with the organisation.
+    Two of the key outcomes underscore that technical competencies (e.g., data and
+    AI capabilities) needed to complement holistic skills (critical thinking, problem-solving
+    and emotional intelligence). This study supports the argument that the combination
+    of those skills highlights increased creativity, involvement and commitment from
+    employees, ultimately reflecting Industry 5.0's focus on human-machine collaboration.
+    The relationships between reskilling, performance and retention are only modestly
+    associated, in addition to demonstrating the importance of ongoing skill development.
+    This study aids in making clear long-term employee retention strategies that provide
+    value by demonstrating the need for all types of skill enhancement to stay competitive
+    and innovative in IT.
+  venue: International Journal of Applied Management Science
+- title: AI in Education and Workforce Development
+  date: 2026-12
+  url: https://doi.org/10.4018/979-8-3373-8147-3.ch001
+  category: org-implementation
+  subcategory: method
+  authors:
+  - Shrey Mishra
+  abstract: Artificial intelligence is rapidly transforming learning and the workforce,
+    but when it comes to real change, technology alone won't be enough. We need to
+    rethink the teaching process, prepare organizations, and build strong AI literacy.
+    I believe this review addresses recent literature on how educational institutions
+    and organizations can manage AI to teach, learn, and retrain people. In my observation
+    of the results, good AI literacy is a combination of basic concepts and practical
+    applications that persist. It helps both students and teachers become competent
+    in technology and think critically about it. These competency frameworks include
+    literacy models at different levels, ethical choice-making models, and area-specific
+    skill maps. They emphasize issues like working with bias, being transparent, and
+    implementing AI responsibly. Programs that are larger, involve mentors, and involve
+    group learning appear to be more effective than short-term training. To truly
+    incorporate AI into schools or other institutions, more than just technology is
+    required.
+  venue: Advances in computational intelligence and robotics book series
+- title: 'The Impact of AI on Worker Productivity: A Systematic Literature Review'
+  date: 2025-09
+  url: https://doi.org/10.1109/i-pact65952.2025.11308023
+  category: org-implementation
+  subcategory: method
+  authors:
+  - Moses Laksono Singgih
+  - Akhmad Saladin Noufridhan Arzhanie
+  - Faridah Rahma Yasnita
+  abstract: Artificial intelligence (AI) has become a significant force in transforming
+    the world of work, especially in increasing workforce productivity. This literature
+    review aims to examine the impact of AI technologies, including machine learning,
+    neural networks, and intelligent systems, on worker performance across various
+    sectors. We conducted an in-depth analysis of 25 open-access articles from the
+    Scopus database using a systematic literature review (SLR) approach based on the
+    PRISMA framework. The study's results indicate that AI can enhance productivity
+    by automating technical processes, enabling predictive monitoring, and facilitating
+    datadriven decision-making. However, implementation challenges persist, including
+    resistance to change, limited digital literacy, and ethical concerns. This study
+    offers a comprehensive understanding of the drivers, barriers, and future trends
+    of AI implementation in enhancing worker productivity, providing a strategic foundation
+    for organizations and stakeholders to design an adaptive and sustainable work
+    ecosystem.
+  venue: Innovations in Power and Advanced Computing Technologies (i-PACT)
+- title: 'Tracking AI Diffusion in Canada: Business Adoption, Worker Use, and Labour
+    Market Implications'
+  date: 2026-12
+  url: https://csls.ca/research/tracking-ai-diffusion-in-canada/
+  category: org-implementation
+  subcategory: systems
+  authors:
+  - Alisaleh Shariati
+  abstract: This report combines Canadian business surveys, worker surveys, AI platform
+    activity and occupational exposure measures to examine the spread and intensity
+    of artificial intelligence use. It documents rapid but uneven adoption across
+    firms, workers, industries and locations. The analysis compares Canada internationally
+    and considers task use, barriers, training, organizational adjustment and expected
+    employment effects, emphasizing integration and intensity as well as adoption
+    rates.
+  venue: 'RePEc: Research Papers in Economics'
+- title: Investigating Perceived Enablers and Barriers Influencing AI Adoption in
+    Accounting Practices in Kwazulu-Natal
+  date: 2026-12
+  url: https://doi.org/10.36096/ijbes.v8i9.1761
+  category: org-implementation
+  subcategory: method
+  authors:
+  - Simthembile Ngcubhe
+  - Manjit Kour
+  - Danie Schutte
+  abstract: The study explores the perceived enablers and barriers influencing the
+    adoption of artificial intelligence in accounting practices among professional
+    accountants in KwaZulu-Natal, addressing the limited context-specific evidence
+    in South Africa. Existing research highlights artificial intelligence benefits
+    in improving efficiency, decision-making, and audit quality, but largely reflects
+    global perspectives, with limited focus on regional realities and contextual disparities
+    in developing countries. The study employs an interpretivist qualitative approach.
+    Data were collected through face-to-face semi-structured interviews with 20 purposively
+    selected professional accountants. Data were analysed using thematic analysis
+    guided by a structural framework aligned with the Technology Acceptance Model.
+    The study’s results report a strong perceived usefulness of artificial intelligence
+    in enhancing efficiency, accuracy, strategic decision-making, audit quality and
+    advisory services. However, adoption is constrained by technological complexity,
+    poor data governance, resistance to change, digital skills shortages, financial
+    limitations and uneven provincial digital readiness. The study indicates the need
+    for targeted training, improved digital infrastructure, and policy interventions
+    to support equitable AI adoption across firms, especially in resource-constrained
+    environments. The present study contributes by extending the technology acceptance
+    model through the inclusion of contextual moderating factors, offering a comprehensive,
+    region-specific understanding of artificial intelligence adoption in accounting
+    within a developing economy.
+  venue: International Journal of Business Ecosystem and Strategy (2687-2293)
+- title: 'The Heterogeneous Diffusion of AI: Individuals, Organisations, and Adoption
+    Barriers'
+  date: 2026-06
+  url: https://195.220.190.85/GREDEG-WP-2026-16.pdf
+  category: org-implementation
+  subcategory: application
+  authors:
+  - Hankui Wang
+  - Jiachen Yi
+  - Philipp Harting
+  abstract: 'Artificial Intelligence (AI) is adopted far faster by individuals than
+    by organisations, yet most diffusion models treat both populations as homogeneous
+    and independent. We develop an extended Bass model with heterogeneous archetypes,
+    bidirectional cross-group spillovers, endogenous barrier decay, and productivity
+    feedback. Base parameters are estimated from survey data on individual and organisational
+    AI adoption across 45 countries (2020-2025); the extended model is calibrated
+    and simulated over ten years. Two findings emerge: cross-group spillover from
+    individual to organisational adoption is the dominant diffusion accelerator in
+    the cross-country evidence, while within-group imitation is undetectable in the
+    current two-year panel; and heterogeneity generates a 5.2-year spread across firm
+    archetypes in time to 50% adoption, capturing most of the 6-year empirical firm-size
+    gap. The calibrated model simulates overall organisational AI adoption reaching
+    50% by 2029 and 74% by 2033 under the benchmark calibration, translating into
+    sustained productivity growth. Education and training delivers the largest adoption
+    gain per unit of intervention intensity, while direct subsidies most effectively
+    narrow the adoption gap between large and small firms.'
+  venue: 'RePEc: Research Papers in Economics'
+- title: 'From scientific systems to artificial intelligence adoption: knowledge,
+    innovation and technological change in Latin America'
+  date: 2026-01
+  url: https://doi.org/10.26481/dis.20261028fv
+  category: org-implementation
+  subcategory: application
+  authors:
+  - Fernando Esteban Vargas Cuevas
+  abstract: This doctoral dissertation seeks to make an empirical contribution to
+    the study of knowledge, innovation, and technological change in Latin America.It
+    examines why scientific output, firmlevel innovation efforts, and frontier technologies
+    do not automatically translate into stronger innovation capabilities and productivity
+    growth in the region.The chapters of this thesis are unified by an empirical effort
+    to understand the conditions under which knowledge and technology become usable
+    capabilities in firms and innovation systems.Chapter 2 investigates science-industry
+    linkages in Latin America, showing that research departments connected to more
+    diverse knowledge sources collaborate more intensively with firms.Chapter 3 presents
+    the Harmonized Latin American Innovation Surveys database (LAIS), a multi-country
+    firm-level dataset that facilitates comparative research on innovation in the
+    region.Chapter 4 uses LAIS to identify the main innovation strategies followed
+    by Latin American firms, showing both overlap with and differences from strategies
+    documented in European firms.None of the identified strategies is strongly science-or
+    research-oriented, while an open management innovation strategy appears distinctive
+    to Latin America.Chapter 5 also uses LAIS and examines how economic uncertainty
+    affects innovation investment, finding that uncertainty discourages participation
+    in innovation and shifts investment away from tangible upgrading.Chapter 6 turns
+    to artificial intelligence by studying machine-learning adoption in Argentine
+    manufacturing firms, showing that adoption is rare and strongly associated with
+    prior digital complements.Chapter 7 provides experimental evidence on executive
+    AI training, showing that implementation-oriented training affects firms' experimentation,
+    productive use of AI, and internal capability building.v Nederlandse SamenvattingDit
+    proefschrift beoogt een empirische bijdrage te leveren aan de studie van kennis,
+    innovatie en technologische verandering in Latijns-Amerika.Het onderzoekt waarom
+    wetenschappelijke output, innovatie-inspanningen op bedrijfsniveau en frontier-technologieën
+    zich niet automatisch vertalen in sterkere innovatiecapaciteiten en productiviteitsgroei
+    in de regio.De hoofdstukken van dit proefschrift hebben als gezamenlijk doel empirisch
+    te onderzoeken onder welke voorwaarden kennis en technologie bruikbare capaciteiten
+    worden binnen bedrijven en innovatiesystemen.Hoofdstuk 2 onderzoekt de verbindingen
+    tussen wetenschap en industrie in Latijns-Amerika en laat zien dat onderzoeksafdelingen
+    die verbonden zijn met meer diverse kennisbronnen intensiever samenwerken met
+    bedrijven.Hoofdstuk 3 presenteert de Harmonized Latin American Innovation Surveys
+    database (LAIS), een dataset met gegevens op bedrijfsniveau voor meerdere landen
+    die vergelijkend onderzoek naar innovatie in de regio faciliteert.Hoofdstuk 4
+    gebruikt LAIS om de belangrijkste innovatiestrategieën van Latijns-Amerikaanse
+    bedrijven te identificeren en laat zowel overlap met als verschillen ten opzichte
+    van strategieën die bij Europese bedrijven zijn gedocumenteerd zien.Geen van de
+    geïdentificeerde strategieën is sterk wetenschaps-of onderzoeksgericht, terwijl
+    een innovatiestrategie rond open management onderscheidend lijkt te zijn voor
+    Latijns-Amerika.Hoofdstuk 5 gebruikt eveneens LAIS en onderzoekt hoe onzekerheid
+    op bedrijfsniveau innovatie-investeringen beïnvloedt.Het laat zien dat onzekerheid
+    deelname aan innovatie ontmoedigt en investeringen in materiële innovatieactiva
+    afremt.Hoofdstuk 6 richt zich op kunstmatige intelligentie door de adoptie van
+    machine learning in Argentijnse maakbedrijven te bestuderen, en laat zien dat
+    adoptie zeldzaam is en sterk samenhangt met vooraf bestaande digitale complementariteiten.Hoofdstuk
+    7 levert experimenteel bewijs over AI-training voor topmanagers en laat zien dat
+    implementatiegerichte training, in vergelijking met een cursus gericht op bewustwording
+    over AI, van invloed is op het experimenteren met AI, de toepassing van AI in
+    de bedrijfsvoering en de opbouw van interne capaciteiten.vii This thesis took
+    way longer than I imagined.Along the way, I moved between countries, became a
+    father, and built a life in which the thesis sometimes had to wait but never quite
+    disappeared.Looking back, research, work, friendship, and football are hard to
+    separate.Maastricht connected people from different parts of my life, and those
+    connections kept growing after I left.I have a lot to thank you all for, including
+    helping me finish this.First, my supervisor, Pierre Mohnen.Pierre, I could not
+    have asked for a better supervisor.Your knowledge and judgment have shaped this
+    thesis and the way I work.I have learned just as much from your patience, kindness,
+    and the way you always help others.However slowly things were moving, you kept
+    encouraging me and helping me believe I could finish.Thank you for all of it.My
+    co-supervisor, Gustavo Crespi, was the reason I decided to pursue a PhD.Gustavo,
+    you never suggested that I should.Seeing the rigor and passion with which you
+    conduct research and put it into practice was enough
+  venue: Research Publications (Maastricht University)
+- title: 'Between Training and Implementation: Conclusions From the Google–SGH “Skills
+    of Tomorrow: AI” Programme on Generative AI'
+  date: 2026-11
+  url: https://doi.org/10.15219/em116.1767
+  category: sme-training
+  subcategory: method
+  authors:
+  - Paweł Kubicki
+  - Ewelina Szczech-Pietkiewicz
+  - Ewelina Kędzior
+  abstract: 'Generative artificial intelligence (GenAI) can improve individual productivity,
+    but the transition from acquired AI skills to organisational implementation remains
+    insufficiently understood, particularly in small and medium-sized enterprises
+    (SMEs). This study examines how competencies developed through the Google–SGH
+    Warsaw School of Economics “Skills of Tomorrow: AI” programme are translated into
+    workplace use and organisational adoption. The analysis combines programme survey
+    data with a follow-up survey of 1,072 graduates of the first two editions and
+    13 in-depth interviews with SME programme participants. In the immediate post-course
+    survey, participants rated their confidence after training substantially higher
+    than their retrospectively assessed pre-course confidence, while most follow-up
+    respondents reported frequent professional use and perceived time savings. However,
+    adoption remained concentrated mainly at the level of individual productivity,
+    whereas deeper process integration depended on organisational conditions such
+    as leadership support, autonomy, appropriate tools, clear rules and knowledge
+    sharing. The qualitative findings also suggest that organisational context may
+    shape how individual AI use develops into broader organisational practice. The
+    findings support a multilevel framework for understanding the transition from
+    AI training to organisational implementation and business value.'
+  venue: e-mentor
+- title: 'Drivers of AI adoption and investment intentions: Insights from Irish SMEs'
+  date: 2026-01
+  url: https://www.esri.ie/pubs/WP830.pdf
+  category: sme-training
+  subcategory: method
+  authors:
+  - Marta Alvaro Taús
+  - Keith Fitzgerald
+  - Janez Kren
+  abstract: In this paper, we use novel survey data to consider factors impacting
+    the adoption and intentions to invest in artificial intelligence (AI) by Irish
+    micro-, small-and medium-sized enterprises (SMEs). More specifically, we explore
+    the effects of firm characteristics, barriers to adoption and investment (such
+    as access to finance, security and cost concerns) as well as self-reported knowledge,
+    awareness and understanding of the benefits of AI. We find knowledge-related barriers
+    are informative in explaining differences in current adoption and investment intention
+    rates, whereas operational barriers such as access to finance, security concerns
+    or skills, have a strong impact on shaping future intentions to invest. From a
+    policy-perspective, our results suggest that raising firms' awareness of the benefits
+    of AI to their business and sector, as well as providing a stable and certain
+    regulatory and security environment, can enhance AI take up among SMEs.
+  venue: 'RePEc: Research Papers in Economics'
+- title: 'YandexGPT and GigaChat in teaching English to students of secondary vocational
+    education: the role of prompt engineering and material adaptation'
+  date: 2026-12
+  url: https://doi.org/10.18323/3034-2996-2026-4-67-6
+  category: generative-ai-skills
+  subcategory: method
+  authors:
+  - Е С Шмелева
+  abstract: 'Problem. In the system of secondary vocational education (SVE), difficulties
+    arise in developing foreign-language communicative competence in the context of
+    the digitalisation of education and limited classroom time. Traditional methodologies
+    often fail to take into account the characteristics and professional interests
+    of students, while the potential of generative neural networks remains empirically
+    unverified. This hinders the integration of artificial intelligence (AI) tools
+    into the educational process. Aim. To identify and substantiate the didactic conditions
+    under which the integration of YandexGPT and GigaChat into the English-language
+    teaching process ensures the effective development of com-municative competence
+    and enhances the motivation of SVE students. Methods. Forty-eight second-year
+    students of the College of Innovative Technologies and Entrepreneurship at Vladimir
+    State University (VlSU) participated in the ex-periment. Two Russian generative
+    models were selected according to developed criteria. Prompts were also formulated
+    with the aim of creating grammar exercises, dialogues, arguments for debates and
+    educational texts. Effectiveness was assessed through pedagogical observation,
+    qualitative analysis of the products of learning activity, and comparison of the
+    results. Results. YandexGPT strictly followed the prompt requirements. GigaChat
+    produced formulations that had to be refined. The combined use of both models
+    was accompanied by a noticeable improvement in all three areas: students dis-tinguished
+    Present Perfect and Past Perfect better, formulated counterarguments more successfully
+    and more often identified the main idea of a text. According to feedback, students
+    noted positive changes: increased interest in lessons and reduced anxiety. Conclusions.
+    The combination of two AI tools in the teacher’s work, provided there is competent
+    prompt engineering, critical evaluation and adaptation of the generated material,
+    contributes to enriching the methodological arsenal and assists in implementing
+    a differentiated approach in mixed-ability student groups.'
+  venue: Доказательная педагогика, психология
+- title: 'Educational transformation in Mexican public higher education: Notebooklm,
+    UDL, effective prompt engineering, and source taxonomy'
+  date: 2026-12
+  url: https://doi.org/10.35429/jum.2026.10.21.4.1.10
+  category: generative-ai-skills
+  subcategory: method
+  authors:
+  - Javier Alejandro Granados-Magaña
+  - Sinahí Gabriela Gómez-Campos
+  - Sirigui Garibeth Félix-Pérez
+  abstract: 'This article examines the pedagogical use of NotebookLM in Mexican public
+    higher education through a documentary and technical analysis of institutional
+    materials, academic publications, and guidance on generative artificial intelligence.
+    It discusses the platform''s source-grounded workflow based on Retrieval-Augmented
+    Generation [RAG], its possible connections with Universal Design for Learning
+    [UDL], and a proposed R-C O-F prompting framework. The analysis identifies potential
+    applications in organizing academic sources, preparing multimodal teaching materials,
+    and supporting formative assessment. It also identifies limitations concerning
+    factual verification, instructor oversight, accessibility, and data protection.
+    The findings are analytical rather than experimental: no primary implementation
+    data were collected to quantify time savings, accuracy rates, or learning gains.
+    The article therefore offers a documentary and technical discussion and proposes
+    criteria for responsible institutional adoption.'
+  venue: Revista Gestión Universitaria
+- title: 'Beyond Prompt Engineering: Operationalising Evaluative AI Literacy through
+    Machine Learning Evaluation Methodologies in Further Education'
+  date: 2026-12
+  url: https://doi.org/10.13140/rg.2.2.20250.68805
+  category: generative-ai-skills
+  subcategory: method
+  authors:
+  - Tendai Kwari
+  abstract: ''
+  venue: ''
+- title: 'Thriving in AI‐Mediated Higher Education: How AI Literacy, AI Self‐Efficacy,
+    Academic Self‐Efficacy, Engagement, and Academic Buoyancy Relate to University
+    Students'' Psychological Wellbeing'
+  date: 2026-12
+  url: https://doi.org/10.1111/ejed.71018
+  category: higher-education
+  subcategory: method
+  authors:
+  - Lin Feng Zhu
+  - Bo Wang
+  - 费英秋
+  abstract: As artificial intelligence (AI) becomes more common in higher education,
+    there is growing interest in how students' psychological wellbeing is supported.
+    This study investigated the relationship between AI literacy, AI self‐efficacy,
+    academic self‐efficacy, learning engagement, academic buoyancy, and psychological
+    wellbeing in university students. From the resource perspective, data was collected
+    via a cross‐sectional survey with undergraduate and postgraduate students. Validated
+    questionnaires were used to collect the data. Correlational and multiple regression
+    analysis were conducted. Positive relationships were found between all five predictor
+    variables and psychological wellbeing. In addition, AI literacy, AI self‐efficacy,
+    academic self‐efficacy, learning engagement, and academic buoyancy all predicted
+    psychological wellbeing. However, academic self‐efficacy had the strongest effect
+    on psychological wellbeing. Academic buoyancy and learning engagement had a medium
+    effect, while AI self‐efficacy and AI literacy had the smallest effect. The findings
+    suggest that psychological wellbeing in AI‐enhanced higher education settings
+    is influenced by more than just knowledge of AI and confidence in using AI. Rather,
+    academic and psychological resources are also important. Therefore, it is important
+    that institutions have an integrated approach supporting AI‐related skills, academic
+    self‐efficacy, engagement, and the ability to cope in daily academic situations.
+  venue: European Journal of Education
+- title: 'Trust in AI as Mediator between AI Literacy, AI Experience, Digital Literacy,
+    and University Students’ Academic Outcomes: Evidence from Multidisciplinary Higher
+    Education in Cambodia'
+  date: 2026-12
+  url: https://doi.org/10.13140/rg.2.2.32964.67207
+  category: higher-education
+  subcategory: theory
+  authors:
+  - Doung Dara
+  abstract: ''
+  venue: ''
+- title: 'Exploring the Landscape of Artificial Intelligence in K‐12 Education: A
+    Comprehensive Analysis (1988–2026)'
+  date: 2026-12
+  url: https://doi.org/10.1111/ejed.70992
+  category: k12-education
+  subcategory: method
+  authors:
+  - Mehmet Koçyiğit
+  - Ahmet Göçen
+  abstract: 'Research on artificial intelligence (AI) in K–12 education has expanded
+    rapidly in recent years, with increasing attention to AI literacy and generative
+    AI. To trace this growth and identify changes in research focus, we analysed 1129
+    publications from the Web of Science Core Collection, covering 1988 to 2026 and
+    retrieved on 24 May 2026. The focus was on publication trends, international collaboration,
+    author keywords, thematic development and co‐citation patterns. Only 25 papers
+    were published from 1988 to 2019. Annual output rose from 89 publications in 2022
+    to 404 in 2025. China and the United States had the most joint publications of
+    any country pair while contributions from Sub‐Saharan Africa remained scarce.
+    The most frequent author keywords were AI (427 occurrences), generative AI (135),
+    ChatGPT (82), K–12 education (81) and AI literacy (74). The thematic analysis
+    shows a shift from AI education in 2020–2022 to AI literacy in 2023–2026, while
+    research on generative AI developed alongside established work on AI, school education
+    and educational technology. The co‐citation analysis identified two main strands
+    of scholarship: research on AI literacy and curriculum in K–12 education, and
+    broader AI‐in‐education studies addressing technology acceptance, research methods
+    and early work on generative AI. Whether classroom use of AI improves student
+    learning in K–12 schools is beyond the scope of this bibliometric analysis. Further
+    research should examine how AI practices affect students'' learning across different
+    school contexts and grades.'
+  venue: European Journal of Education
+- title: 'How Economics and Mental Health Shape Black Men''s Lives: An Interview with
+    Bertrand Ngampa'
+  date: 2026-07
+  url: https://doi.org/10.5281/zenodo.21457544
+  category: professional-education
+  subcategory: theory
+  authors:
+  - Lana Reid
+  abstract: 'This interview documents a conversation with Bertrand Ngampa, technology
+    executive, author, entrepreneur, and mental health advocate, about Black men''s
+    mental health, financial literacy, artificial intelligence, entrepreneurship,
+    and economic empowerment. As part of The Male Perspective: Black Men Matter Oral
+    History Collection, the discussion explores how technology and economic education
+    can be leveraged to improve emotional well-being while addressing structural barriers
+    that continue to affect Black communities. The conversation centers on Ngampa''s
+    work developing technology-based mental health resources, including the Ascension
+    app, while also examining the relationship between economic opportunity and psychological
+    wellness. Topics include artificial intelligence, men''s mental health, economic
+    inequality, financial literacy, Black wealth, entrepreneurship, military service,
+    technology, journaling, emotional intelligence, therapy, sports psychology, personal
+    accountability, generational wealth, homeownership, investing, trades, family
+    economics, public policy, and Black history. Ngampa also discusses his forthcoming
+    book, Why Should White Men Have All the Money?, explaining how historical context,
+    financial education, and long-term planning can help Black families build sustainable
+    wealth. As part of The Male Perspective: Black Men Matter oral history series,
+    this interview preserves the perspective of a technology leader whose work bridges
+    behavioral health, financial education, entrepreneurship, artificial intelligence,
+    and community development. The discussion demonstrates how economic security,
+    emotional wellness, and intentional wealth-building strategies can work together
+    to strengthen individuals, families, and future generations.'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: Bridging the Digital Divide for Older Workers Through AI-Enabled Lifelong
+    Learning and Smart Talent Management
+  date: 2026-12
+  url: https://doi.org/10.4018/979-8-2600-6107-7.ch003
+  category: lifelong-learning
+  subcategory: method
+  authors:
+  - Rajeev Lochan Semwal
+  - Nandita Tripathi
+  - Pankaj Kumar Tyagi
+  abstract: In today's fast-changing workplace, AI-driven lifelong learning and smart
+    talent management can help older workers bridge the digital gap. Digital exclusion
+    is a socio-technical issue impacted by access, digital literacy, technological
+    anxiety, age stereotypes, organizational support, system design, and employment
+    options. The chapter covers AI in personalized learning, adaptive platforms, skill
+    gap analysis, reskilling, internal mobility, job redesign, performance management,
+    and knowledge transfer. The ethical challenges include algorithmic age prejudice,
+    privacy, surveillance, openness, accessibility, and human supervision. The chapter
+    presents the AI-Enabled Lifelong Learning Framework for Digital Inclusion of Older
+    Workers (AI-LLDI), which emphasizes inclusive, responsible AI governance, continuous
+    learning, and sustainable workforce results.
+  venue: Advances in computational intelligence and robotics book series
+- title: Intergenerational Intelligence AI as a Bridge for Digital Skill Transfer
+    Across Generations
+  date: 2026-12
+  url: https://doi.org/10.4018/979-8-2600-6107-7.ch005
+  category: lifelong-learning
+  subcategory: theory
+  authors:
+  - K. Vidhya
+  abstract: 'As organizations navigate the dual pressures of an aging global workforce
+    and accelerating digital transformation, a critical question emerges: can artificial
+    intelligence be designed not to displace older workers, but to bridge the generational
+    skills divide? This chapter examines the potential of AI-enabled platforms and
+    tools to facilitate structured, bidirectional knowledge transfer between older
+    and younger employees, positioning older workers as holders of tacit institutional
+    knowledge while supporting their acquisition of digital competencies through adaptive,
+    AI-mediated learning pathways. Drawing on sustainable human resource management
+    (HRM) theory, lifelong learning frameworks, and organizational resilience literature,
+    the chapter develops a conceptual model of intergenerational intelligence, a synthesis
+    of human experiential knowledge and AI-driven skill development that reframes
+    older workers as active contributors to, rather than passive recipients of, digital
+    transformation.'
+  venue: Advances in computational intelligence and robotics book series
+- title: 'Governing AI in Organizations: Corporate Accountability, Regulatory Alignment,
+    and the Societal Dividend'
+  date: 2026-12
+  url: https://doi.org/10.4018/979-8-2600-1081-5.ch007
+  category: compliance
+  subcategory: method
+  authors:
+  - Sang-Yong Oh
+  abstract: This chapter develops a three-tier AI governance framework for organizations,
+    addressing the growing misalignment between AI deployment velocity and governance
+    maturity. The framework integrates internal corporate accountability, regulatory
+    alignment, and societal benefit-sharing (the AI Dividend). Drawing on evidence
+    of AI's asymmetric productivity impacts, automation-wage dynamics, and Korea's
+    AI Basic Act as a governance benchmark, the chapter argues that organizations
+    treating AI governance as mere compliance will face mounting operational and legitimacy
+    risks—epistemic erosion and societal backlash against uncompensated data extraction.
+    The framework operationalizes emerging concepts including epistemic governance
+    and the AI Dividend, demonstrating how integrated three-tier governance functions
+    as competitive advantage while addressing labor market polarization and democratic
+    accountability. The chapter concludes with strategic imperatives for organizational
+    leaders navigating tightening regulatory landscapes and rising societal expectations.
+  venue: Advances in computational intelligence and robotics book series
+- title: AI Safety and Ethical Considerations
+  date: 2025-04
+  url: https://doi.org/10.1007/978-3-031-86091-1_6
+  category: compliance
+  subcategory: theory
+  authors:
+  - Bidyut Sarkar
+  - Rudrendu Kumar Paul
+  abstract: ''
+  venue: Springer eBooks
+- title: 'Trustworthy AI: A Zero-Trust Architecture for LLM Integration and Agentic
+    AI in Enterprise Environments'
+  date: 2026-09
+  url: https://doi.org/10.1109/cyber-ai70573.2026.11755211
+  category: compliance
+  subcategory: method
+  authors:
+  - Dayanand Ram
+  abstract: As large language models (LLMs) and agentic AI systems transition from
+    experimental pilots to core enterprise infrastructure, they introduce an unprecedented
+    attack surface. Traditional security perimeters fail when confronted with non-deterministic
+    models that process instructions and data within the same channel. This paper
+    presents a Zero-Trust AI (ZTAI) architecture designed to securely integrate commercial
+    and open-weight LLMs into corporate environments. The framework shifts governance
+    from static documentation to dynamic, real-time telemetry. It enables organizations
+    to maintain strict data sovereignty, neutralize advanced prompt injection attacks,
+    and achieve compliance with global mandates such as the EU AI Act.
+  venue: International Conference on Cybersecurity and AI-Based Systems (Cyber-AI)
+- title: 'Navigating the Regulatory Maze: Harmonizing AI and Cybersecurity Standards
+    Across Jurisdictions'
+  date: 2025-12
+  url: https://doi.org/10.5281/zenodo.17954221
+  category: compliance
+  subcategory: method
+  authors:
+  - Barlow, Erich
+  abstract: This white paper explores the complex landscape of artificial intelligence
+    (AI) and cybersecurity regulation, focusing on the challenges organizations face
+    in complying with multiple overlapping frameworks such as the EU AI Act, NIST
+    AI Risk Management Framework (RMF), and ISO/IEC standards. It highlights the burden
+    of managing divergent compliance obligations across jurisdictions and industries,
+    particularly as organizations strive to address requirements around risk management,
+    technical documentation, data protection, transparency, and post-market monitoring.
+    The paper advocates for a harmonized approach to AI governance, proposing the
+    integration of leading frameworks and standards to streamline compliance processes,
+    reduce redundancies, and support responsible AI adoption. Key methodologies discussed
+    include the use of a comparative matrix to map AI lifecycle phases to relevant
+    control domains, the BIACS control set for comprehensive oversight, and the creation
+    of a Minimum Viable Conformity Package (MVCP) to ensure robust risk management
+    and operational effectiveness. A phased roadmap for adoption, metrics for ongoing
+    assurance, and strategies for regional regulatory alignment are also detailed.
+    By adopting these harmonized practices, organizations can achieve an "assess once,
+    comply many" strategy, enabling greater efficiency, agility, and confidence in
+    deploying AI solutions across a rapidly evolving regulatory environment.
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'Artificial Intelligence and Conflict Management in School Context: Challenges,
+    Opportunities, and Practical Applications'
+  date: 2026-01
+  url: https://doi.org/10.4236/ce.2026.175047
+  category: compliance
+  subcategory: method
+  authors:
+  - Abílio Afonso Lourenço
+  - Sabina Nunes Valente
+  - Maria Olímpia Paiva
+  abstract: The growing integration of digital technologies into teenagers’ daily
+    lives has profoundly transformed social interaction dynamics in school settings,
+    giving rise to new forms of conflict and intensifying existing challenges. This
+    study adopts a narrative review approach, based on a purposive selection of interdisciplinary
+    literature, to construct a conceptual synthesis of conflict management in school
+    contexts. The widespread use of mobile devices, social networks, and artificial
+    intelligence-based systems contributes to the emergence of hybrid conflicts that
+    develop simultaneously in online and face-to-face contexts. Hybrid conflicts are
+    understood as conflict dynamics that emerge and evolve across both online and
+    face-to-face contexts, with interactions in digital environments influencing and
+    amplifying tensions in physical school settings, and vice versa. In this scenario,
+    traditional conflict management models prove insufficient, requiring the integration
+    of approaches that articulate socioemotional competencies and emerging technologies.
+    The study analyses the role of artificial intelligence in understanding, preventing,
+    and mediating school conflicts. Building on empirical evidence that underscores
+    the importance of socioemotional competencies in behavior regulation and the promotion
+    of constructive conflict resolution strategies, it discusses how artificial intelligence
+    systems can operationalize processes such as conflict pattern detection, emotion
+    analysis, and support for interpersonal mediation. Practical classroom application
+    examples are presented, including non-violent communication-based mediating chatbots,
+    language analysis systems for early detection of conflict escalation, and immersive
+    environments for socioemotional skills training. Additionally, practical implications
+    and ethical dilemmas associated with the use of artificial intelligence in educational
+    contexts are discussed, with special attention to privacy, algorithmic transparency,
+    and the central role of human relationships. It is concluded that artificial intelligence,
+    when used ethically and integrated with student-centered pedagogical approaches,
+    constitutes a promising tool for promoting more positive, collaborative, and emotionally
+    regulated school environments, complementing, without replacing, the role of human
+    interactions in conflict management.
+  venue: Creative Education
+- title: Analysis of the case law establishing circumstances of illegal distribution
+    of generative content created using artificial intelligence
+  date: 2024-11
+  url: https://doi.org/10.25136/2409-7136.2024.11.72540
+  category: compliance
+  subcategory: method
+  authors:
+  - Бодров Николай Филиппович
+  - Antonina Konstantinovna Lebedeva
+  abstract: The authors consider various cases from judicial and investigative practice
+    related to the illegal distribution and use of generative content created using
+    artificial intelligence technologies. Special attention is paid to the issues
+    of proving the falsification of digital products created by neural networks, including
+    voice and graphic deepfakes. The legal and technological aspects of the use of
+    such evidence in court proceedings are analyzed. The authors also emphasize that
+    there is no legal definition of a deepfake in the current legislation, and without
+    this it is not possible to talk about the modernization of domestic legislation.
+    Taking into account the pace of development of artificial intelligence technologies,
+    it is necessary to define legally the deepfake. In the context of the rapid development
+    of artificial intelligence technologies, it is necessary to regulate the deepfakes,
+    taking into account the legal gaps that accompany the current level of artificial
+    intelligence development and threats that are already real, which is confirmed
+    by the considered judicial practice. The necessity of creating a data set for
+    conducting experimental phonoscopic studies of phonograms with recordings cloned
+    using neural networks of voices is substantiated. The methodological basis of
+    the research is the universal dialectical method, general scientific (description,
+    comparison, generalization, modeling, etc.) and private scientific methods. The
+    novelty of the research lies in the identification and systematization of key
+    problems related to the conduct of forensic examinations and the legal regulation
+    of generative content. The paper presents recommendations for improving legislative
+    norms and expert methods (using the example of forensic phonoscopic examination),
+    including the need to create specialized databases and scientific and methodological
+    approaches for the study of generative content. The conclusions of the article
+    emphasize the importance of developing standards for diagnosing the use of generative
+    artificial intelligence in the creation of digital products, as well as the need
+    to improve the skills of experts conducting forensic examinations in relation
+    to such objects. The obtained results can be used to form more effective mechanisms
+    of legal response to the challenges associated with artificial intelligence technologies.
+  venue: Юридические исследования
+- title: 'Bridging Generational Divides in AI Utilization: Insights into Self-Efficacy
+    and Adoption Among Gen X and Gen Y within Malaysian Human Resource Consultancies'
+  date: 2025-12
+  url: https://doi.org/10.2991/978-94-6463-968-1_8
+  category: attitudes-trust
+  subcategory: systems
+  authors:
+  - Thiam Yong Kuek
+  - Yuen-Onn Choong
+  - Saw Chin Khor
+  abstract: This conceptual study examined the impact of artificial intelligence (AI)
+    self-efficacy on attitudes and intentions to adopt AI among human resource (HR)
+    practitioners in Malaysian HR consultancy firms, with a specific focus on Generations
+    X and Y. Given the rapid expansion of Malaysia’s HR consultancy sector driven
+    by technological advancements and rising demand across industries, understanding
+    AI adoption is considered crucial. The study extended the Technology Acceptance
+    Model (TAM) by introducing AI self-efficacy as a predictor of attitudes toward
+    AI and subsequent adoption intentions. AI self-efficacy, defined as confidence
+    in using AI systems, played a significant role in shaping HR practitioners’ attitudes
+    and behaviours toward AI technologies. A cross-sectional quantitative design will
+    be employed, using partial least squares structural equation modelling (PLS-SEM)
+    to analyse data collected from at least 200 h practitioners across Generation
+    X and Generation Y. The findings will provide valuable insights into how AI self-efficacy
+    influences AI adoption and offers implications for enhancing training programs
+    and organizational support to foster a more positive AI adoption environment in
+    Malaysian HR consultancy firms.
+  venue: Advances in Economics, Business and Management Research
+- title: 'How does technological anxiety affect teachers’ self-efficacy in AI competence:
+    the mediating role of work engagement and the moderating role of social support'
+  date: 2026-05
+  url: https://doi.org/10.1007/s10639-026-14036-7
+  category: attitudes-trust
+  subcategory: theory
+  authors:
+  - Qun Lin
+  - Qing Zhou
+  - Qian Long
+  abstract: ''
+  venue: Education and Information Technologies
+- title: 'The Use of Artificial Intelligence in Interior Design Education: An Investigation
+    Through the Technology Acceptance Model'
+  date: 2026-12
+  url: https://doi.org/10.15320/iconarp.2026.382
+  category: attitudes-trust
+  subcategory: method
+  authors:
+  - Halil Yasin Dilek
+  - Rabia Köse Doğan
+  abstract: The rapid advancement of technology has caused significant changes in
+    the field of interior architecture education, as in many fields, and the use of
+    artificial intelligence has gradually increased. This situation affects issues
+    such as creativity, making the process efficient and producing solutions to problems
+    in interior design as in many design disciplines. One of the most important factors
+    determining the effective use of these technologies is the adoption and use of
+    artificial intelligence tools by students. This study examines the processes of
+    interior architecture students' adoption and use of artificial intelligence technologies
+    within the scope of technology acceptance model. The aim of the study is to determine
+    the impact of factors such as perceived usefulness and ease of use on students'
+    attitudes and behavioral intentions towards the use of artificial intelligence
+    in interior design education. Data were collected through an online survey using
+    quantitative research method. The participants were determined as interior architecture
+    students studying at five different universities and 433 valid data were evaluated
+    within the scope of the study. The data were analyzed through SPSS and AMOS programs.
+    The results of the studies showed that perceived ease of use had significant positive
+    effects on perceived usefulness, perceived usefulness and ease of use had significant
+    positive effects on attitude, perceived usefulness and attitude had significant
+    positive effects on behavioral intention, and behavioral intention had significant
+    positive effects on actual use. This study contributes to the literature by providing
+    empirical evidence on the contextual applicability of the Technology Acceptance
+    Model to AI use in interior architecture education, rather than proposing a conceptual
+    extension of the model. In this context, the findings offer context-specific insights
+    for academicians and technology developers seeking to support the effective and
+    sustainable integration of AI tools into interior architecture education.
+  venue: Iconarp International J of Architecture and Planning
+- title: 'Generational Differences in Artificial Intelligence Acceptance among Nursing
+    Staff: A Cross-sectional Comparative study Using the Technology Acceptance Model'
+  date: 2026-12
+  url: https://doi.org/10.4103/mjdrdypu.mjdrdypu_726_26
+  category: attitudes-trust
+  subcategory: method
+  authors:
+  - Vaishnavi Patil
+  - Shivraj Kondawle
+  - Shravan Patil
+  abstract: 'Background: Artificial intelligence (AI) is being rapidly integrated
+    into clinical workflows, and nurses, as frontline users, are central to its adoption.
+    Evidence on how AI acceptance varies across generational groups of Indian nurses
+    is limited. Aim: To compare AI acceptance across generational groups of nursing
+    staff and to examine whether differences persist after accounting for clinical
+    experience, computer literacy, AI training, and technology use. Materials and
+    Methods: In this cross-sectional study, 140 nurses at a tertiary teaching hospital
+    were recruited by purposive sampling and grouped by age band as Generation Z (≤25
+    years, n = 44), Millennials (26–40 years, n = 53), and Generation X (41–55 years,
+    n = 43). Acceptance was measured with a 20-item scale based on the Technology
+    Acceptance Model (TAM). Analyses included Kruskal–Wallis and Mann–Whitney U tests,
+    linear regression with robust standard errors, experience-stratified comparisons,
+    and sensitivity analyses. Results: Mean acceptance was 4.11 ± 0.52 in Generation
+    Z, 4.09 ± 0.43 in Millennials, and 2.23 ± 0.85 in Generation X (P < 0.001; η²H
+    = 0.47). After adjustment, acceptance remained higher in Generation Z (b = 1.80;
+    95% CI 1.31–2.29) and Millennials (b = 1.69; 95% CI 1.29–2.10) than in Generation
+    X; computer literacy was the only independently associated covariate. Within the
+    same experience bands, Millennials scored 1.5–1.9 points higher than Generation
+    X. Conclusion: AI acceptance was markedly lower among Generation X nurses, and
+    the difference persisted after adjustment and within experience bands. Because
+    the design was cross-sectional and single-center and age group overlapped strongly
+    with experience, the findings indicate associations rather than an independent
+    generational effect.'
+  venue: Medical Journal of Dr D Y Patil Vidyapeeth
+- title: 'Dinamika Penerimaan Artificial Intelligence dalam Pendidikan Tinggi: Analisis
+    Korelasional Berbasis Technology Acceptance Model'
+  date: 2025-03
+  url: https://joecy.org/index.php/joecy/article/view/15176
+  category: attitudes-trust
+  subcategory: theory
+  authors:
+  - Setiono Setiono
+  - Alinsa Novsagita
+  - Sapni Danil
+  abstract: Pemanfaatan artificial intelligence (AI) semakin berkembang dalam pendidikan
+    tinggi dan menghadirkan kebutuhan untuk memahami penerimaan teknologi dari perspektif
+    mahasiswa. Penelitian ini dirancang untuk menganalisis hubungan antara enam dimensi
+    penerimaan AI, yaitu perceived usefulness (PU), perceived ease of use (PEOU),
+    attitude toward using AI (ATU), behavioral intention to use (BI), perceived impact
+    (PI), dan interest in AI (IAI), dengan menggunakan kerangka Technology Acceptance
+    Model (TAM). Penelitian direncanakan menggunakan pendekatan kuantitatif dengan
+    desain survei korelasional terhadap 100 mahasiswa aktif Universitas Muhammadiyah
+    Kalianda yang pernah menggunakan aplikasi AI untuk kegiatan akademik. Data dikumpulkan
+    melalui kuesioner skala Likert empat tingkat dan dianalisis menggunakan statistik
+    deskriptif, uji reliabilitas Cronbach’s Alpha, serta korelasi Pearson. Untuk keperluan
+    penyusunan draf, bagian hasil dalam dokumen ini menggunakan data simulasi, bukan
+    data responden nyata. Simulasi memperlihatkan pola hubungan positif antardimensi,
+    tetapi seluruh nilai statistik dan interpretasinya harus diganti setelah survei
+    lapangan dilaksanakan. Penelitian ini diharapkan memberikan gambaran empiris mengenai
+    pola penerimaan AI di lingkungan perguruan tinggi serta menjadi masukan bagi pengembangan
+    literasi dan tata kelola penggunaan AI dalam pembelajaran.
+  venue: Journal of Innovative and Creativity (Joecy)
+- title: The Level of Artificial Intelligence (AI) Acceptance among Primary School
+    Islamic Education Teachers in Tuaran, Sabah Based on the Technology Acceptance
+    Model (TAM)
+  date: 2026-12
+  url: https://doi.org/10.6007/ijarbss/v16-i12/29764
+  category: attitudes-trust
+  subcategory: theory
+  authors:
+  - Annies Ayunie Ab Aziz
+  - Nurfaradilla Mohamad Nasri
+  abstract: The digital education transformation outlined in the Malaysia Education
+    Plan 2026–2035 calls for teachers to integrate artificial intelligence (AI) into
+    teaching. However, empirical evidence on AI acceptance among primary school Islamic
+    Education teachers (GPI), particularly in Sabah, remains limited. This study aims
+    to identify the levels of Perceived Ease of Use (PEOU) and Perceived Usefulness
+    (PU) of AI, and to analyse the relationships between the Technology Acceptance
+    Model (TAM) constructs and GPI’s attitudes and behavioural intentions to use AI
+    in teaching. This quantitative survey involved 183 of the 235 primary school GPI
+    in the Tuaran district, Sabah (77.9%). Data were collected through an online questionnaire
+    administered via Google Forms, comprising 15 five-point Likert-scale items (Cronbach’s
+    alpha = 0.886–0.920). The data were analysed using SPSS version 29.0 through descriptive
+    statistics and Pearson correlation, with Spearman correlation employed to check
+    the consistency of the findings. The results indicated that PEOU, PU, attitude
+    and behavioural intention were at high levels (mean = 4.17–4.25). PEOU had a strong
+    positive relationship with PU (r = 0.837), while PU had a stronger relationship
+    with attitude (r = 0.867) than PEOU (r = 0.796). Attitude demonstrated the strongest
+    relationship with behavioural intention (r = 0.879). All relationships were statistically
+    significant (p < 0.001), and all four null hypotheses were rejected. These findings
+    support the relevance of TAM in explaining AI acceptance among GPI and highlight
+    the need for professional training, AI literacy and institutional support, particularly
+    for teachers with limited experience in using AI. Further research is recommended
+    to explore other factors, such as self-efficacy and organisational support, using
+    larger samples and mixed-method approaches.
+  venue: International Journal of Academic Research in Business and Social Sciences
+- title: 'Artificial Intelligence–enabled E-Learning in Higher Education: a Technology
+    Acceptance Model Perspective on Phd Scholars’ Perceptions and Usage'
+  date: 2026-09
+  url: https://doi.org/10.26634/jet.23.2.1327
+  category: attitudes-trust
+  subcategory: development
+  authors:
+  - Brindha Devi S.
+  - R.RAMNATH
+  abstract: The integration of Artificial Intelligence (AI) in higher education has
+    significantly transformed digital learning environments, particularly through
+    AI-enabled e-learning systems that support personalized and adaptive learning.
+    These technologies enhance learner engagement, improve accessibility, and provide
+    intelligent academic support. However, understanding learners’ acceptance and
+    perceptions of AI-enabled learning remains essential for effective implementation.
+    This study aims to explore the perceived benefits of AI-enabled e-learning and
+    examine how perceived ease of use and perceived usefulness influence the attitudes
+    and actual usage of AI-based learning tools among PhD scholars. The study adopts
+    a qualitative review research design and synthesizes scholarly literature published
+    between 2018 and 2024 from major academic databases such as ERIC, Google Scholar,
+    and IEEE Xplore. The analysis is guided by Davis’s Technology Acceptance Model
+    (TAM), which explains technology adoption through key constructs including perceived
+    usefulness, perceived ease of use, attitude, and usage behaviour. The findings
+    indicate that AI-enabled e-learning offers several advantages, including adaptive
+    learning systems, personalized content delivery, improved research productivity,
+    and enhanced learner autonomy. However, the literature also highlights challenges
+    such as ethical concerns, academic integrity issues, and data privacy risks. The
+    study concludes that while AI-enabled e-learning presents significant opportunities
+    for improving higher education, responsible implementation and clear institutional
+    policies are essential to ensure ethical and effective use of AI technologies.
+  venue: i-manager’s Journal on Educational Psychology
+- title: 'Systematic Review on the Integration of Artificial Intelligence and Machine
+    Learning in Libraries: The Technology Acceptance Model (TAM)'
+  date: 2026-12
+  url: https://doi.org/10.70118/ijkd.0202607010.14
+  category: attitudes-trust
+  subcategory: theory
+  authors:
+  - James Oluwaseyi Hodonu-Wusu
+  - Rebecca U. Adesiyan
+  - Oladele Seyi OYEDEPO
+  abstract: The integration of AI and ML into libraries is changing how information
+    gets organized and accessed. Things like automated cataloguing and smart search
+    tools are showing up more often along with recommendation systems that try to
+    match what users might want. It seems like these could make operations smoother
+    and give people more tailored help but that only works if the librarians themselves
+    see the point. This review looks at acceptance through the Technology Acceptance
+    Model focusing on how useful and easy these tools feel to the people using them.
+    It pulls together ideas from the theory side and real applications in library
+    work with extra attention on places like Nigeria. Librarians appear positive about
+    the potential for better access yet several practical issues keep coming up such
+    as weak infrastructure and not enough money for upgrades. Training gaps and unreliable
+    power also limit what can be done. Some concerns around privacy and bias in the
+    systems show up too and there is talk of how professional roles might shift. I
+    think the organizational side gets overlooked sometimes when people focus only
+    on the tech itself. The review points out missing pieces like not enough studies
+    applying the model to AI in libraries or data from developing regions. Longitudinal
+    work is needed to see how things play out over time. Understanding acceptance
+    probably means looking at support structures and ethical questions together with
+    the basic usefulness factors. That leaves room for more thinking on how institutions
+    get ready overall.
+  venue: International Journal of Knowledge Dissemination
+- title: Adaptive Behavior, Digital Culture, Engagement, and AI Readiness as Predictors
+    of Sustainable Employee Performance
+  date: 2026-12
+  url: https://doi.org/10.35912/ahrmr.v6.n4.p379-393.2026
+  category: adoption-behavior
+  subcategory: method
+  authors:
+  - Jufri Halim
+  - Dina Octavia
+  - Muammar Khaddafi
+  abstract: 'Purpose: This study examined the association between employee adaptive
+    behavior, digital organizational culture, employee engagement, and Artificial
+    Intelligence (AI) adoption readiness with sustainable employee performance, and
+    whether AI adoption readiness strengthens the relationships between the first
+    three predictors and performance. Methodology: A quantitative explanatory survey
+    was administered to purposively selected employees of organizations that had implemented
+    digital technologies or were preparing to adopt AI. Twenty-five reflective indicators
+    measured on a five-point Likert scale were analyzed using Partial Least Squares-Structural
+    Equation Modeling (PLS-SEM) in SmartPLS 4, using bootstrapping with 5,000 subsamples
+    to test direct and interaction effects. Results: AI adoption readiness (β = 0.423)
+    and digital organizational culture (β = 0.248) were positively and significantly
+    associated with sustainable employee performance, and adaptive behavior showed
+    a marginally significant positive association (β = 0.127; p = 0.049). Employee
+    engagement was not significantly related to performance after controlling for
+    other predictors. None of the three interaction terms was significant; therefore,
+    AI adoption readiness did not moderate the relationships tested. The model explained
+    56.2% of the variance in performance. Conclusions: AI adoption readiness functioned
+    as an additional resource directly associated with performance rather than as
+    an amplifier of other resources. Limitations: The cross-sectional, self-reported
+    design and purposive sampling limited causal inference and generalizability. Contributions:
+    This study offers employee-level evidence on AI readiness within the job demands–resources
+    framework and highlights digital culture and AI readiness as priorities for human
+    resource development.'
+  venue: Annals of Human Resource Management Research
+- title: 'Assessment of Artificial Intelligence Literacy in Universities: A Critical
+    Review'
+  date: 2026-01
+  url: https://doi.org/10.18687/laccei2026.1.1.1460
+  category: critical-ai-literacy
+  subcategory: method
+  authors:
+  - Mauricio Rojas Contreras
+  - Laura Patricia Villamizar Carrillo
+  - José Liviston Mendoza Bejarano
+  abstract: 'Artificial intelligence (AI) has become a transformative technology that
+    redefines professional profiles and employability conditions, making it imperative
+    for higher education institutions (HEIs) to prepare graduates to face these changes.
+    This critical review examines the literature on the assessment of AI literacy
+    (AIL) in the university context, supported by a multi-method approach that integrates
+    critical review and hermeneutic triangulation. Existing conceptual frameworks,
+    such as those from UNESCO and Ng et al., are analyzed, which converge on key dimensions:
+    technical knowledge, application, critical evaluation, and ethics. A critical
+    gap is evident between the high dependence on self-report instruments, which may
+    be biased by individual overconfidence, and the emerging need for performance-based
+    assessments that measure actual competence. Validated tools such as the AILQ (Artificial
+    Intelligence Literacy Questionnaire) and the GLAT (Generative AI Literacy Assessment
+    Test) performance test are highlighted, analyzing their structure and applicability.
+    Institutional responses are explored, from "AI Across the Curriculum" curricular
+    integration to the development of ethical policies. The findings indicate that
+    while there is consensus on the dimensions of AIL, challenges persist in assessment
+    standardization, academic integrity, and algorithmic bias. The conclusion underscores
+    the urgency of adopting a multimodal approach that combines self-reports with
+    performance tests to obtain a reliable measure of AIL, ensuring that graduates
+    are truly prepared for an AI-driven labor market.'
+  venue: LACCEI International Multi-Conference for Engineering, Education and Technology
+    (LACCEI)
+- title: 'Navigating Algorithmic and AI-Driven Misinformation Through Media Literacy:
+    A Systematic Review'
+  date: 2026-12
+  url: https://doi.org/10.55927/fjmr.v5i12.34
+  category: ai-literacy-construct
+  subcategory: method
+  authors:
+  - Muhamad Rinaldi Sobirin
+  - Astri Anjani
+  - Nur Anisa Salwa
+  abstract: Generative artificial intelligence and algorithmic curation have accelerated
+    synthetic visual and textual misinformation, challenging conventional media literacy
+    models. Following PRISMA 2020, this systematic review synthesizes 30 peer-reviewed
+    empirical journal articles (2019–2026) selected from 2,200 records across Scopus,
+    OpenAlex, and Crossref, with a mean quality score of 12.2/14 and 53.3% Global
+    South representation. Results reveal a post-2023 research surge (76.7% published
+    in 2024–2026). Active psychological inoculation, AI-scaffolded analysis, and AI-specific
+    visual tips consistently outperform generic checklists and self-reported literacy,
+    yet effects decay up to 64% without periodic boosters and often fail in rural
+    settings. Sustained resilience requires provenance-centered AI literacy, platform
+    nudges, and equitable longitudinal interventions.
+  venue: Formosa Journal of Multidisciplinary Research
+- title: 'The Role of AI Technology in Improving Education Efficiency and Budget on
+    Education Quality: A Review'
+  date: 2025-07
+  url: https://journal.stiegici.ac.id/index.php/yem/article/view/399
+  category: ai-literacy-pedagogy
+  subcategory: systems
+  authors:
+  - Sujatmiko Baliarto
+  - Henky Hendrawan
+  - Sutikno Slamet
+  abstract: Artificial intelligence technology has penetrated various aspects of life
+    and organization, including the field of education. The purpose of this study
+    is to see how the role of artificial intelligence (AI) technology in increasing
+    efficiency and education budgets towards the quality of education. This study
+    was conducted by reviewing various literatures recorded in sciencedirect and conducting
+    a systematic review or systematic literature review (SLR). The data reviewed were
+    361 literatures and processed using PRISMA, 6 literatures were obtained. The results
+    of this study are that artificial intelligence (AI) technology can increase efficiency
+    and education budgets towards the quality of education.
+  venue: The Youth Entrepreneur Management Journal
+- title: 'Generative AI Writing Tools and Academic Writing in Higher Education: A
+    Systematic Review of Empirical and Review Studies'
+  date: 2025-10
+  url: https://doi.org/10.59562/intec.v4i3.10494
+  category: ai-literacy-pedagogy
+  subcategory: application
+  authors:
+  - Achmad Shabir
+  abstract: The rapid diffusion of generative artificial intelligence (AI) writing
+    tools such as ChatGPT, Grammarly, and related systems has intensified debates
+    in higher education about their pedagogical value, risks, and long-term consequences
+    for academic writing. This study reports a systematic review of empirical and
+    review studies published between January 2023 and October 2025 that examine how
+    AI writing tools and closely related AI applications influence writing and writing-related
+    outcomes in higher-education settings. Following PRISMA 2020 guidelines, database
+    searches identified 1,032 records; after deduplication and screening of titles
+    and abstracts, 213 full texts were assessed and 102 studies met the inclusion
+    criteria. From these, a focal corpus of 40 articles that most directly addressed
+    generative AI tools, automated written feedback, or academic writing in higher
+    education was subjected to in-depth coding and thematic synthesis. Across the
+    writing-focused primary studies, AI-based feedback and generative tools were frequently
+    associated with improvements in surface-level aspects of writing such as grammatical
+    accuracy, cohesion, and fluency, while the broader corpus highlighted perceived
+    benefits for efficiency, personalization, and formative support. At the same time,
+    many studies reported concerns about overreliance on AI, reduced metacognitive
+    engagement, academic integrity, and gaps in institutional governance. Owing to
+    substantial heterogeneity in tools, designs, and outcome measures, the review
+    does not compute new pooled effect sizes and instead offers a narrative, thematically
+    structured synthesis. Key limitations include the short time window, the predominance
+    of review-type studies, and concentration in specific disciplines and regions.
+    Overall, the findings suggest that generative AI writing tools function most productively
+    as supports within guided, reflective pedagogy rather than as stand-alone replacements
+    for human writing instruction.
+  venue: Information Technology Education Journal
+- title: 'Navigating Contribution Attribution, Competence Judgments and Procedural
+    Justice in Employee Generative AI Disclosure During Performance Appraisal: A Scoping
+    Review'
+  date: 2026-12
+  url: https://doi.org/10.17605/osf.io/s6b4n
+  category: ai-literacy-construct
+  subcategory: theory
+  authors:
+  - Amreen Kaur
+  - Jasleen Kaur
+  abstract: 'The increasing use of generative artificial intelligence (GenAI) tools,
+    such as ChatGPT, Microsoft Copilot and other large language models, is changing
+    how employees perform tasks, generate content, solve problems and contribute to
+    organisational work. As these tools become integrated into everyday workplace
+    activities, questions are emerging about how employees should disclose their use
+    of GenAI and how such disclosure may influence the evaluation of their professional
+    performance. This scoping review aims to systematically map the existing literature
+    examining the relationship between employee disclosure of GenAI use and workplace
+    performance appraisal. It focuses on three interconnected dimensions: contribution
+    attribution, competence judgments and procedural justice. Contribution attribution
+    concerns how credit, ownership, effort and responsibility are assigned between
+    employees and the GenAI tools they use. Competence judgments refer to how supervisors,
+    managers and other evaluators interpret an employee''s abilities, knowledge, expertise
+    and productivity when they know that GenAI has contributed to the work. Procedural
+    justice concerns whether the evaluation process is perceived as fair, transparent,
+    consistent and impartial, particularly when employees disclose their use of AI
+    tools. Following the Joanna Briggs Institute (JBI) methodology for scoping reviews,
+    the study will examine quantitative, qualitative and mixed-methods primary research,
+    including experimental and vignette-based studies, surveys, interviews and other
+    relevant research designs. The review will consider evidence from actual workplace
+    settings as well as hypothetical workplace evaluation scenarios. It will map relevant
+    literature across organisational and professional contexts without restricting
+    the review to a particular geographical region or employment sector. The review
+    seeks to address the following overarching question: What is known from existing
+    literature about how employees'' disclosure of generative AI use in workplace
+    performance appraisal relates to contribution attribution, competence judgments
+    and procedural justice? The expected outcomes include a comprehensive mapping
+    of the available evidence, identification of the theoretical perspectives and
+    research methodologies used in this area, and an understanding of the factors
+    that may shape how employees'' AI-assisted work is evaluated. The review also
+    aims to identify inconsistencies, underexplored areas and gaps in the existing
+    literature, particularly concerning transparency, recognition of human contribution,
+    perceptions of employee competence and fairness in performance evaluation. By
+    bringing together evidence from organisational psychology, human–AI interaction,
+    management and workplace ethics, this review is expected to provide a foundation
+    for future empirical research and inform the development of fairer and more transparent
+    workplace practices and performance appraisal frameworks in environments where
+    generative AI is increasingly used.'
+  venue: Open Science Framework
+- title: 'Toward a Conceptual Framework for Designing Gemini AI–Based Digital Modules
+    to Enhance Arabic Speaking Skills (Maharah Kalam): A Systematic Literature Review'
+  date: 2026-06
+  url: https://doi.org/10.34005/akademika.v15i01.5503
+  category: ai-literacy-construct
+  subcategory: theory
+  authors:
+  - Zikrillah
+  - Syarifudin Basyar
+  - Muhammad Akmansyah
+  abstract: 'The rapid advancement of artificial intelligence (AI) has created new
+    opportunities for enhancing foreign language instruction, including the development
+    of Arabic speaking skills (Maharah Kalam). However, existing instructional practices
+    continue to face challenges in providing authentic interaction, immediate feedback,
+    and sufficient opportunities for communicative practice in both face-to-face and
+    online learning environments. This study aims to develop a conceptual framework
+    for designing Gemini AI–based digital modules to enhance Maharah Kalam through
+    a qualitative Systematic Literature Review (SLR). Following the PRISMA guidelines,
+    25 peer-reviewed studies published between 2020 and 2025 were systematically identified,
+    screened, and analyzed. The selected literature covered three interrelated domains:
+    Arabic speaking pedagogy, digital module design, and artificial intelligence in
+    language learning. The findings indicate that effective Maharah Kalam instruction
+    requires sustained communicative interaction, structured speaking activities,
+    immediate corrective feedback, and authentic learning contexts. The synthesis
+    further suggests that Gemini AI has considerable potential to support these pedagogical
+    requirements by facilitating simulated conversations, generating personalized
+    speaking tasks, and providing adaptive real-time feedback. Nevertheless, the educational
+    effectiveness of AI-based digital modules depends on their alignment with communicative
+    language teaching principles, coherent instructional design, and teachers’ pedagogical
+    competence within a TPACK-oriented framework. This study contributes a conceptual
+    framework that integrates Arabic speaking pedagogy, AI-supported digital module
+    design, and the adaptive capabilities of Gemini AI, offering a theoretical foundation
+    for future research and the development of AI-assisted Arabic speaking instruction.'
+  venue: Akademika
+- title: 'Artificial Intelligence for Teacher Professional Development in Islamic
+    Education: A Systematic Literature Review and Future Competency Framework'
+  date: 2025-12
+  url: https://doi.org/10.21580/rjtpd.v3i02.33595
+  category: ai-literacy-construct
+  subcategory: theory
+  authors:
+  - Samirah Samirah
+  - Adiyono Adiyono
+  - Eka Nur Safitri
+  abstract: The development of Artificial Intelligence (AI) has transformed educational
+    practices, including the professional development of teachers who increasingly
+    demand pedagogic, digital, reflective, and ethical competencies. Although research
+    on AI in education is progressing rapidly, a synthesis that specifically examines
+    the professional development of teachers in the context of Islamic education is
+    still limited and has not yet resulted in a comprehensive conceptual framework.
+    This research aims to analyze research trends, identify key themes, opportunities,
+    challenges, and formulate the Future AI-Driven Teacher Professional Development
+    Framework as a conceptual model for teacher professional development in the digital
+    era. The study used the Systematic Literature Review (SLR) approach based on the
+    PRISMA 2020 guidelines by searching the literature from the Scopus, Web of Science,
+    ERIC, ScienceDirect, and SpringerLink databases. Of the 2,384 publications identified,
+    112 articles met the inclusion criteria and were analyzed through thematic synthesis.
+    The results show that AI contributes to the improvement of digital competence,
+    pedagogic innovation, continuous professional learning, reflective practices,
+    and learning efficiency. However, its implementation still faces challenges in
+    the form of teacher readiness, digital infrastructure gaps, ethical governance,
+    and data protection. This research offers a Future AI-Driven Teacher Professional
+    Development Framework that integrates six main dimensions, namely digital competence,
+    pedagogic innovation, professional learning, AI ethical governance, reflective
+    practices, and integration of Islamic values. The framework makes a theoretical
+    contribution to the professional development of teachers as well as a reference
+    for policy formulation, training programs, and the sustainable implementation
+    of AI in Islamic education.
+  venue: Research Journal on Teacher Professional Development
+- title: 'Building Institutional Readiness for AI-Enabled Teacher Education: A Framework
+    for Sustainable Digital Transformation'
+  date: 2026-12
+  url: https://doi.org/10.5281/zenodo.24340309
+  category: ai-literacy-construct
+  subcategory: theory
+  authors:
+  - Nishta Rana
+  - Adit Gupta
+  abstract: 'The diffusion of artificial intelligence (AI) is transforming how future
+    teachers are prepared, yet scholarly attention has focused on individual educators''
+    AI competencies rather than on the institutional conditions that make AI integration
+    sustainable, ethical and effective. This conceptual paper proposes the Institutional
+    Readiness for AI-Enabled Teacher Education (IR-AITE) framework, developed through
+    an integrative review of AI in education, digital transformation, organisational
+    readiness, educational leadership and responsible AI governance. The framework
+    comprises eight interdependent domains: leadership and strategic planning; policy
+    and governance; digital infrastructure; faculty competence and professional development;
+    curriculum innovation; ethical, legal and data governance; research and partnerships;
+    and quality assurance. Readiness is theorised as an emergent, systems-level property
+    rather than an aggregate of individual competencies. The paper positions IR-AITE
+    against existing readiness and maturity models and makes it actionable through
+    a domain-indicator table, maturity levels and a phased roadmap. It offers a theoretically
+    grounded basis for institutional self-assessment and future empirical validation.'
+  venue: Zenodo (CERN European Organization for Nuclear Research)

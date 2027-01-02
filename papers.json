@@ -6104,6 +6104,125 @@
   "venue": "Zenodo (CERN European Organization for Nuclear Research)"
  },
  {
+  "title": "Inteligencia artificial en educaci\u00f3n: Una revisi\u00f3n narrativa de conceptos, tecnolog\u00edas, aplicaciones y desaf\u00edos",
+  "date": "2026-12",
+  "url": "https://doi.org/10.35622/j.rie.2026.04.003",
+  "category": "ai-literacy-construct",
+  "subcategory": "method",
+  "authors": [
+   "Dariel D\u00edaz-Arce",
+   "Diana Dom\u00ednguez-Barrera",
+   "Felipe Coronel-Maldonado"
+  ],
+  "abstract": "Although Artificial Intelligence (AI) is playing an increasingly prominent role in education, conceptual confusion persists\u2014particularly regarding the scope and challenges of its various technological subfields\u2014which complicates the interpretation of scientific evidence. This article presents a narrative review and qualitative synthesis of the literature, aiming to clarify the concept of AI, distinguish it from related technologies, and synthesize its primary educational applications and challenges. To this end, recent or conceptually significant scientific publications were identified using the Consensus app. The findings provide an operational definition of AI based on its functions, objectives, and operational mechanisms, offering a hierarchical organization that encompasses expert systems, machine learning, deep learning, natural language processing, large language models, and generative AI. The evolution of these technologies has enabled a range of educational applications, including intelligent tutoring, personalization, learning analytics, automated assessment, the generation of instructional resources, and institutional management. Challenges are categorized into four dimensions\u2014institutional, pedagogical (educator-related), student-related, and technological\u2014with a focus on issues such as institutional governance, teacher training, academic integrity, cognitive dependency, algorithmic bias, and \"hallucinations.\" The study concludes that integrating AI into education requires a rigorous conceptual understanding to establish institutional policies, promote AI literacy, and design ethical frameworks that harness its disruptive potential while minimizing associated risks.",
+  "venue": "Revista Innova Educaci\u00f3n"
+ },
+ {
+  "title": "Banking Education Reloaded? A Freirean Critical Review of Generative AI in Teaching and Learning",
+  "date": "2026-12",
+  "url": "https://doi.org/10.55677/ijhrsss/13-2026-vol03i12",
+  "category": "ai-literacy-pedagogy",
+  "subcategory": "development",
+  "authors": [
+   "Gregorius Punto Aji",
+   "Ignatius Bondan Suratno"
+  ],
+  "abstract": "Generative artificial intelligence (GenAI) has been implemented in classrooms faster than studies can determine its impacts on learning. This critical study questions whether GenAI reproduces what Paulo Freire called banking education, and what a Freirean pedagogy of AI might look like. Articles of 26 studies conducted in the period of 2023\u20132026, assembled through an Open Alex search and other sources, were coded with seven Freirean concepts. The characteristics of banking education are identified in almost every study, but the GenAI tends to intensify the existing banking education, such as product-based assessment and dominant language curricula, instead of producing them. Epistemic authority moves from teachers to machines, unless learning is developed around a community of inquiry. Dialogic implementations fall into two kinds: cognitive, inquiry designs that raise engagement, and critical designs in which learners question AI output together. In the Global South contexts covered by the reviewed studies, inequality shifts from access to epistemic engagement. Praxis is the weakest element: most studies stop at critique. The review proposes six principles for a Freirean pedagogy of AI and calls for research that follows learners from critique to action, especially in secondary schools and Southeast Asia.",
+  "venue": "International Journal of Human Research and Social Science Studies"
+ },
+ {
+  "title": "Bukti Kinerja dan Validitas Asesmen Tabayyun dalam Pembelajaran PAI Berbasis Generative AI: Kajian Literatur Integratif",
+  "date": "2026-12",
+  "url": "https://doi.org/10.37542/7fcmqm54",
+  "category": "assessment",
+  "subcategory": "method",
+  "authors": [
+   "Ahmad Hariyansyah Ihsani"
+  ],
+  "abstract": "The use of Generative Artificial Intelligence (GenAI) in Islamic Religious Education (IRE) facilitates access to information but also raises concerns regarding the accuracy of religious content and students' ability to verify it. The Islamic principle of tabayyun is relevant to developing epistemic responsibility; however, its implementation requires assessment practices that can demonstrate students' actual performance. This study aims to analyse the dimensions of tabayyun competence, identify observable evidence of student performance, and synthesise assessment validity principles in GenAI-supported IRE. It adopts a qualitative approach using an integrative literature review. Relevant literature is examined comparatively and thematically in relation to GenAI, Islamic education, information verification, information literacy, and educational assessment. The conceptual synthesis identifies six dimensions of performance evidence: claim identification, source tracing, content examination, source-authority evaluation, epistemic decision-making, and reflection on responsible AI use. The review indicates that tabayyun assessment should not rely solely on final answers or declarative knowledge but should also consider students' verification processes and reasoning. This article proposes a conceptual framework connecting tabayyun competence, performance evidence, and assessment validity as a basis for developing IRE assessment practices. The framework requires expert validation and empirical testing before it can be used as a standard measurement instrument.",
+  "venue": "GAPAI: Jurnal Pendidikan Agama Islam"
+ },
+ {
+  "title": "EVALUATION OF IN-HOUSE TRAINING PROGRAMS IN ENHANCING TEACHERS\u2019 PROFESSIONAL COMPETENCE IN SENIOR HIGH SCHOOLS",
+  "date": "2026-12",
+  "url": "https://ejournal.unibabwi.ac.id/index.php/sosioedukasi/article/view/8041",
+  "category": "program-evaluation",
+  "subcategory": "method",
+  "authors": [
+   "Yulianus Winarno",
+   "Mada Sutapa",
+   "Cepi Safruddin"
+  ],
+  "abstract": "Improving the quality of secondary education requires adaptive and contextually relevant teacher professional development, particularly in regions with limited access to external training, such as Ketapang Regency. This study aims to evaluate the effectiveness of the In-House Training (IHT) program in improving the professional competence of senior high school teachers. A qualitative evaluative approach supported by descriptive quantitative data was employed using the Context, Input, Process, and Product (CIPP) evaluation model. Data were collected through interviews, observations, questionnaires, and documentation involving several public and private senior high schools across different zones in Ketapang Regency. The findings reveal four key results. First, teachers' primary training needs concern the implementation of the Merdeka Curriculum, authentic assessment, innovative pedagogy, and digital literacy. Second, program effectiveness is influenced by school leadership, resource person readiness, and training facilities, although regional disparities remain. Third, participatory training methods and structured post-training follow-up strengthen the implementation of IHT. Fourth, the program contributes to improvements in pedagogical competence, learning technology utilization, and professional collaboration among teachers. This study contributes to the development of a context-based teacher professional development framework by demonstrating how school-level training, supported by leadership and interschool collaboration, can address geographical and resource limitations in teacher capacity development.",
+  "venue": "SOSIOEDUKASI: JURNAL ILMIAH ILMU PENDIDIKAN DAN SOSIAL"
+ },
+ {
+  "title": "Digital Leadership Competencies and the Adoption of Artificial Intelligence in Healthcare Organizations: An Integrative Review",
+  "date": "2026-12",
+  "url": "https://doi.org/10.5281/zenodo.25614915",
+  "category": "org-implementation",
+  "subcategory": "method",
+  "authors": [
+   "BAH Maimuna",
+   "ZAHOOR Hina",
+   "Nasir Mustafa"
+  ],
+  "abstract": "Background: Artificial intelligence (AI) is increasingly being introduced into healthcare organizations to support clinical decision-making, administrative processes, resource allocation, and service delivery. However, successful adoption requires more than technological investment. Healthcare leaders must develop digital competencies, support organizational change, promote workforce engagement, and establish appropriate governance arrangements. Objective: This integrative review examines the digital leadership competencies and organizational capabilities associated with the adoption and implementation of AI in healthcare organizations. It also identifies the principal challenges and implications for healthcare management, professional development, and responsible AI governance. Methods: An integrative review approach was adopted to synthesize relevant empirical research, scoping and systematic reviews, and conceptual contributions published within the review period ending 31 December 2025. The synthesis was informed by the SPIDER framework and organized thematically. Twelve publications were retained in the narrative evidence synthesis. Results: Five interconnected themes emerged from the synthesis: (1) strategic leadership and organizational readiness; (2) digital competence, data literacy, and AI understanding; (3) change management and workforce engagement; (4) ethical governance and accountability; and (5) interdisciplinary collaboration and continuous evaluation. The literature indicates that healthcare leaders have an important role in aligning AI initiatives with organizational priorities, developing staff capabilities, addressing implementation barriers, and ensuring that AI-supported processes remain accountable and appropriate for clinical contexts. However, the evidence does not establish that digital leadership alone causes improvements in staff well-being, burnout, or organizational performance. Conclusion: Effective AI adoption in healthcare requires a combination of strategic leadership, digital and data literacy, participatory change management, ethical governance, and interdisciplinary collaboration. Healthcare organizations should invest in leadership development and organizational readiness while evaluating AI systems in terms of safety, equity, usability, workforce implications, and patient-centred outcomes. Further longitudinal and context-sensitive research is needed to establish how leadership competencies influence the long-term outcomes of AI implementation.",
+  "venue": "Uluslararasi Akademik Birikim Dergisi"
+ },
+ {
+  "title": "THE EFFECTS OF INTER-ORGANIZATIONAL COLLABORATION, AI APPLICATION AND HUMAN CAPITAL ALIGNMENT ON TEXTILE SME PERFORMANCE",
+  "date": "2026-12",
+  "url": "https://doi.org/10.70286/isu-30.12.2026.018",
+  "category": "sme-training",
+  "subcategory": "method",
+  "authors": [
+   "YaJie Ji",
+   "GuangXue Ya",
+   "YongCheng Zhang"
+  ],
+  "abstract": "Textile small and medium-sized enterprises (SMEs) face a double challenge: they must coordinate fragmented production networks while adapting to artificial intelligence (AI) under constrained budgets and uneven workforce capabilities. This paper develops a complementary-capability framework connecting inter - organizational collaboration, AI application and human capital alignment to operational and financial performance. A targeted review of management literature and a documented German textile case support the conceptual analysis. The framework distinguishes AI investment from effective AI use and identifies task \u2013skill alignment as a condition for converting digital information into reliable decisions. It proposes measurable indicators, testable propositions and a staged implementation approach. The contribution is a textile -specific explanation of why technology adoption alone may fail to deliver performance gains. The propositions remain subject to empirical validation.",
+  "venue": ""
+ },
+ {
+  "title": "From AI Literacy to Demonstrated Competence: A Review of Assessment Methods for Teachers\u2019 Generative AI Skills",
+  "date": "2026-12",
+  "url": "https://doi.org/10.64643/jatir.141488",
+  "category": "assessment",
+  "subcategory": "method",
+  "authors": [
+   "Manpreet Kaur"
+  ],
+  "abstract": "Generative artificial intelligence (GenAI) is increasingly used by teachers for lesson planning, content creation, feedback and academic support. Although many educators are familiar with AI tools, familiarity does not necessarily establish that they can use these systems accurately, ethically and effectively in teaching. This narrative review examines the distinction between AI literacy and demonstrated professional competence, compares methods for assessing teachers\u2019 GenAI skills, and outlines practical recommendations for teacher education. The discussion draws on the supplied teacher-assessment manuscript and related publications covering higher education and responsible AI applications in other fields. Self-report surveys are useful for identifying training needs, but performance tasks, verification exercises, portfolios and classroom observation are needed to assess practical judgment. A simple six-domain assessment framework is proposed, including tool selection, prompting, fact-checking, pedagogical adaptation, assessment integrity and ethical practice. The review concludes that teacher competence should be assessed through observable actions and validated scoring procedures rather than confidence alone. The article is a narrative review, not a completed systematic or PRISMA review.",
+  "venue": ""
+ },
+ {
+  "title": "Teachers\u2019 digital security competence in educational media: an implementation-gap study in Greek K\u201312 schools",
+  "date": "2026-12",
+  "url": "https://doi.org/10.1080/09523987.2026.2785936",
+  "category": "k12-education",
+  "subcategory": "application",
+  "authors": [
+   "\u0393\u03b5\u03ce\u03c1\u03b3\u03b9\u03bf\u03c2 \u039a\u03bf\u03cd\u03c1\u03c4\u03b7\u03c2",
+   "Dimitrios K. Koukopoulos"
+  ],
+  "abstract": "Digital security competence is central to teachers\u2019 professional digital literacy as schools rely on digital educational media, including AI-supported applications. This study examined Greek K\u201312 teachers\u2019 self-reported digital security competence, the perceived effectiveness of school-level improvement actions, their implementation in schools and reported classroom digital-safety practices. Data from 217 teachers were collected via an online questionnaire and measurement properties were examined using factor-analytic and reliability procedures. Self-reported digital security competence was moderately positive overall (M = 3.60), with knowledge of the General Data Protection Regulation the weakest item (M = 2.46). The central finding was a substantial gap between perceived effectiveness of school-level improvement actions (M = 3.80) and their reported school implementation (M = 2.01), t(216) = 22.55, p < .001, dz = 1.53. The three actions teachers rated as most effective, namely two-factor authentication, mock phishing exercises and collaboration with cybersecurity experts, showed the largest implementation gaps. Competence correlated with school implementation (r = .32) and more strongly with classroom digital-safety practices (r = .69). The findings suggest that teachers\u2019 digital security competence is associated with reported school-level support conditions, not only individual knowledge, with implications for the secure use of educational media in K\u201312 schools.",
+  "venue": "Educational Media International"
+ },
+ {
+  "title": "Examining The Artificial Intelligence Literacy Levels of Mathematics Teachers",
+  "date": "2026-12",
+  "url": "https://doi.org/10.17278/ijesim.1849431",
+  "category": "teacher-ai-literacy",
+  "subcategory": "application",
+  "authors": [
+   "Eda Nur Bengi",
+   "K\u00fcr\u015fat Arslan"
+  ],
+  "abstract": "In the context of rapid digital transformation, artificial intelligence (AI) literacy has become a critical competency for educators, particularly mathematics teachers who play a key role in fostering students\u2019 analytical and technological skills. However, empirical research examining mathematics teachers\u2019 AI literacy levels and the factors influencing these competencies remains limited. This study aims to investigate the AI literacy levels of mathematics teachers and examine their relationships with gender, age, years of service, educational level, AI-related training, and following AI developments. Employing a relational survey design, data were collected from 214 mathematics teachers working in public schools in Buca, \u0130zmir. The data were gathered using a questionnaire comprising demographic variables and the Artificial Intelligence Literacy Scale and analyzed through descriptive statistics, independent samples t-tests, and correlation analyses. The results revealed that teachers generally demonstrated moderate to high levels of AI literacy. While no significant differences were found in terms of gender, age, or educational level, teachers who had received AI-related training and actively followed AI developments exhibited significantly higher AI literacy levels. Additionally, a low-level negative correlation was identified between years of service and AI literacy. Overall, the findings indicate that although mathematics teachers possess strong ethical awareness regarding AI, their practical AI-related skills remain limited, underscoring the need for professional development initiatives aimed at enhancing AI competencies in educational contexts.",
+  "venue": "International Journal of Educational Studies in Mathematics"
+ },
+ {
   "title": "Tangible AI in the Elementary Classroom: Effects on AI Literacy, Computational Thinking, and Learner Dispositions",
   "date": "2026-11",
   "url": "https://doi.org/10.58421/gehu.v5i5.1993",
@@ -26851,6 +26970,18 @@
   ],
   "abstract": "Generative artificial intelligence (GenAI) can improve individual productivity, but the transition from acquired AI skills to organisational implementation remains insufficiently understood, particularly in small and medium-sized enterprises (SMEs). This study examines how competencies developed through the Google\u2013SGH Warsaw School of Economics \u201cSkills of Tomorrow: AI\u201d programme are translated into workplace use and organisational adoption. The analysis combines programme survey data with a follow-up survey of 1,072 graduates of the first two editions and 13 in-depth interviews with SME programme participants. In the immediate post-course survey, participants rated their confidence after training substantially higher than their retrospectively assessed pre-course confidence, while most follow-up respondents reported frequent professional use and perceived time savings. However, adoption remained concentrated mainly at the level of individual productivity, whereas deeper process integration depended on organisational conditions such as leadership support, autonomy, appropriate tools, clear rules and knowledge sharing. The qualitative findings also suggest that organisational context may shape how individual AI use develops into broader organisational practice. The findings support a multilevel framework for understanding the transition from AI training to organisational implementation and business value.",
   "venue": "e-mentor"
+ },
+ {
+  "title": "ARTIFICIAL INTELLIGENCE IN LANGUAGE TEACHING: AN ASSESSMENT OF ENGLISH TEACHERS' AI LITERACY LEVELS",
+  "date": "2026-11",
+  "url": "https://dergipark.org.tr/en/pub/toplumsalbilimler/article/2090904",
+  "category": "assessment",
+  "subcategory": "method",
+  "authors": [
+   "\u015eeyma Varol \u015eanl\u0131"
+  ],
+  "abstract": "This study aims to investigate the artificial intelligence (AI) literacy levels of English language teachers working across different educational levels and institutions, with a particular focus on their use of AI in professional contexts. AI refers to technological systems capable of simulating human thought processes and cognitive abilities through information processing. The rapid development of AI has reshaped education, influencing teachers\u2019 professional roles and approaches to technology. As AI tools become increasingly widespread, teachers need to understand their underlying principles, potential benefits, limitations, and pedagogical and ethical implications. AI literacy is therefore essential for integrating these technologies effectively and responsibly into teaching practices. Despite growing importance for teachers\u2019 professional development, research specifically focusing on EFL teachers AI literacy remains limited. Addressing this gap, the present study adopted a quantitative survey design involving 124 English teachers working at various institutions and levels in T\u00fcrkiye. In the study, data were collected through questions about the demographic and professional characteristics of the participants and their purposes for using artificial intelligence, as well as the \u2018Artificial Intelligence Literacy Scale\u2019 developed by Wang, Rau and Yuan (2023) and adapted into Turkish by Eni\u015f-Erdo\u011fan and Ek\u015fio\u011flu (2024). It should be noted that the scale measures teachers\u2019 self-reported AI literacy rather than demonstrated competence in using AI technologies for teaching purposes. The quantitative data obtained were evaluated using descriptive statistics such as frequency, percentage, and mean. The findings show that the majority of English teachers had not received training on artificial intelligence; and teachers mostly use artificial intelligence for the purpose of developing activities and creating visuals. The findings reveal that English teachers' artificial intelligence literacy is generally at a positive level in all sub-dimensions of the scale, with an overall mean score of 3.93 on a five-point Likert scale (range: 1-5) Teachers demonstrated varying levels of AI literacy across the four subdimensions. Ethics had the highest mean score, followed by awareness, evaluation and usage. These findings suggest that English language teachers feel relatively more competent in understanding and addressing the ethical principles and responsibilities associated with AI use, whereas the practical integration of AI tools into teaching remains comparatively less developed.",
+  "venue": "TOBIDER - International Journal of Social Sciences"
  },
  {
   "title": "The\u00a0Emergence of Critical AI Literacy",
@@ -168655,6 +168786,20 @@
   "venue": "LACCEI International Multi-Conference for Engineering, Education and Technology (LACCEI)"
  },
  {
+  "title": "The Jurist 4.0 as an Organizational Actor: Governing Artificial Intelligence Between Public Administration and Law Firms",
+  "date": "2026-01",
+  "url": "https://hdl.handle.net/11588/1053901",
+  "category": "org-implementation",
+  "subcategory": "method",
+  "authors": [
+   "L. FAVA",
+   "L. M. SICCA",
+   "B. IENGO"
+  ],
+  "abstract": "The integration of artificial intelligence into legal decision-making is transforming public and private organizations, redefining the allocation of responsibility and the structure of decision-making processes. This paper adopts an organizational perspective on the Jurist 4.0, understood as a key actor in the governance of automated decisions and as a mediator between technology, legal norms, and organizational frameworks. In the public sector, AI can improve efficiency and information processing but also creates tensions with principles such as legality, impartiality, and the attribution of administrative action. The Jurist 4.0 contributes to the design of AI systems by defining legally relevant criteria and ensuring effective human oversight in accordance with the GDPR and the AI Act. Responsibility therefore extends beyond individual outputs to the organization of the decision-making process itself. In the private sector, particularly within law firms, generative AI automates activities such as legal drafting and database analysis, while creating risks of improper delegation of professional judgment and reduced transparency. The Jurist 4.0 consequently performs an internal governance function through critical supervision, training, organizational policies, and transparency toward clients. The European regulatory framework requires accountability and human oversight regardless of the accuracy of individual outputs. AI adoption thus entails a reorganization of roles and responsibilities, positioning the jurist as the actor responsible for the ethical, legal, and technical integration of automated systems. The Jurist 4.0 is therefore essential to preserve transparency, reliability, and human responsibility in legally relevant decisions.",
+  "venue": "IRIS - University of Naples Federico II"
+ },
+ {
   "title": "Comprehensive AI Literacy: The Case for Centering Human Agency",
   "date": "2025-12",
   "url": "https://arxiv.org/abs/2512.16656",
@@ -197679,6 +197824,20 @@
   "venue": "Innovations in Power and Advanced Computing Technologies (i-PACT)"
  },
  {
+  "title": "Why we should be skeptical of the hasty global push to test 15-year-olds\u2019 AI literacy in 2029",
+  "date": "2025-09",
+  "url": "https://doi.org/10.64628/aam.3d54ry5k3",
+  "category": "k12-education",
+  "subcategory": "method",
+  "authors": [
+   "J-C Couture",
+   "Susan Lee Robertson",
+   "Michele Martini"
+  ],
+  "abstract": "This article critiques the growing push for AI literacy in K\u201312 education, arguing that policymakers are embracing AI-related initiatives before establishing a clear understanding of what AI literacy actually entails. Focusing on the OECD\u2019s planned integration of Media and AI Literacy (MAIL) into the 2029 PISA assessment, the authors contend that international testing frameworks risk institutionalizing AI literacy as an educational priority without sufficient stakeholder deliberation or evidence of its necessity. Drawing on critiques of AI, educational policy, and technological solutionism, the article argues that AI literacy is being advanced through an \u201cinnovation imperative\u201d driven by urgency, complexity, and vulnerability. The authors question whether AI can meaningfully address the social, political, and structural challenges facing education, including teacher shortages, inequitable working conditions, and student precarity. They warn that optimistic narratives about AI-enabled educational transformation may function as a form of \u201cAI realism,\u201d distracting attention from longstanding systemic problems. The article concludes by urging educators and policymakers to critically examine assumptions about AI\u2019s inevitability in schools and to resist framing AI literacy as the unquestioned future of education.",
+  "venue": "The Conversation"
+ },
+ {
   "title": "Systematic Review Of Collaborative Learning Activities For Promoting AI Literacy",
   "date": "2025-08",
   "url": "https://arxiv.org/abs/2508.15111",
@@ -214214,6 +214373,19 @@
   ],
   "abstract": "The rapid emergence of generative artificial intelligence (AI) is reshaping the landscape of medical education and healthcare. Unlike traditional AI, which focuses on classification or prediction, generative AI can create novel content-such as clinical notes, patient education materials, and simulated interactions-based on large-scale data. This capacity offers significant opportunities for personalized learning, clinical efficiency, and patient engagement. However, the integration of generative AI also introduces complex challenges, including ethical ambiguity, misinformation, accountability, data privacy risks, and potential erosion of critical thinking skills. These risks are especially salient in educational settings, where future physicians are still developing their professional identities. In this narrative review, we examine the dual role of generative AI as both a transformative tool and a source of ethical and professional disruption. We analyze its benefits and challenges across educational and clinical domains and argue that the traditional model of medical professionalism must evolve in response. Drawing on international literature and diverse cultural contexts in medical education, we propose a redefined framework for AI-era professionalism-one that integrates technological fluency with enduring humanistic values such as empathy, integrity, and accountability. This review offers AI-integrated medical professionalism to prepare future physicians to use generative AI responsibly, ethically, and in service of patient-centered care.",
   "venue": "Cureus"
+ },
+ {
+  "title": "A Critical Review of AI-Assisted English Education in Cognitive Rehabilitation",
+  "date": "2025-06",
+  "url": "https://doi.org/10.71204/wex4vr14",
+  "category": "professional-education",
+  "subcategory": "application",
+  "authors": [
+   "Bona Xiao",
+   "Jun Cui"
+  ],
+  "abstract": "This paper examines the influence of AI-assisted English education on patients, particularly focusing on cognitive development and brain function. With the increasing integration of artificial intelligence in educational settings, AI-driven tools have emerged as effective resources for enhancing language learning experiences. This study highlights how personalized and interactive learning experiences can significantly benefit patients, especially those with language disorders, cognitive impairments, or various neurological conditions. Engaging in structured language learning exercises not only stimulates neuroplasticity but also enhances cognitive flexibility, improves memory retention, and strengthens executive functioning skills. Moreover, our study also discusses specific applications of AI-assisted English education within rehabilitative contexts, emphasizing its potential to facilitate recovery in patients suffering from conditions such as aphasia, cognitive decline, and those recovering from strokes. Furthermore, the research investigates how these AI tools can be tailored to meet the unique needs of individual patients, thereby maximizing their engagement and learning outcomes. While the advantages of AI in education are substantial, the paper also addresses several challenges that can arise, including issues related to access to technology, the potential for over-reliance on digital tools, concerns regarding data privacy, and the variability in individual differences in learning responses. Finally, addressing these challenges is crucial for maximizing the benefits of AI-assisted education inpatient rehabilitation. The findings suggest that AI-assisted English education can play a vital role in enhancing cognitive health and improving recovery outcomes. This warrants further research to explore its long-term effects and effectiveness across diverse patient populations, ultimately contributing to the broader field of cognitive rehabilitation and language learning.",
+  "venue": "Life Studies"
  },
  {
   "title": "Feeling Guilty Being a c(ai)borg: Navigating the Tensions Between Guilt and Empowerment in AI Use",
@@ -245392,6 +245564,20 @@
   ],
   "abstract": "",
   "venue": "SSRN Electronic Journal"
+ },
+ {
+  "title": "The AI dilemma in Healthcare: Towards the multidimensional AI literacy framework",
+  "date": "2025-01",
+  "url": "https://hdl.handle.net/11588/1016353",
+  "category": "ai-literacy-construct",
+  "subcategory": "theory",
+  "authors": [
+   "Murero Monica",
+   "Gabriella Punziano",
+   "Noemi Crescentini"
+  ],
+  "abstract": "The rapid adoption of Artificial Intelligence (AI) in medicine has generated both enthusiasm and challenges among healthcare professionals and students. While AI promises transformative benefits in diagnostics, treatment, and healthcare management, its integration into clinical practice reveals a critical gap in adequate training and understanding. This chapter explores the digital dilemma in medicine: the tension between the opportunities AI offers and the need for structured education to ensure responsible adoption. Through an empirical study involving 105 Italian healthcare professionals and medical students, we investigate AI literacy, attitudes, and educational needs. Results highlight a multidimensional framework of AI literacy, encompassing technical, applied, critical, ethical, and collaborative competencies, as well as significant disparities in adoption based on seniority, specialization, and exposure to AI. Findings indicate that while professionals recognize AI\u2019s potential, there is a pressing need for targeted training programs addressing technical proficiency, ethical considerations, and critical evaluation of AI systems. The proposed Multidimensional AI Literacy Framework (MALF) offers a theoretical foundation for developing tailored educational interventions to bridge the knowledge gap. By fostering inclusive and responsible AI adoption, this framework hopes to equip healthcare professionals with the skills required to harness AI\u2019s potential while mitigating risks in contemporary medical practice.",
+  "venue": "IRIS - University of Naples Federico II"
  },
  {
   "title": "Generating AI Literacy MCQs: A Multi-Agent LLM Approach",

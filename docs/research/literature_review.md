@@ -1,7 +1,7 @@
 # AI-Literacy Research — Literature Review
 
 **Generated:** 2027-01-02  
-**Corpus:** 21,910 papers across 20 categories
+**Corpus:** 21,921 papers across 20 categories
 
 > Synthesis of the AI-literacy research corpus. Category insights are drawn from title/abstract analysis of the papers themselves.
 
@@ -11,14 +11,14 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | AI Literacy Constructs & Models | 2179 |
+| 1 | AI Literacy Constructs & Models | 2184 |
 | 2 | AI Literacy Pedagogy | 1903 |
-| 3 | Compliance & AI Act | 1704 |
-| 4 | Attitudes, Trust & Acceptance | 1471 |
+| 3 | Compliance & AI Act | 1707 |
+| 4 | Attitudes, Trust & Acceptance | 1473 |
 | 5 | Learning Design & Curriculum | 1319 |
 
 **Time span:** 1984–2026 (median year 2013)
-**Dominant aspects:** Method (7580), Theory (4478), Application (3558)
+**Dominant aspects:** Method (7585), Theory (4483), Application (3558)
 
 ---
 
@@ -29,19 +29,19 @@ Categories ranked by a momentum score combining recent output density with year-
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Assessment | 1279 | 934 | 228 | +309.6% | 73% | 77.8 |
-| Ai Literacy Construct | 2179 | 1493 | 446 | +234.8% | 68% | 124.4 |
+| Ai Literacy Construct | 2184 | 1498 | 446 | +235.9% | 69% | 124.8 |
 | Teacher Ai Literacy | 964 | 632 | 240 | +163.3% | 66% | 52.7 |
 | Program Evaluation | 1294 | 751 | 278 | +170.1% | 58% | 62.6 |
 | Ai Literacy Pedagogy | 1903 | 1176 | 453 | +159.6% | 62% | 98.0 |
 | Workforce Upskilling | 1250 | 768 | 300 | +156.0% | 61% | 64.0 |
 | Org Implementation | 1161 | 752 | 299 | +151.5% | 65% | 62.7 |
-| Compliance | 1704 | 1087 | 445 | +144.3% | 64% | 90.6 |
+| Compliance | 1707 | 1090 | 445 | +144.9% | 64% | 90.8 |
 | Learning Design | 1319 | 777 | 319 | +143.6% | 59% | 64.8 |
 | Generative Ai Skills | 1245 | 732 | 303 | +141.6% | 59% | 61.0 |
-| Attitudes Trust | 1471 | 878 | 379 | +131.7% | 60% | 73.2 |
+| Attitudes Trust | 1473 | 880 | 379 | +132.2% | 60% | 73.3 |
 | Adoption Behavior | 825 | 469 | 246 | +90.7% | 57% | 39.1 |
 | Higher Education | 792 | 458 | 247 | +85.4% | 58% | 38.2 |
-| Critical Ai Literacy | 712 | 394 | 228 | +72.8% | 55% | 32.8 |
+| Critical Ai Literacy | 713 | 395 | 228 | +73.2% | 55% | 32.9 |
 | Professional Education | 798 | 380 | 211 | +80.1% | 48% | 31.7 |
 | Sme Training | 688 | 348 | 233 | +49.4% | 51% | 29.0 |
 | Lifelong Learning | 626 | 272 | 237 | +14.8% | 44% | 22.7 |
@@ -87,7 +87,7 @@ Top venues by paper count (where present in the metadata):
 
 | Venue | Papers |
 |-------|--------|
-| Zenodo (CERN European Organization for Nuclear Research) | 1513 |
+| Zenodo (CERN European Organization for Nuclear Research) | 1514 |
 | SSRN Electronic Journal | 343 |
 | Advances in computational intelligence and robotics book series | 236 |
 | Frontiers in Education | 209 |
@@ -107,7 +107,7 @@ Top venues by paper count (where present in the metadata):
 
 AI-literacy construct research is consolidating frameworks and taxonomies: definitions, dimensions and stage models (e.g. avoidance versus uncritical reliance as extremes) dominate recent output. A consensus definition is still missing — white space for synthesis.
 
-**Corpus size:** 2179 papers
+**Corpus size:** 2184 papers
 
 **Recent papers:**
 
@@ -135,7 +135,7 @@ Pedagogy papers test teaching methods for AI literacy across settings; the evide
 
 Compliance research is driven by the EU AI Act, including Article 4 literacy obligations. Papers document regulatory complexity and compliance cost for SMEs — ALaaS as 'practical interpreter' is well positioned against this evidence.
 
-**Corpus size:** 1704 papers
+**Corpus size:** 1707 papers
 
 **Recent papers:**
 
@@ -149,7 +149,7 @@ Compliance research is driven by the EU AI Act, including Article 4 literacy obl
 
 Attitudes and trust research (TAM, self-efficacy, AI anxiety) explains who engages with training and who resists. Expectation recalibration appears as a success factor across adoption studies.
 
-**Corpus size:** 1471 papers
+**Corpus size:** 1473 papers
 
 **Recent papers:**
 
@@ -303,7 +303,7 @@ Higher education is the most active application cell: generative-AI integration,
 
 Critical AI literacy covers ethics, bias, misinformation and deepfakes. It is the differentiated layer of literacy programs — and the weakest in most commercial offerings.
 
-**Corpus size:** 712 papers
+**Corpus size:** 713 papers
 
 **Recent papers:**
 

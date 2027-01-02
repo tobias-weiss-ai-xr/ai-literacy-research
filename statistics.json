@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 21910,
+    "total_papers": 21921,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 20,
@@ -16,12 +16,12 @@
   },
   "by_category": {
     "adoption-behavior": 825,
-    "ai-literacy-construct": 2179,
+    "ai-literacy-construct": 2184,
     "ai-literacy-pedagogy": 1903,
     "assessment": 1279,
-    "attitudes-trust": 1471,
-    "compliance": 1704,
-    "critical-ai-literacy": 712,
+    "attitudes-trust": 1473,
+    "compliance": 1707,
+    "critical-ai-literacy": 713,
     "generative-ai-skills": 1245,
     "higher-education": 792,
     "k12-education": 497,
@@ -38,15 +38,15 @@
   },
   "by_subcategory": {
     "application": 3558,
-    "development": 598,
+    "development": 599,
     "evaluation": 504,
     "experiment": 20,
     "mechanism": 1143,
-    "method": 7580,
+    "method": 7585,
     "review": 1015,
     "survey": 218,
     "systems": 2796,
-    "theory": 4478
+    "theory": 4483
   },
   "by_year": {
     "1984": 1,
@@ -73,26 +73,26 @@
     "2023": 467,
     "2024": 2544,
     "2025": 5779,
-    "2026": 12857
+    "2026": 12868
   },
   "by_cell": {
-    "ai-literacy-construct/method": 972,
+    "ai-literacy-construct/method": 974,
     "ai-literacy-pedagogy/method": 808,
-    "ai-literacy-construct/theory": 552,
-    "compliance/method": 509,
+    "ai-literacy-construct/theory": 555,
+    "compliance/method": 510,
     "program-evaluation/method": 507,
     "assessment/method": 494,
-    "attitudes-trust/theory": 481,
+    "attitudes-trust/theory": 482,
     "learning-design/method": 479,
     "ai-literacy-pedagogy/theory": 434,
-    "attitudes-trust/method": 428,
+    "attitudes-trust/method": 429,
     "workforce-upskilling/method": 416,
     "teacher-ai-literacy/method": 413,
     "compliance/application": 413,
     "org-implementation/method": 353,
-    "compliance/theory": 348,
+    "compliance/theory": 349,
     "generative-ai-skills/method": 342,
-    "critical-ai-literacy/method": 306,
+    "critical-ai-literacy/method": 307,
     "higher-education/method": 291,
     "assessment/theory": 269,
     "generative-ai-skills/theory": 255,
@@ -191,9 +191,9 @@
     "ai-literacy-construct/development": 41,
     "generative-ai-skills/development": 41,
     "sme-training/review": 40,
+    "compliance/development": 40,
     "roi-measurement/mechanism": 40,
     "ai-literacy-pedagogy/evaluation": 39,
-    "compliance/development": 39,
     "attitudes-trust/review": 39,
     "tooling/method": 39,
     "sme-training/mechanism": 38,
@@ -289,11 +289,11 @@
     },
     {
       "keyword": "measurement",
-      "papers": 457
+      "papers": 458
     },
     {
       "keyword": "instrument",
-      "papers": 693
+      "papers": 694
     },
     {
       "keyword": "validity",
@@ -301,11 +301,11 @@
     },
     {
       "keyword": "competence",
-      "papers": 1497
+      "papers": 1501
     },
     {
       "keyword": "critical ai literacy",
-      "papers": 194
+      "papers": 195
     }
   ],
   "momentum": [
@@ -323,13 +323,13 @@
     {
       "id": "ai-literacy-construct",
       "name": "Ai Literacy Construct",
-      "total": 2179,
-      "recent": 1493,
+      "total": 2184,
+      "recent": 1498,
       "prior": 446,
-      "growth_pct": 234.8,
-      "recent_share": 0.685,
-      "papers_per_month": 124.4,
-      "score": 303.3
+      "growth_pct": 235.9,
+      "recent_share": 0.686,
+      "papers_per_month": 124.8,
+      "score": 304.5
     },
     {
       "id": "teacher-ai-literacy",
@@ -389,13 +389,13 @@
     {
       "id": "compliance",
       "name": "Compliance",
-      "total": 1704,
-      "recent": 1087,
+      "total": 1707,
+      "recent": 1090,
       "prior": 445,
-      "growth_pct": 144.3,
-      "recent_share": 0.638,
-      "papers_per_month": 90.6,
-      "score": 208.1
+      "growth_pct": 144.9,
+      "recent_share": 0.639,
+      "papers_per_month": 90.8,
+      "score": 208.8
     },
     {
       "id": "learning-design",
@@ -422,13 +422,13 @@
     {
       "id": "attitudes-trust",
       "name": "Attitudes Trust",
-      "total": 1471,
-      "recent": 878,
+      "total": 1473,
+      "recent": 880,
       "prior": 379,
-      "growth_pct": 131.7,
+      "growth_pct": 132.2,
       "recent_share": 0.597,
-      "papers_per_month": 73.2,
-      "score": 191.4
+      "papers_per_month": 73.3,
+      "score": 191.9
     },
     {
       "id": "adoption-behavior",
@@ -455,13 +455,13 @@
     {
       "id": "critical-ai-literacy",
       "name": "Critical Ai Literacy",
-      "total": 712,
-      "recent": 394,
+      "total": 713,
+      "recent": 395,
       "prior": 228,
-      "growth_pct": 72.8,
-      "recent_share": 0.553,
-      "papers_per_month": 32.8,
-      "score": 128.1
+      "growth_pct": 73.2,
+      "recent_share": 0.554,
+      "papers_per_month": 32.9,
+      "score": 128.6
     },
     {
       "id": "professional-education",
@@ -546,7 +546,7 @@
       "2023": 34,
       "2024": 192,
       "2025": 446,
-      "2026": 1493
+      "2026": 1498
     },
     "ai-literacy-pedagogy": {
       "2010": 1,
@@ -574,7 +574,7 @@
       "2023": 34,
       "2024": 153,
       "2025": 379,
-      "2026": 878
+      "2026": 880
     },
     "compliance": {
       "2013": 1,
@@ -583,14 +583,14 @@
       "2023": 6,
       "2024": 155,
       "2025": 445,
-      "2026": 1087
+      "2026": 1090
     },
     "critical-ai-literacy": {
       "2022": 4,
       "2023": 13,
       "2024": 73,
       "2025": 228,
-      "2026": 394
+      "2026": 395
     },
     "generative-ai-skills": {
       "2022": 3,
@@ -747,15 +747,15 @@
     },
     {
       "keyword": "measurement",
-      "recent": 457,
-      "total": 536,
+      "recent": 458,
+      "total": 537,
       "burst_score": 1.45,
-      "recent_share": 0.0355
+      "recent_share": 0.0356
     },
     {
       "keyword": "instrument",
-      "recent": 693,
-      "total": 847,
+      "recent": 694,
+      "total": 848,
       "burst_score": 1.39,
       "recent_share": 0.0539
     },
@@ -768,63 +768,63 @@
     },
     {
       "keyword": "competence",
-      "recent": 1497,
-      "total": 1863,
+      "recent": 1501,
+      "total": 1867,
       "burst_score": 1.37,
-      "recent_share": 0.1164
+      "recent_share": 0.1166
     },
     {
       "keyword": "critical ai literacy",
-      "recent": 194,
-      "total": 241,
+      "recent": 195,
+      "total": 242,
       "burst_score": 1.37,
-      "recent_share": 0.0151
+      "recent_share": 0.0152
     },
     {
       "keyword": "dimensions",
-      "recent": 1013,
-      "total": 1269,
+      "recent": 1014,
+      "total": 1270,
       "burst_score": 1.36,
       "recent_share": 0.0788
     },
     {
       "keyword": "assessment",
-      "recent": 2468,
-      "total": 3215,
+      "recent": 2471,
+      "total": 3218,
       "burst_score": 1.31,
       "recent_share": 0.192
+    },
+    {
+      "keyword": "ethics",
+      "recent": 1019,
+      "total": 1333,
+      "burst_score": 1.3,
+      "recent_share": 0.0792
     },
     {
       "keyword": "teacher ai literacy",
       "recent": 36,
       "total": 47,
-      "burst_score": 1.31,
+      "burst_score": 1.3,
       "recent_share": 0.0028
     },
     {
-      "keyword": "ethics",
-      "recent": 1017,
-      "total": 1331,
-      "burst_score": 1.3,
-      "recent_share": 0.0791
-    },
-    {
       "keyword": "self-efficacy",
-      "recent": 544,
-      "total": 719,
+      "recent": 548,
+      "total": 723,
       "burst_score": 1.29,
-      "recent_share": 0.0423
+      "recent_share": 0.0426
     }
   ],
   "source_breakdown": {
     "arxiv": 2760,
-    "doi": 17592,
-    "other": 1558
+    "doi": 17599,
+    "other": 1562
   },
   "venues": [
     {
       "name": "Zenodo (CERN European Organization for Nuclear Research)",
-      "papers": 1513
+      "papers": 1514
     },
     {
       "name": "SSRN Electronic Journal",

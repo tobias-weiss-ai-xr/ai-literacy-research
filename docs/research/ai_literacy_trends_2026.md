@@ -1,27 +1,27 @@
 # AI-Literacy Research Trends (12-Month View)
 
 **Generated:** 2027-01-02  
-**Window:** since 2026-01 — 12868 of 21921 papers
+**Window:** since 2026-01 — 12821 of 21846 papers
 
 ## 🔥 Keyword Bursts
 
 | Keyword | Recent | Total | Burst |
 |---------|--------|-------|-------|
 | continuum | 47 | 50 | 1.6× |
-| measurement | 458 | 537 | 1.5× |
+| measurement | 457 | 536 | 1.5× |
 | micro-learning | 7 | 8 | 1.5× |
-| transfer | 398 | 481 | 1.4× |
-| agentic | 287 | 340 | 1.4× |
+| transfer | 396 | 479 | 1.4× |
+| agentic | 285 | 338 | 1.4× |
 | article 4 | 33 | 40 | 1.4× |
 | spaced repetition | 4 | 5 | 1.4× |
-| framework | 4453 | 6032 | 1.3× |
-| sme | 2817 | 3836 | 1.3× |
-| assessment | 2471 | 3218 | 1.3× |
-| evaluation | 2082 | 2806 | 1.3× |
-| outcome | 1648 | 2209 | 1.3× |
-| readiness | 1084 | 1377 | 1.3× |
-| agent | 845 | 1136 | 1.3× |
-| self-efficacy | 548 | 723 | 1.3× |
+| framework | 4435 | 6010 | 1.3× |
+| sme | 2808 | 3822 | 1.3× |
+| assessment | 2462 | 3205 | 1.3× |
+| evaluation | 2077 | 2800 | 1.3× |
+| outcome | 1643 | 2202 | 1.3× |
+| readiness | 1077 | 1370 | 1.3× |
+| agent | 842 | 1132 | 1.3× |
+| self-efficacy | 547 | 722 | 1.3× |
 
 ## 📈 Fastest-Growing Cells
 
